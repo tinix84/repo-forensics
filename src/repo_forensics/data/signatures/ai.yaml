@@ -38,6 +38,14 @@
   primitive: hosted-llm-inference
   modules: [cohere]
   distributions: [cohere]
+- id: aws-model-inference
+  library: boto3 (Bedrock / SageMaker)
+  category: ai
+  subcategory: llm-provider-api
+  primitive: hosted-llm-inference
+  modules: [boto3, botocore, aioboto3, aiobotocore]
+  distributions: [boto3, botocore, aioboto3, aiobotocore]
+  services: [bedrock-runtime, bedrock-agent-runtime, sagemaker-runtime]
 - id: litellm
   library: litellm
   category: ai

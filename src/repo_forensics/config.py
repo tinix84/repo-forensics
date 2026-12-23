@@ -35,6 +35,7 @@ class Signature:
     modules: tuple[str, ...]
     distributions: tuple[str, ...]
     refine: tuple[tuple[str, str], ...] = ()
+    services: tuple[str, ...] = ()   # for multi-service SDKs: only clients for these services match
     source_file: str = ""
 
 
@@ -64,6 +65,7 @@ def _parse_signatures(raw: list[dict], source: str) -> list[Signature]:
                 modules=tuple(s.get("modules", [])),
                 distributions=tuple(normalize_dist(d) for d in s.get("distributions", [])),
                 refine=tuple((k, v) for k, v in (s.get("refine") or {}).items()),
+                services=tuple(s.get("services", [])),
                 source_file=source,
             )
         )

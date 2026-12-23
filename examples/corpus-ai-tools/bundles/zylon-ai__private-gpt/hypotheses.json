@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "commit_sha": "3cefd532cb6cccf65065af5e873c44bdca71e4d4",
-  "evidence_digest": "sha256:db51772093a7d65fd8eefe0f223c6a4a",
+  "evidence_digest": "sha256:9bccecc4da70f852ad6e6b7d76d5bd50",
   "components": [
     {
       "name": "private_gpt.components.engines",
@@ -49,7 +49,7 @@
       "evidence_ids": [
         "EV-0174",
         "EV-0139",
-        "EV-0144"
+        "EV-0145"
       ],
       "files_read": [
         "private_gpt/components/llm/registry.py",
@@ -104,7 +104,7 @@
       "confidence": 0.5,
       "evidence_ids": [
         "EV-0172",
-        "EV-0153"
+        "EV-0154"
       ],
       "files_read": [
         "private_gpt/components/vector_store/vector_store_component.py",
@@ -123,7 +123,7 @@
       "confidence": 0.85,
       "evidence_ids": [
         "EV-0173",
-        "EV-0158"
+        "EV-0159"
       ],
       "files_read": [
         "private_gpt/server/chat/chat_router.py"
@@ -158,7 +158,7 @@
       "confidence": 0.8,
       "evidence_ids": [
         "EV-0188",
-        "EV-0152"
+        "EV-0153"
       ],
       "files_read": [
         "private_gpt/arq/enqueue.py",
@@ -209,8 +209,8 @@
       "status": "INFERRED",
       "confidence": 0.7,
       "evidence_ids": [
-        "EV-0153",
-        "EV-0144",
+        "EV-0154",
+        "EV-0145",
         "EV-0177"
       ],
       "counter_evidence_ids": [],
@@ -251,7 +251,7 @@
       "confidence": 0.8,
       "evidence_ids": [
         "EV-0173",
-        "EV-0158",
+        "EV-0159",
         "EV-0122"
       ],
       "counter_evidence_ids": [],
@@ -266,7 +266,7 @@
       "signature": "llama-index",
       "role": "CENTRAL",
       "evidence_ids": [
-        "EV-0144"
+        "EV-0145"
       ],
       "rationale": "Model, embedding, node and index abstractions used across almost every component."
     },
@@ -274,7 +274,7 @@
       "signature": "qdrant",
       "role": "SUPPORTING",
       "evidence_ids": [
-        "EV-0153"
+        "EV-0154"
       ],
       "rationale": "Default vector store behind semantic search; selected via settings."
     },
@@ -290,7 +290,7 @@
       "signature": "redis",
       "role": "SUPPORTING",
       "evidence_ids": [
-        "EV-0152"
+        "EV-0153"
       ],
       "rationale": "Optional backend for arq jobs, streaming, caching and semaphores; the shipped settings default to local schedulers and an in-memory stream broker."
     }
@@ -304,7 +304,7 @@
       "HTTP API"
     ],
     "evidence_ids": [
-      "EV-0144",
+      "EV-0145",
       "EV-0139"
     ],
     "rationale": "The product's main output is model answers; ingestion and search prepare context for them."

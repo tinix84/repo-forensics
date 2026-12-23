@@ -13,9 +13,11 @@ Known limitations (documented, not hidden):
 from __future__ import annotations
 
 import ast
+import re
 from dataclasses import dataclass, field
 
 TRACKED_BUILTINS = {"open", "eval", "exec", "compile", "__import__"}
+EXCEPTION_NAME = re.compile(r"(Error|Exception|Warning)$")
 
 
 @dataclass
@@ -26,6 +28,7 @@ class ImportRef:
     kind: str             # "module" | "lazy" | "type_checking"
     relative: bool = False
     unresolved: bool = False
+    exceptions_only: bool = False   # every use of the imported names is an exception class
 
 
 @dataclass
@@ -45,6 +48,7 @@ class FileFacts:
     calls: list[CallRef] = field(default_factory=list)
     main_guard_line: int | None = None
     env_vars: list[tuple[str, int]] = field(default_factory=list)
+    service_clients: list[tuple[str, int]] = field(default_factory=list)  # X.client("name") / X.resource("name")
     test_functions: int = 0
     functions: int = 0
     classes: int = 0
@@ -200,7 +204,18 @@ class _Visitor(ast.NodeVisitor):
         self.generic_visit(node)
 
     # ---------- calls & config
+    def _service_client(self, node: ast.Call) -> None:
+        """Record the literal service name in SDK factories such as `session.client("s3")`."""
+        fn = node.func
+        name = fn.attr if isinstance(fn, ast.Attribute) else fn.id if isinstance(fn, ast.Name) else None
+        if name not in ("client", "resource"):
+            return
+        arg = node.args[0] if node.args else next((k.value for k in node.keywords if k.arg == "service_name"), None)
+        if isinstance(arg, ast.Constant) and isinstance(arg.value, str):
+            self.f.service_clients.append((arg.value, node.lineno))
+
     def visit_Call(self, node: ast.Call) -> None:
+        self._service_client(node)
         q = self.qualify(node.func)
         if q:
             self.f.calls.append(CallRef(q, node.lineno, "call", self.func_depth > 0))
@@ -218,6 +233,29 @@ class _Visitor(ast.NodeVisitor):
         self.generic_visit(node)
 
 
+def _mark_exception_only_imports(tree: ast.AST, facts: FileFacts) -> None:
+    """Flag imports that serve only to catch or raise the library's exceptions: they do not use the library."""
+    attrs: dict[str, set[str | None]] = {}
+    roots = set()
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Attribute) and isinstance(n.value, ast.Name):
+            attrs.setdefault(n.value.id, set()).add(n.attr)
+            roots.add(id(n.value))
+        elif isinstance(n, ast.Name) and id(n) not in roots:
+            attrs.setdefault(n.id, set()).add(None)
+    flagged = set()
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Import):
+            for a in n.names:
+                used = attrs.get(a.asname or a.name.split(".")[0])
+                if used and all(u and EXCEPTION_NAME.search(u) for u in used):
+                    flagged.add((a.name, n.lineno))
+        elif isinstance(n, ast.ImportFrom) and all(EXCEPTION_NAME.search(a.name) for a in n.names):
+            flagged.add((None, n.lineno))
+    for i in facts.imports:
+        i.exceptions_only = ((None if i.names else i.module), i.line) in flagged
+
+
 def parse_file(path: str, source: bytes, module: str, is_package: bool) -> FileFacts:
     facts = FileFacts(path=path, module=module, is_package=is_package)
     try:
@@ -226,4 +264,5 @@ def parse_file(path: str, source: bytes, module: str, is_package: bool) -> FileF
         facts.syntax_error = f"{type(e).__name__}: {e}"[:300]
         return facts
     _Visitor(facts).visit(tree)
+    _mark_exception_only_imports(tree, facts)
     return facts

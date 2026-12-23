@@ -13,10 +13,11 @@
     "requested_ref": "3cefd532cb6cccf65065af5e873c44bdca71e4d4",
     "default_branch": null,
     "dirty": false,
-    "analyzed_at": "2026-12-23T10:37:16+00:00",
+    "analyzed_at": "2026-12-23T11:28:50+00:00",
     "license": "Apache-2.0",
     "license_file": "LICENSE",
-    "pinned": true
+    "pinned": true,
+    "clone_path": "/tmp/wn/zylon-ai__private-gpt/repo"
   },
   "fingerprint": {
     "languages": {
@@ -1349,7 +1350,8 @@
         "import_name": "aiobotocore",
         "distribution_guess": "aiobotocore",
         "declared_as": [
-          "aiobotocore"
+          "aiobotocore",
+          "boto3"
         ],
         "modules_importing": 2,
         "production_modules_importing": 2,
@@ -1425,6 +1427,7 @@
         "import_name": "boto3",
         "distribution_guess": "boto3",
         "declared_as": [
+          "aiobotocore",
           "boto3"
         ],
         "modules_importing": 2,
@@ -1438,6 +1441,7 @@
         "import_name": "botocore",
         "distribution_guess": "botocore",
         "declared_as": [
+          "aiobotocore",
           "boto3"
         ],
         "modules_importing": 1,
@@ -2704,7 +2708,6 @@
         "signals": [
           "dynamic-import",
           "filesystem",
-          "grpc",
           "http-client",
           "llama-index",
           "message-queue",
@@ -2851,14 +2854,13 @@
           "transformers": 2
         },
         "signals": [
+          "aws-model-inference",
           "dynamic-code",
           "dynamic-import",
           "filesystem",
-          "grpc",
           "http-client",
           "llama-index",
           "openai",
-          "s3",
           "tiktoken",
           "transformers"
         ],
@@ -3035,8 +3037,7 @@
         },
         "signals": [
           "dynamic-import",
-          "llama-index",
-          "task-queue"
+          "llama-index"
         ],
         "entrypoints": [],
         "imported_by_tests": 30,
@@ -3195,7 +3196,6 @@
           "fastapi": 1
         },
         "signals": [
-          "http-server",
           "llama-index"
         ],
         "entrypoints": [],
@@ -3945,6 +3945,24 @@
   },
   "signals": [
     {
+      "signature": "aws-model-inference",
+      "library": "boto3 (Bedrock / SageMaker)",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "private_gpt.components.llm.custom.sagemaker"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0141"
+    },
+    {
       "signature": "llama-index",
       "library": "llama-index",
       "category": "ai",
@@ -4142,7 +4160,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0144"
+      "evidence_id": "EV-0145"
     },
     {
       "signature": "mcp",
@@ -4154,14 +4172,14 @@
       "declared": true,
       "production_import_sites": 14,
       "production_call_sites": 9,
-      "test_sites": 18,
+      "test_sites": 17,
       "production_modules": [
         "private_gpt.server.mcp._runtime",
         "private_gpt.server.mcp.mcp_service"
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0146"
+      "evidence_id": "EV-0147"
     },
     {
       "signature": "openai",
@@ -4198,7 +4216,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0145"
+      "evidence_id": "EV-0146"
     },
     {
       "signature": "transformers",
@@ -4216,7 +4234,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0141"
+      "evidence_id": "EV-0142"
     },
     {
       "signature": "anthropic",
@@ -4228,7 +4246,7 @@
       "declared": true,
       "production_import_sites": 0,
       "production_call_sites": 0,
-      "test_sites": 107,
+      "test_sites": 106,
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
@@ -4248,7 +4266,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0142"
+      "evidence_id": "EV-0143"
     },
     {
       "signature": "langchain",
@@ -4264,7 +4282,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0143"
+      "evidence_id": "EV-0144"
     },
     {
       "signature": "bisect",
@@ -4282,7 +4300,7 @@
       ],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0147"
+      "evidence_id": "EV-0148"
     },
     {
       "signature": "spacy",
@@ -4302,7 +4320,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0148"
+      "evidence_id": "EV-0149"
     },
     {
       "signature": "browser-automation",
@@ -4312,7 +4330,7 @@
       "primitive": "browser-automation",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 2,
+      "production_import_sites": 1,
       "production_call_sites": 1,
       "test_sites": 0,
       "production_modules": [
@@ -4420,9 +4438,9 @@
       "primitive": "outbound-http",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 10,
+      "production_import_sites": 9,
       "production_call_sites": 20,
-      "test_sites": 36,
+      "test_sites": 35,
       "production_modules": [
         "private_gpt.celery.healthcheck",
         "private_gpt.cli.commands.run",
@@ -4431,13 +4449,12 @@
         "private_gpt.components.model_discovery.client",
         "private_gpt.components.readers.docling.api_clients",
         "private_gpt.components.web.web_search.providers.brave",
-        "private_gpt.server.chat.interceptors.mcp_interceptor",
         "private_gpt.server.ingest.uri_loader",
         "scripts.update_claude_specs"
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0157"
+      "evidence_id": "EV-0158"
     },
     {
       "signature": "http-server",
@@ -4447,14 +4464,13 @@
       "primitive": "inbound-http",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 41,
+      "production_import_sites": 35,
       "production_call_sites": 122,
-      "test_sites": 30,
+      "test_sites": 29,
       "production_modules": [
         "private_gpt.arq.healthcheck",
         "private_gpt.celery.healthcheck",
         "private_gpt.docs",
-        "private_gpt.events.event_errors",
         "private_gpt.global_handler",
         "private_gpt.launcher",
         "private_gpt.server.chat.chat_router",
@@ -4478,7 +4494,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0158"
+      "evidence_id": "EV-0159"
     },
     {
       "signature": "message-queue",
@@ -4488,7 +4504,7 @@
       "primitive": "message-queue",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 4,
+      "production_import_sites": 3,
       "production_call_sites": 2,
       "test_sites": 0,
       "production_modules": [
@@ -4533,9 +4549,9 @@
       "primitive": "background-task-queue",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 36,
+      "production_import_sites": 33,
       "production_call_sites": 20,
-      "test_sites": 8,
+      "test_sites": 5,
       "production_modules": [
         "private_gpt.arq.enqueue",
         "private_gpt.arq.healthcheck",
@@ -4553,31 +4569,11 @@
         "private_gpt.celery.model",
         "private_gpt.celery.result",
         "private_gpt.cli.main",
-        "private_gpt.components.ingestion.ingestion_scheduler",
-        "private_gpt.components.tools.tool_scheduler"
+        "private_gpt.components.ingestion.ingestion_scheduler"
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
       "evidence_id": "EV-0165"
-    },
-    {
-      "signature": "grpc",
-      "library": "grpcio",
-      "category": "boundary",
-      "subcategory": "rpc",
-      "primitive": "remote-procedure-call",
-      "usage_level": "IMPORTED",
-      "declared": false,
-      "production_import_sites": 2,
-      "production_call_sites": 0,
-      "test_sites": 0,
-      "production_modules": [
-        "private_gpt.components.llm.models",
-        "private_gpt.components.vector_store.patched_qdrant_store"
-      ],
-      "reachable_from_entrypoint": true,
-      "refined_primitives": {},
-      "evidence_id": "EV-0159"
     },
     {
       "signature": "pandas-io",
@@ -4603,7 +4599,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0154"
+      "evidence_id": "EV-0155"
     },
     {
       "signature": "pickle",
@@ -4623,7 +4619,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0156"
+      "evidence_id": "EV-0157"
     },
     {
       "signature": "qdrant",
@@ -4643,7 +4639,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0153"
+      "evidence_id": "EV-0154"
     },
     {
       "signature": "redis",
@@ -4653,12 +4649,11 @@
       "primitive": "key-value-store",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 10,
+      "production_import_sites": 9,
       "production_call_sites": 10,
       "test_sites": 0,
       "production_modules": [
         "private_gpt.arq.chat.iteration_state",
-        "private_gpt.arq.liveness",
         "private_gpt.arq.settings",
         "private_gpt.components.cache.cache_service",
         "private_gpt.components.concurrency.redis_semaphore_manager",
@@ -4668,7 +4663,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0152"
+      "evidence_id": "EV-0153"
     },
     {
       "signature": "s3",
@@ -4677,17 +4672,16 @@
       "subcategory": "object-store",
       "primitive": "object-store",
       "usage_level": "CALLED",
-      "declared": true,
-      "production_import_sites": 3,
-      "production_call_sites": 4,
-      "test_sites": 1,
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 1,
+      "test_sites": 0,
       "production_modules": [
-        "private_gpt.components.llm.custom.sagemaker",
         "private_gpt.components.storage.s3_helper"
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0155"
+      "evidence_id": "EV-0156"
     },
     {
       "signature": "sqlalchemy",
@@ -4697,7 +4691,7 @@
       "primitive": "relational-store",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 35,
+      "production_import_sites": 32,
       "production_call_sites": 93,
       "test_sites": 0,
       "production_modules": [
@@ -4722,7 +4716,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0149"
+      "evidence_id": "EV-0150"
     },
     {
       "signature": "postgres",
@@ -4740,7 +4734,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0150"
+      "evidence_id": "EV-0151"
     },
     {
       "signature": "mysql",
@@ -4756,7 +4750,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0151"
+      "evidence_id": "EV-0152"
     }
   ],
   "ai": {
@@ -4786,12 +4780,20 @@
         "evidence_id": "EV-0140"
       },
       {
+        "signature": "aws-model-inference",
+        "library": "boto3 (Bedrock / SageMaker)",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0141"
+      },
+      {
         "signature": "transformers",
         "library": "transformers",
         "subcategory": "model-library",
         "primitive": "neural-network-inference",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0141"
+        "evidence_id": "EV-0142"
       },
       {
         "signature": "torch",
@@ -4799,7 +4801,7 @@
         "subcategory": "tensor-framework",
         "primitive": "tensor-computation-autodiff",
         "usage_level": "DECLARED",
-        "evidence_id": "EV-0142"
+        "evidence_id": "EV-0143"
       },
       {
         "signature": "langchain",
@@ -4807,7 +4809,7 @@
         "subcategory": "llm-orchestration-framework",
         "primitive": "llm-orchestration",
         "usage_level": "NON_PRODUCTION_ONLY",
-        "evidence_id": "EV-0143"
+        "evidence_id": "EV-0144"
       },
       {
         "signature": "llama-index",
@@ -4815,7 +4817,7 @@
         "subcategory": "llm-orchestration-framework",
         "primitive": "retrieval-augmented-generation",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0144"
+        "evidence_id": "EV-0145"
       },
       {
         "signature": "tiktoken",
@@ -4823,7 +4825,7 @@
         "subcategory": "tokenization",
         "primitive": "bpe-tokenization",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0145"
+        "evidence_id": "EV-0146"
       },
       {
         "signature": "mcp",
@@ -4831,7 +4833,7 @@
         "subcategory": "agent-tool-protocol",
         "primitive": "tool-calling-protocol",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0146"
+        "evidence_id": "EV-0147"
       },
       {
         "signature": "qdrant",
@@ -4839,7 +4841,7 @@
         "subcategory": "vector-store",
         "primitive": "approximate-nearest-neighbor",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0153"
+        "evidence_id": "EV-0154"
       }
     ],
     "note": "Signature database is finite: NO_AI_SIGNATURE_FOUND is not proof of absence."
@@ -5732,7 +5734,7 @@
       ],
       "status": "ok",
       "exit_code": 0,
-      "duration_s": 0.05,
+      "duration_s": 0.04,
       "note": null,
       "findings": 0
     },
@@ -6436,7 +6438,7 @@
       ],
       "status": "ok",
       "exit_code": 3,
-      "duration_s": 1.56,
+      "duration_s": 1.29,
       "note": null,
       "findings": 637
     },
@@ -7142,7 +7144,7 @@
       ],
       "status": "ok",
       "exit_code": 1,
-      "duration_s": 4.57,
+      "duration_s": 5.1,
       "note": null,
       "findings": 152
     }
@@ -7976,5 +7978,5 @@
     "INFERRED": 45,
     "UNKNOWN": 4
   },
-  "evidence_digest": "sha256:db51772093a7d65fd8eefe0f223c6a4a"
+  "evidence_digest": "sha256:9bccecc4da70f852ad6e6b7d76d5bd50"
 }

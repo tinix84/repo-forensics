@@ -1,0 +1,4742 @@
+[
+ {
+  "module": "smolagents._function_type_hints_utils",
+  "component": "smolagents._function_type_hints_utils",
+  "file": "src/smolagents/_function_type_hints_utils.py",
+  "function": "get_package_name",
+  "line": 46,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents._function_type_hints_utils",
+  "component": "smolagents._function_type_hints_utils",
+  "file": "src/smolagents/_function_type_hints_utils.py",
+  "function": "get_imports",
+  "line": 59,
+  "cc": 4,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "smolagents._function_type_hints_utils",
+  "component": "smolagents._function_type_hints_utils",
+  "file": "src/smolagents/_function_type_hints_utils.py",
+  "function": "get_json_schema",
+  "line": 97,
+  "cc": 9,
+  "nloc": 27,
+  "params": 1
+ },
+ {
+  "module": "smolagents._function_type_hints_utils",
+  "component": "smolagents._function_type_hints_utils",
+  "file": "src/smolagents/_function_type_hints_utils.py",
+  "function": "_parse_google_format_docstring",
+  "line": 256,
+  "cc": 8,
+  "nloc": 16,
+  "params": 1
+ },
+ {
+  "module": "smolagents._function_type_hints_utils",
+  "component": "smolagents._function_type_hints_utils",
+  "file": "src/smolagents/_function_type_hints_utils.py",
+  "function": "_convert_type_hints_to_json_schema",
+  "line": 291,
+  "cc": 11,
+  "nloc": 26,
+  "params": 2
+ },
+ {
+  "module": "smolagents._function_type_hints_utils",
+  "component": "smolagents._function_type_hints_utils",
+  "file": "src/smolagents/_function_type_hints_utils.py",
+  "function": "_parse_type_hint",
+  "line": 326,
+  "cc": 19,
+  "nloc": 47,
+  "params": 1
+ },
+ {
+  "module": "smolagents._function_type_hints_utils",
+  "component": "smolagents._function_type_hints_utils",
+  "file": "src/smolagents/_function_type_hints_utils.py",
+  "function": "_parse_union_type",
+  "line": 387,
+  "cc": 8,
+  "nloc": 11,
+  "params": 1
+ },
+ {
+  "module": "smolagents._function_type_hints_utils",
+  "component": "smolagents._function_type_hints_utils",
+  "file": "src/smolagents/_function_type_hints_utils.py",
+  "function": "_get_json_schema_type",
+  "line": 415,
+  "cc": 7,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "__init__",
+  "line": 43,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "__str__",
+  "line": 46,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "to_raw",
+  "line": 49,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "to_string",
+  "line": 55,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "to_raw",
+  "line": 67,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "to_string",
+  "line": 70,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "__init__",
+  "line": 79,
+  "cc": 11,
+  "nloc": 26,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "_ipython_display_",
+  "line": 111,
+  "cc": 1,
+  "nloc": 3,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "to_raw",
+  "line": 119,
+  "cc": 4,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "to_string",
+  "line": 136,
+  "cc": 4,
+  "nloc": 16,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "save",
+  "line": 164,
+  "cc": 1,
+  "nloc": 3,
+  "params": 4
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "__init__",
+  "line": 181,
+  "cc": 7,
+  "nloc": 23,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "_ipython_display_",
+  "line": 208,
+  "cc": 1,
+  "nloc": 3,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "to_raw",
+  "line": 216,
+  "cc": 4,
+  "nloc": 14,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "to_string",
+  "line": 237,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "handle_agent_input_types",
+  "line": 257,
+  "cc": 5,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agent_types",
+  "component": "smolagents.agent_types",
+  "file": "src/smolagents/agent_types.py",
+  "function": "handle_agent_output_types",
+  "line": 263,
+  "cc": 6,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "populate_template",
+  "line": 102,
+  "cc": 2,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "__init__",
+  "line": 217,
+  "cc": 3,
+  "nloc": 15,
+  "params": 7
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "messages",
+  "line": 237,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "dict",
+  "line": 246,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "__init__",
+  "line": 294,
+  "cc": 9,
+  "nloc": 55,
+  "params": 17
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "system_prompt",
+  "line": 355,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "system_prompt",
+  "line": 359,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_validate_name",
+  "line": 364,
+  "cc": 3,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_setup_managed_agents",
+  "line": 369,
+  "cc": 6,
+  "nloc": 17,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_setup_tools",
+  "line": 389,
+  "cc": 7,
+  "nloc": 14,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_validate_tools_and_managed_agents",
+  "line": 404,
+  "cc": 8,
+  "nloc": 11,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_setup_step_callbacks",
+  "line": 416,
+  "cc": 8,
+  "nloc": 16,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "run",
+  "line": 438,
+  "cc": 16,
+  "nloc": 68,
+  "params": 8
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_run_stream",
+  "line": 542,
+  "cc": 17,
+  "nloc": 61,
+  "params": 4
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_validate_final_answer",
+  "line": 615,
+  "cc": 3,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_finalize_step",
+  "line": 622,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_handle_max_steps_reached",
+  "line": 627,
+  "cc": 1,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_generate_planning_step",
+  "line": 641,
+  "cc": 15,
+  "nloc": 107,
+  "params": 4
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "initialize_system_prompt",
+  "line": 752,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "interrupt",
+  "line": 756,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "write_memory_to_messages",
+  "line": 760,
+  "cc": 2,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_step_stream",
+  "line": 774,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "step",
+  "line": 784,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "extract_action",
+  "line": 791,
+  "cc": 2,
+  "nloc": 13,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "provide_final_answer",
+  "line": 812,
+  "cc": 2,
+  "nloc": 34,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "visualize",
+  "line": 857,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "replay",
+  "line": 861,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "__call__",
+  "line": 870,
+  "cc": 4,
+  "nloc": 20,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "save",
+  "line": 894,
+  "cc": 10,
+  "nloc": 46,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "to_dict",
+  "line": 972,
+  "cc": 12,
+  "nloc": 31,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "from_dict",
+  "line": 1013,
+  "cc": 7,
+  "nloc": 36,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "from_hub",
+  "line": 1067,
+  "cc": 4,
+  "nloc": 24,
+  "params": 5
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "from_folder",
+  "line": 1121,
+  "cc": 6,
+  "nloc": 26,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "push_to_hub",
+  "line": 1162,
+  "cc": 1,
+  "nloc": 35,
+  "params": 6
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "__init__",
+  "line": 1233,
+  "cc": 4,
+  "nloc": 26,
+  "params": 8
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "tools_and_managed_agents",
+  "line": 1263,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "initialize_system_prompt",
+  "line": 1267,
+  "cc": 1,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_step_stream",
+  "line": 1278,
+  "cc": 18,
+  "nloc": 69,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "process_tool_calls.process_single_tool_call",
+  "line": 1388,
+  "cc": 5,
+  "nloc": 30,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "process_tool_calls",
+  "line": 1363,
+  "cc": 9,
+  "nloc": 35,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_substitute_state_variables",
+  "line": 1449,
+  "cc": 4,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "execute_tool_call",
+  "line": 1458,
+  "cc": 9,
+  "nloc": 33,
+  "params": 3
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "__init__",
+  "line": 1532,
+  "cc": 14,
+  "nloc": 57,
+  "params": 14
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "__enter__",
+  "line": 1592,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "__exit__",
+  "line": 1595,
+  "cc": 1,
+  "nloc": 2,
+  "params": 4
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "cleanup",
+  "line": 1598,
+  "cc": 2,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "create_python_executor",
+  "line": 1603,
+  "cc": 4,
+  "nloc": 20,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "initialize_system_prompt",
+  "line": 1625,
+  "cc": 2,
+  "nloc": 17,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "_step_stream",
+  "line": 1643,
+  "cc": 21,
+  "nloc": 108,
+  "params": 2
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "to_dict",
+  "line": 1771,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "smolagents.agents",
+  "component": "smolagents.agents",
+  "file": "src/smolagents/agents.py",
+  "function": "from_dict",
+  "line": 1785,
+  "cc": 3,
+  "nloc": 11,
+  "params": 3
+ },
+ {
+  "module": "smolagents.cli",
+  "component": "smolagents.cli",
+  "file": "src/smolagents/cli.py",
+  "function": "parse_arguments",
+  "line": 45,
+  "cc": 1,
+  "nloc": 63,
+  "params": 0
+ },
+ {
+  "module": "smolagents.cli",
+  "component": "smolagents.cli",
+  "file": "src/smolagents/cli.py",
+  "function": "interactive_mode",
+  "line": 110,
+  "cc": 6,
+  "nloc": 54,
+  "params": 0
+ },
+ {
+  "module": "smolagents.cli",
+  "component": "smolagents.cli",
+  "file": "src/smolagents/cli.py",
+  "function": "load_model",
+  "line": 188,
+  "cc": 8,
+  "nloc": 29,
+  "params": 5
+ },
+ {
+  "module": "smolagents.cli",
+  "component": "smolagents.cli",
+  "file": "src/smolagents/cli.py",
+  "function": "run_smolagent",
+  "line": 219,
+  "cc": 6,
+  "nloc": 36,
+  "params": 9
+ },
+ {
+  "module": "smolagents.cli",
+  "component": "smolagents.cli",
+  "file": "src/smolagents/cli.py",
+  "function": "main",
+  "line": 262,
+  "cc": 2,
+  "nloc": 25,
+  "params": 0
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "__init__",
+  "line": 50,
+  "cc": 2,
+  "nloc": 18,
+  "params": 5
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 69,
+  "cc": 1,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 89,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 99,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "__init__",
+  "line": 126,
+  "cc": 3,
+  "nloc": 13,
+  "params": 4
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 140,
+  "cc": 3,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "_enforce_rate_limit",
+  "line": 148,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "__init__",
+  "line": 175,
+  "cc": 3,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 190,
+  "cc": 13,
+  "nloc": 48,
+  "params": 3
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "__init__",
+  "line": 278,
+  "cc": 7,
+  "nloc": 19,
+  "params": 7
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "_enforce_rate_limit",
+  "line": 299,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 312,
+  "cc": 1,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "extract_results",
+  "line": 323,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "format_markdown",
+  "line": 331,
+  "cc": 3,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "__init__",
+  "line": 348,
+  "cc": 1,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 353,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "search",
+  "line": 359,
+  "cc": 4,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "parse_results",
+  "line": 369,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "search_duckduckgo",
+  "line": 374,
+  "cc": 1,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "_create_duckduckgo_parser.__init__",
+  "line": 391,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "_create_duckduckgo_parser.handle_starttag",
+  "line": 399,
+  "cc": 7,
+  "nloc": 8,
+  "params": 3
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "_create_duckduckgo_parser.handle_endtag",
+  "line": 408,
+  "cc": 9,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "_create_duckduckgo_parser.handle_data",
+  "line": 422,
+  "cc": 4,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "_create_duckduckgo_parser",
+  "line": 387,
+  "cc": 1,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "search_bing",
+  "line": 433,
+  "cc": 2,
+  "nloc": 19,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "search_exa",
+  "line": 455,
+  "cc": 4,
+  "nloc": 30,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "__init__",
+  "line": 504,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "_truncate_content",
+  "line": 508,
+  "cc": 2,
+  "nloc": 6,
+  "params": 3
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 515,
+  "cc": 5,
+  "nloc": 22,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "__init__",
+  "line": 587,
+  "cc": 4,
+  "nloc": 29,
+  "params": 5
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 623,
+  "cc": 5,
+  "nloc": 16,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "__new__",
+  "line": 658,
+  "cc": 1,
+  "nloc": 5,
+  "params": 3
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "encode",
+  "line": 665,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "forward",
+  "line": 671,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.default_tools",
+  "component": "smolagents.default_tools",
+  "file": "src/smolagents/default_tools.py",
+  "function": "decode",
+  "line": 674,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "get_step_footnote_content",
+  "line": 29,
+  "cc": 3,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "_clean_model_output",
+  "line": 39,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "_format_code_content",
+  "line": 59,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "_process_action_step",
+  "line": 80,
+  "cc": 13,
+  "nloc": 54,
+  "params": 2
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "_process_planning_step",
+  "line": 166,
+  "cc": 2,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "_process_final_answer_step",
+  "line": 189,
+  "cc": 4,
+  "nloc": 25,
+  "params": 1
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "pull_messages_from_step",
+  "line": 226,
+  "cc": 5,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "stream_to_gradio",
+  "line": 248,
+  "cc": 6,
+  "nloc": 26,
+  "params": 5
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "__init__",
+  "line": 310,
+  "cc": 6,
+  "nloc": 13,
+  "params": 4
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "_save_uploaded_file",
+  "line": 324,
+  "cc": 2,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "upload_file",
+  "line": 335,
+  "cc": 4,
+  "nloc": 11,
+  "params": 4
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "_process_message",
+  "line": 362,
+  "cc": 7,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "_stream_response",
+  "line": 378,
+  "cc": 7,
+  "nloc": 37,
+  "params": 3
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "launch",
+  "line": 422,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "smolagents.gradio_ui",
+  "component": "smolagents.gradio_ui",
+  "file": "src/smolagents/gradio_ui.py",
+  "function": "create_app",
+  "line": 432,
+  "cc": 2,
+  "nloc": 26,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "custom_print",
+  "line": 64,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "nodunder_getattr",
+  "line": 68,
+  "cc": 3,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "check_safer_result",
+  "line": 156,
+  "cc": 12,
+  "nloc": 16,
+  "params": 3
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "safer_eval._check_return",
+  "line": 197,
+  "cc": 1,
+  "nloc": 10,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "safer_eval",
+  "line": 185,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "safer_func._check_return",
+  "line": 232,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "safer_func",
+  "line": 211,
+  "cc": 2,
+  "nloc": 10,
+  "params": 3
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__init__",
+  "line": 241,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "append",
+  "line": 244,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__iadd__",
+  "line": 248,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__str__",
+  "line": 253,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__repr__",
+  "line": 257,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__len__",
+  "line": 261,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__init__",
+  "line": 275,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "timeout.decorator.wrapper",
+  "line": 306,
+  "cc": 2,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "timeout.decorator",
+  "line": 304,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "timeout",
+  "line": 285,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "get_iterable",
+  "line": 323,
+  "cc": 3,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "fix_final_answer_code",
+  "line": 332,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "build_import_tree",
+  "line": 360,
+  "cc": 4,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "check_import_authorized",
+  "line": 372,
+  "cc": 4,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_attribute",
+  "line": 383,
+  "cc": 3,
+  "nloc": 11,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_unaryop",
+  "line": 396,
+  "cc": 5,
+  "nloc": 18,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_lambda.lambda_func",
+  "line": 437,
+  "cc": 12,
+  "nloc": 28,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_lambda",
+  "line": 416,
+  "cc": 9,
+  "nloc": 22,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_while",
+  "line": 475,
+  "cc": 6,
+  "nloc": 20,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "create_function.new_func",
+  "line": 506,
+  "cc": 15,
+  "nloc": 33,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "create_function",
+  "line": 497,
+  "cc": 1,
+  "nloc": 13,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_function_def",
+  "line": 564,
+  "cc": 1,
+  "nloc": 9,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_class_def",
+  "line": 575,
+  "cc": 24,
+  "nloc": 64,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_annassign",
+  "line": 656,
+  "cc": 2,
+  "nloc": 12,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_augassign.get_current_value",
+  "line": 680,
+  "cc": 8,
+  "nloc": 16,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_augassign",
+  "line": 673,
+  "cc": 15,
+  "nloc": 50,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_boolop",
+  "line": 745,
+  "cc": 4,
+  "nloc": 13,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_binop",
+  "line": 765,
+  "cc": 13,
+  "nloc": 35,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_assign",
+  "line": 805,
+  "cc": 5,
+  "nloc": 21,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "set_value",
+  "line": 829,
+  "cc": 17,
+  "nloc": 55,
+  "params": 6
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_call",
+  "line": 888,
+  "cc": 34,
+  "nloc": 87,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_subscript",
+  "line": 984,
+  "cc": 5,
+  "nloc": 18,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_name",
+  "line": 1004,
+  "cc": 6,
+  "nloc": 19,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_condition",
+  "line": 1025,
+  "cc": 15,
+  "nloc": 39,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_if",
+  "line": 1067,
+  "cc": 6,
+  "nloc": 20,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_for",
+  "line": 1089,
+  "cc": 6,
+  "nloc": 28,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "_evaluate_comprehensions",
+  "line": 1119,
+  "cc": 5,
+  "nloc": 23,
+  "params": 6
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_listcomp",
+  "line": 1162,
+  "cc": 1,
+  "nloc": 17,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_setcomp",
+  "line": 1181,
+  "cc": 1,
+  "nloc": 17,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_dictcomp",
+  "line": 1200,
+  "cc": 1,
+  "nloc": 20,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_try",
+  "line": 1222,
+  "cc": 14,
+  "nloc": 33,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_raise",
+  "line": 1257,
+  "cc": 5,
+  "nloc": 22,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_assert",
+  "line": 1281,
+  "cc": 3,
+  "nloc": 15,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_with",
+  "line": 1299,
+  "cc": 10,
+  "nloc": 30,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "get_safe_module",
+  "line": 1334,
+  "cc": 7,
+  "nloc": 22,
+  "params": 3
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_import",
+  "line": 1372,
+  "cc": 16,
+  "nloc": 34,
+  "params": 3
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_generatorexp.generator",
+  "line": 1415,
+  "cc": 5,
+  "nloc": 24,
+  "params": 0
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_generatorexp",
+  "line": 1408,
+  "cc": 1,
+  "nloc": 9,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_delete",
+  "line": 1443,
+  "cc": 6,
+  "nloc": 22,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_ast",
+  "line": 1480,
+  "cc": 58,
+  "nloc": 115,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__init__",
+  "line": 1642,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_python_code.final_answer",
+  "line": 1696,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_python_code._execute_code",
+  "line": 1702,
+  "cc": 4,
+  "nloc": 23,
+  "params": 0
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "evaluate_python_code",
+  "line": 1646,
+  "cc": 8,
+  "nloc": 31,
+  "params": 7
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "send_tools",
+  "line": 1742,
+  "cc": 1,
+  "nloc": 1,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "send_variables",
+  "line": 1745,
+  "cc": 1,
+  "nloc": 1,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__call__",
+  "line": 1748,
+  "cc": 1,
+  "nloc": 1,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__init__",
+  "line": 1771,
+  "cc": 3,
+  "nloc": 18,
+  "params": 5
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "_check_authorized_imports_are_installed",
+  "line": 1790,
+  "cc": 5,
+  "nloc": 11,
+  "params": 1
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "__call__",
+  "line": 1810,
+  "cc": 1,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "send_variables",
+  "line": 1823,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.local_python_executor",
+  "component": "smolagents.local_python_executor",
+  "file": "src/smolagents/local_python_executor.py",
+  "function": "send_tools",
+  "line": 1826,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.mcp_client",
+  "component": "smolagents.mcp_client",
+  "file": "src/smolagents/mcp_client.py",
+  "function": "__init__",
+  "line": 85,
+  "cc": 7,
+  "nloc": 36,
+  "params": 4
+ },
+ {
+  "module": "smolagents.mcp_client",
+  "component": "smolagents.mcp_client",
+  "file": "src/smolagents/mcp_client.py",
+  "function": "connect",
+  "line": 124,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.mcp_client",
+  "component": "smolagents.mcp_client",
+  "file": "src/smolagents/mcp_client.py",
+  "function": "disconnect",
+  "line": 128,
+  "cc": 1,
+  "nloc": 7,
+  "params": 4
+ },
+ {
+  "module": "smolagents.mcp_client",
+  "component": "smolagents.mcp_client",
+  "file": "src/smolagents/mcp_client.py",
+  "function": "get_tools",
+  "line": 137,
+  "cc": 2,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "smolagents.mcp_client",
+  "component": "smolagents.mcp_client",
+  "file": "src/smolagents/mcp_client.py",
+  "function": "__enter__",
+  "line": 156,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.mcp_client",
+  "component": "smolagents.mcp_client",
+  "file": "src/smolagents/mcp_client.py",
+  "function": "__exit__",
+  "line": 164,
+  "cc": 1,
+  "nloc": 7,
+  "params": 4
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "dict",
+  "line": 30,
+  "cc": 1,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "dict",
+  "line": 43,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "to_messages",
+  "line": 46,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "dict",
+  "line": 66,
+  "cc": 10,
+  "nloc": 24,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "to_messages",
+  "line": 92,
+  "cc": 10,
+  "nloc": 55,
+  "params": 2
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "dict",
+  "line": 161,
+  "cc": 3,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "to_messages",
+  "line": 174,
+  "cc": 2,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "to_messages",
+  "line": 191,
+  "cc": 3,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "to_messages",
+  "line": 203,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "__init__",
+  "line": 228,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "reset",
+  "line": 232,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "get_succinct_steps",
+  "line": 236,
+  "cc": 4,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "get_full_steps",
+  "line": 242,
+  "cc": 3,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "replay",
+  "line": 248,
+  "cc": 10,
+  "nloc": 17,
+  "params": 3
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "return_full_code",
+  "line": 273,
+  "cc": 4,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "__init__",
+  "line": 286,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "register",
+  "line": 289,
+  "cc": 2,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "smolagents.memory",
+  "component": "smolagents.memory",
+  "file": "src/smolagents/memory.py",
+  "function": "callback",
+  "line": 300,
+  "cc": 4,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "get_dict_from_nested_dataclasses.convert",
+  "line": 72,
+  "cc": 4,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "get_dict_from_nested_dataclasses",
+  "line": 71,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "remove_content_after_stop_sequences",
+  "line": 80,
+  "cc": 4,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__str__",
+  "line": 108,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "roles",
+  "line": 120,
+  "cc": 2,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__post_init__",
+  "line": 132,
+  "cc": 3,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "model_dump_json",
+  "line": 137,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "from_dict",
+  "line": 141,
+  "cc": 3,
+  "nloc": 16,
+  "params": 4
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "dict",
+  "line": 158,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "render_as_markdown",
+  "line": 161,
+  "cc": 4,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "_coerce_tool_call",
+  "line": 173,
+  "cc": 6,
+  "nloc": 17,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "parse_json_if_needed",
+  "line": 194,
+  "cc": 3,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "agglomerate_stream_deltas",
+  "line": 221,
+  "cc": 17,
+  "nloc": 54,
+  "params": 2
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "get_tool_json_schema",
+  "line": 289,
+  "cc": 12,
+  "nloc": 37,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "get_clean_message_list._message_content_as_text",
+  "line": 352,
+  "cc": 3,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "get_clean_message_list._message_content_as_blocks",
+  "line": 357,
+  "cc": 3,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "get_clean_message_list",
+  "line": 333,
+  "cc": 19,
+  "nloc": 59,
+  "params": 4
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "get_tool_call_from_text",
+  "line": 417,
+  "cc": 3,
+  "nloc": 16,
+  "params": 3
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "supports_stop_parameter",
+  "line": 435,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__repr__",
+  "line": 461,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 501,
+  "cc": 1,
+  "nloc": 13,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "supports_stop_parameter",
+  "line": 516,
+  "cc": 2,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "_prepare_completion_kwargs",
+  "line": 519,
+  "cc": 10,
+  "nloc": 36,
+  "params": 9
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate",
+  "line": 570,
+  "cc": 1,
+  "nloc": 9,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__call__",
+  "line": 597,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "parse_tool_calls",
+  "line": 600,
+  "cc": 3,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "to_dict",
+  "line": 613,
+  "cc": 6,
+  "nloc": 29,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "from_dict",
+  "line": 649,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 672,
+  "cc": 4,
+  "nloc": 18,
+  "params": 5
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "cleanup",
+  "line": 694,
+  "cc": 2,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate",
+  "line": 711,
+  "cc": 5,
+  "nloc": 57,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 817,
+  "cc": 4,
+  "nloc": 21,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate",
+  "line": 842,
+  "cc": 7,
+  "nloc": 40,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 945,
+  "cc": 13,
+  "nloc": 72,
+  "params": 10
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "make_stopping_criteria.__init__",
+  "line": 1027,
+  "cc": 1,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "make_stopping_criteria.reset",
+  "line": 1032,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "make_stopping_criteria.__call__",
+  "line": 1035,
+  "cc": 3,
+  "nloc": 6,
+  "params": 4
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "make_stopping_criteria",
+  "line": 1023,
+  "cc": 1,
+  "nloc": 7,
+  "params": 3
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "_prepare_completion_args",
+  "line": 1044,
+  "cc": 9,
+  "nloc": 47,
+  "params": 5
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate",
+  "line": 1095,
+  "cc": 6,
+  "nloc": 39,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate_stream.__call__",
+  "line": 1167,
+  "cc": 1,
+  "nloc": 2,
+  "params": 4
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate_stream._generate",
+  "line": 1178,
+  "cc": 3,
+  "nloc": 8,
+  "params": 0
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate_stream",
+  "line": 1136,
+  "cc": 8,
+  "nloc": 53,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "_validate_response_choices",
+  "line": 1217,
+  "cc": 9,
+  "nloc": 16,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 1260,
+  "cc": 4,
+  "nloc": 23,
+  "params": 7
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "_stream_usage_delta",
+  "line": 1285,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "create_client",
+  "line": 1292,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "_apply_rate_limit",
+  "line": 1296,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "is_rate_limit_error",
+  "line": 1301,
+  "cc": 5,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 1334,
+  "cc": 3,
+  "nloc": 30,
+  "params": 7
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "create_client",
+  "line": 1365,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "_get_credentials_kwargs",
+  "line": 1376,
+  "cc": 3,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate",
+  "line": 1387,
+  "cc": 5,
+  "nloc": 42,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate_stream",
+  "line": 1431,
+  "cc": 9,
+  "nloc": 48,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 1545,
+  "cc": 2,
+  "nloc": 19,
+  "params": 7
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "create_client",
+  "line": 1565,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 1633,
+  "cc": 7,
+  "nloc": 35,
+  "params": 11
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "create_client",
+  "line": 1673,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate",
+  "line": 1679,
+  "cc": 7,
+  "nloc": 40,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate_stream",
+  "line": 1721,
+  "cc": 9,
+  "nloc": 50,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 1799,
+  "cc": 4,
+  "nloc": 29,
+  "params": 10
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "create_client",
+  "line": 1832,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate_stream",
+  "line": 1842,
+  "cc": 9,
+  "nloc": 50,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate",
+  "line": 1894,
+  "cc": 4,
+  "nloc": 36,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 1961,
+  "cc": 1,
+  "nloc": 20,
+  "params": 8
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 2010,
+  "cc": 3,
+  "nloc": 20,
+  "params": 8
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 2053,
+  "cc": 4,
+  "nloc": 24,
+  "params": 8
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "create_client",
+  "line": 2079,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "__init__",
+  "line": 2174,
+  "cc": 3,
+  "nloc": 22,
+  "params": 6
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "_prepare_completion_kwargs",
+  "line": 2202,
+  "cc": 7,
+  "nloc": 32,
+  "params": 9
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "create_client",
+  "line": 2250,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.models",
+  "component": "smolagents.models",
+  "file": "src/smolagents/models.py",
+  "function": "generate",
+  "line": 2260,
+  "cc": 8,
+  "nloc": 40,
+  "params": 6
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "__post_init__",
+  "line": 46,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "dict",
+  "line": 49,
+  "cc": 1,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "duration",
+  "line": 67,
+  "cc": 2,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "dict",
+  "line": 70,
+  "cc": 1,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "__repr__",
+  "line": 77,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "__init__",
+  "line": 82,
+  "cc": 1,
+  "nloc": 6,
+  "params": 3
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "get_total_token_counts",
+  "line": 89,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "reset",
+  "line": 95,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "update_metrics",
+  "line": 100,
+  "cc": 2,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "__init__",
+  "line": 131,
+  "cc": 2,
+  "nloc": 6,
+  "params": 3
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "log",
+  "line": 138,
+  "cc": 3,
+  "nloc": 5,
+  "params": 4
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "log_error",
+  "line": 149,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "log_markdown",
+  "line": 152,
+  "cc": 2,
+  "nloc": 21,
+  "params": 5
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "log_code",
+  "line": 174,
+  "cc": 1,
+  "nloc": 15,
+  "params": 4
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "log_rule",
+  "line": 190,
+  "cc": 1,
+  "nloc": 9,
+  "params": 3
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "log_task",
+  "line": 200,
+  "cc": 2,
+  "nloc": 15,
+  "params": 5
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "log_messages",
+  "line": 220,
+  "cc": 2,
+  "nloc": 11,
+  "params": 3
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "visualize_agent_tree.create_tools_section",
+  "line": 233,
+  "cc": 4,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "visualize_agent_tree.get_agent_headline",
+  "line": 248,
+  "cc": 2,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "visualize_agent_tree.build_agent_tree",
+  "line": 252,
+  "cc": 4,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "smolagents.monitoring",
+  "component": "smolagents.monitoring",
+  "file": "src/smolagents/monitoring.py",
+  "function": "visualize_agent_tree",
+  "line": 232,
+  "cc": 2,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "__init__",
+  "line": 71,
+  "cc": 1,
+  "nloc": 11,
+  "params": 4
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "run_code_raise_errors",
+  "line": 83,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "send_tools",
+  "line": 95,
+  "cc": 8,
+  "nloc": 18,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "send_variables",
+  "line": 116,
+  "cc": 2,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "__call__",
+  "line": 134,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "install_packages",
+  "line": 138,
+  "cc": 3,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_patch_final_answer_with_exception.forward._to_json_safe",
+  "line": 182,
+  "cc": 31,
+  "nloc": 63,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_patch_final_answer_with_exception.forward._serialize_with_fallback",
+  "line": 261,
+  "cc": 4,
+  "nloc": 14,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_patch_final_answer_with_exception.forward.__init__",
+  "line": 283,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_patch_final_answer_with_exception.forward",
+  "line": 171,
+  "cc": 1,
+  "nloc": 12,
+  "params": 3
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_patch_final_answer_with_exception",
+  "line": 146,
+  "cc": 1,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_deserialize_final_answer",
+  "line": 310,
+  "cc": 4,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "__init__",
+  "line": 354,
+  "cc": 3,
+  "nloc": 20,
+  "params": 5
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "run_code_raise_errors",
+  "line": 377,
+  "cc": 11,
+  "nloc": 43,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "cleanup",
+  "line": 441,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_websocket_send_execute_request",
+  "line": 453,
+  "cc": 1,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_websocket_run_code_raise_errors",
+  "line": 484,
+  "cc": 10,
+  "nloc": 31,
+  "params": 4
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_create_kernel_http",
+  "line": 535,
+  "cc": 2,
+  "nloc": 15,
+  "params": 3
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "__init__",
+  "line": 575,
+  "cc": 18,
+  "nloc": 83,
+  "params": 10
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "run_code_raise_errors",
+  "line": 682,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "cleanup",
+  "line": 697,
+  "cc": 3,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "delete",
+  "line": 709,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_wait_for_server",
+  "line": 713,
+  "cc": 6,
+  "nloc": 14,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "__init__",
+  "line": 751,
+  "cc": 6,
+  "nloc": 54,
+  "params": 7
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "run_code_raise_errors",
+  "line": 816,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "cleanup",
+  "line": 831,
+  "cc": 2,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "delete",
+  "line": 836,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_wait_for_server",
+  "line": 840,
+  "cc": 6,
+  "nloc": 14,
+  "params": 3
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_strip_ansi_colors",
+  "line": 857,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "__init__",
+  "line": 885,
+  "cc": 7,
+  "nloc": 53,
+  "params": 9
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_create_sandbox",
+  "line": 957,
+  "cc": 1,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "run_code_raise_errors",
+  "line": 966,
+  "cc": 2,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "install_packages",
+  "line": 985,
+  "cc": 11,
+  "nloc": 48,
+  "params": 2
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "_delete_sandbox",
+  "line": 1046,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "cleanup",
+  "line": 1054,
+  "cc": 5,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "delete",
+  "line": 1072,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.remote_executors",
+  "component": "smolagents.remote_executors",
+  "file": "src/smolagents/remote_executors.py",
+  "function": "__del__",
+  "line": 1076,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "smolagents.serialization",
+  "component": "smolagents.serialization",
+  "file": "src/smolagents/serialization.py",
+  "function": "_get_optional_type",
+  "line": 64,
+  "cc": 3,
+  "nloc": 9,
+  "params": 3
+ },
+ {
+  "module": "smolagents.serialization",
+  "component": "smolagents.serialization",
+  "file": "src/smolagents/serialization.py",
+  "function": "to_json_safe",
+  "line": 76,
+  "cc": 43,
+  "nloc": 60,
+  "params": 1
+ },
+ {
+  "module": "smolagents.serialization",
+  "component": "smolagents.serialization",
+  "file": "src/smolagents/serialization.py",
+  "function": "from_json_safe",
+  "line": 174,
+  "cc": 28,
+  "nloc": 57,
+  "params": 1
+ },
+ {
+  "module": "smolagents.serialization",
+  "component": "smolagents.serialization",
+  "file": "src/smolagents/serialization.py",
+  "function": "dumps",
+  "line": 252,
+  "cc": 4,
+  "nloc": 22,
+  "params": 2
+ },
+ {
+  "module": "smolagents.serialization",
+  "component": "smolagents.serialization",
+  "file": "src/smolagents/serialization.py",
+  "function": "loads",
+  "line": 295,
+  "cc": 5,
+  "nloc": 32,
+  "params": 2
+ },
+ {
+  "module": "smolagents.serialization",
+  "component": "smolagents.serialization",
+  "file": "src/smolagents/serialization.py",
+  "function": "_extract_method_body",
+  "line": 349,
+  "cc": 10,
+  "nloc": 21,
+  "params": 1
+ },
+ {
+  "module": "smolagents.serialization",
+  "component": "smolagents.serialization",
+  "file": "src/smolagents/serialization.py",
+  "function": "get_safe_serializer_code",
+  "line": 377,
+  "cc": 1,
+  "nloc": 62,
+  "params": 0
+ },
+ {
+  "module": "smolagents.serialization",
+  "component": "smolagents.serialization",
+  "file": "src/smolagents/serialization.py",
+  "function": "get_deserializer_code",
+  "line": 452,
+  "cc": 3,
+  "nloc": 48,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "__init__",
+  "line": 18,
+  "cc": 1,
+  "nloc": 11,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_arguments",
+  "line": 30,
+  "cc": 4,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_Import",
+  "line": 38,
+  "cc": 3,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_ImportFrom",
+  "line": 43,
+  "cc": 4,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_Assign",
+  "line": 49,
+  "cc": 6,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_With",
+  "line": 59,
+  "cc": 4,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_ExceptHandler",
+  "line": 67,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_AnnAssign",
+  "line": 73,
+  "cc": 3,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_For",
+  "line": 80,
+  "cc": 5,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "_handle_comprehension_generators",
+  "line": 90,
+  "cc": 6,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_ListComp",
+  "line": 100,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_DictComp",
+  "line": 105,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_SetComp",
+  "line": 110,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_Attribute",
+  "line": 115,
+  "cc": 3,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_ClassDef",
+  "line": 119,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_Name",
+  "line": 124,
+  "cc": 12,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "visit_Call",
+  "line": 140,
+  "cc": 11,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "validate_tool_attributes.__init__",
+  "line": 173,
+  "cc": 1,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "validate_tool_attributes.visit_FunctionDef",
+  "line": 182,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "validate_tool_attributes.visit_Assign",
+  "line": 190,
+  "cc": 12,
+  "nloc": 21,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "validate_tool_attributes._check_init_function_parameters",
+  "line": 217,
+  "cc": 5,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tool_validation",
+  "component": "smolagents.tool_validation",
+  "file": "src/smolagents/tool_validation.py",
+  "function": "validate_tool_attributes",
+  "line": 157,
+  "cc": 10,
+  "nloc": 39,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "validate_after_init.new_init",
+  "line": 74,
+  "cc": 1,
+  "nloc": 3,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "validate_after_init",
+  "line": 70,
+  "cc": 1,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "__call__",
+  "line": 102,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "__init__",
+  "line": 142,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "__init_subclass__",
+  "line": 145,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "validate_arguments",
+  "line": 149,
+  "cc": 25,
+  "nloc": 70,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "forward",
+  "line": 233,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "__call__",
+  "line": 236,
+  "cc": 9,
+  "nloc": 14,
+  "params": 4
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "setup",
+  "line": 256,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "to_code_prompt",
+  "line": 263,
+  "cc": 8,
+  "nloc": 21,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "to_tool_calling_prompt",
+  "line": 294,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "to_dict.add_self_argument.replacement",
+  "line": 335,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "to_dict.add_self_argument",
+  "line": 331,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "to_dict",
+  "line": 297,
+  "cc": 11,
+  "nloc": 47,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_dict",
+  "line": 373,
+  "cc": 3,
+  "nloc": 7,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "save",
+  "line": 395,
+  "cc": 2,
+  "nloc": 7,
+  "params": 4
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "_write_file",
+  "line": 422,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "push_to_hub",
+  "line": 426,
+  "cc": 1,
+  "nloc": 18,
+  "params": 6
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "_initialize_hub_repo",
+  "line": 466,
+  "cc": 1,
+  "nloc": 11,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "_prepare_hub_files",
+  "line": 479,
+  "cc": 1,
+  "nloc": 16,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "_get_tool_code",
+  "line": 500,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "_get_gradio_app_code",
+  "line": 504,
+  "cc": 1,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "_get_requirements",
+  "line": 517,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_hub",
+  "line": 522,
+  "cc": 2,
+  "nloc": 25,
+  "params": 5
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_code",
+  "line": 577,
+  "cc": 8,
+  "nloc": 18,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_space.__init__",
+  "line": 653,
+  "cc": 13,
+  "nloc": 56,
+  "params": 6
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_space.is_file_parameter",
+  "line": 717,
+  "cc": 2,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_space.sanitize_argument_for_prediction",
+  "line": 727,
+  "cc": 8,
+  "nloc": 14,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_space.reject_file_objects.reject",
+  "line": 750,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_space.reject_file_objects",
+  "line": 744,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_space.preprocess_argument",
+  "line": 757,
+  "cc": 3,
+  "nloc": 6,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_space.forward",
+  "line": 764,
+  "cc": 13,
+  "nloc": 21,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_space",
+  "line": 605,
+  "cc": 1,
+  "nloc": 25,
+  "params": 5
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_gradio.__init__",
+  "line": 804,
+  "cc": 2,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_gradio",
+  "line": 797,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_langchain.__init__",
+  "line": 826,
+  "cc": 3,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_langchain.forward",
+  "line": 838,
+  "cc": 3,
+  "nloc": 7,
+  "params": 3
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_langchain",
+  "line": 818,
+  "cc": 1,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "launch_gradio_demo.tool_forward",
+  "line": 871,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "launch_gradio_demo",
+  "line": 849,
+  "cc": 3,
+  "nloc": 30,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "load_tool",
+  "line": 895,
+  "cc": 1,
+  "nloc": 14,
+  "params": 5
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "add_description.inner",
+  "line": 942,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "add_description",
+  "line": 937,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "__init__",
+  "line": 961,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_hub",
+  "line": 965,
+  "cc": 4,
+  "nloc": 10,
+  "params": 4
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "from_mcp",
+  "line": 1006,
+  "cc": 7,
+  "nloc": 39,
+  "params": 4
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "tool.__init__",
+  "line": 1136,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "tool.wrapped_function",
+  "line": 1152,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "tool",
+  "line": 1116,
+  "cc": 16,
+  "nloc": 74,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "__init__",
+  "line": 1274,
+  "cc": 8,
+  "nloc": 32,
+  "params": 9
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "setup",
+  "line": 1310,
+  "cc": 10,
+  "nloc": 24,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "encode",
+  "line": 1346,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "forward",
+  "line": 1352,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "decode",
+  "line": 1361,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "__call__",
+  "line": 1367,
+  "cc": 8,
+  "nloc": 17,
+  "params": 4
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "get_tools_definition_code",
+  "line": 1390,
+  "cc": 3,
+  "nloc": 23,
+  "params": 1
+ },
+ {
+  "module": "smolagents.tools",
+  "component": "smolagents.tools",
+  "file": "src/smolagents/tools.py",
+  "function": "validate_tool_arguments",
+  "line": 1416,
+  "cc": 16,
+  "nloc": 25,
+  "params": 2
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "_is_package_available",
+  "line": 45,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "sanitize_for_rich",
+  "line": 64,
+  "cc": 8,
+  "nloc": 19,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "__init__",
+  "line": 95,
+  "cc": 1,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "dict",
+  "line": 100,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "make_json_serializable",
+  "line": 140,
+  "cc": 15,
+  "nloc": 20,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "parse_json_blob",
+  "line": 166,
+  "cc": 5,
+  "nloc": 21,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "extract_code_from_text",
+  "line": 189,
+  "cc": 3,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "parse_code_blobs",
+  "line": 198,
+  "cc": 6,
+  "nloc": 39,
+  "params": 2
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "truncate_content",
+  "line": 257,
+  "cc": 3,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "__init__",
+  "line": 271,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "visit_Import",
+  "line": 274,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "visit_ImportFrom",
+  "line": 280,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "instance_to_source",
+  "line": 287,
+  "cc": 30,
+  "nloc": 63,
+  "params": 2
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "get_source",
+  "line": 378,
+  "cc": 12,
+  "nloc": 26,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "encode_image_base64",
+  "line": 432,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "make_image_url",
+  "line": 438,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "make_init_file",
+  "line": 442,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "is_valid_name",
+  "line": 449,
+  "cc": 3,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "create_agent_gradio_app_template",
+  "line": 492,
+  "cc": 2,
+  "nloc": 5,
+  "params": 0
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "__init__",
+  "line": 514,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "throttle",
+  "line": 519,
+  "cc": 3,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "__init__",
+  "line": 533,
+  "cc": 1,
+  "nloc": 19,
+  "params": 9
+ },
+ {
+  "module": "smolagents.utils",
+  "component": "smolagents.utils",
+  "file": "src/smolagents/utils.py",
+  "function": "__call__",
+  "line": 553,
+  "cc": 12,
+  "nloc": 39,
+  "params": 4
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "parse_arguments",
+  "line": 27,
+  "cc": 1,
+  "nloc": 37,
+  "params": 0
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "save_screenshot",
+  "line": 66,
+  "cc": 6,
+  "nloc": 17,
+  "params": 2
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "_escape_xpath_string",
+  "line": 87,
+  "cc": 4,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "search_item_ctrl_f",
+  "line": 106,
+  "cc": 2,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "go_back",
+  "line": 125,
+  "cc": 1,
+  "nloc": 2,
+  "params": 0
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "close_popups",
+  "line": 131,
+  "cc": 1,
+  "nloc": 2,
+  "params": 0
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "initialize_driver",
+  "line": 138,
+  "cc": 1,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "initialize_agent",
+  "line": 148,
+  "cc": 1,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "run_webagent",
+  "line": 217,
+  "cc": 1,
+  "nloc": 15,
+  "params": 6
+ },
+ {
+  "module": "smolagents.vision_web_browser",
+  "component": "smolagents.vision_web_browser",
+  "file": "src/smolagents/vision_web_browser.py",
+  "function": "main",
+  "line": 240,
+  "cc": 1,
+  "nloc": 3,
+  "params": 0
+ }
+]
