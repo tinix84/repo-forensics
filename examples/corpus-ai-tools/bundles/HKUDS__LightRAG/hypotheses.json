@@ -1,0 +1,313 @@
+{
+  "schema_version": "0.2.0",
+  "commit_sha": "b0ca8a0e2af907561d347cca3b789fed0900b97f",
+  "evidence_digest": "sha256:e2adf146bf9791d09fe52425e2123587",
+  "components": [
+    {
+      "name": "lightrag (root modules)",
+      "responsibility": "Core operations: extract entities and relations with a model, merge them into a graph, search graph and vectors, and generate the answer.",
+      "roles": [
+        "knowledge-graph",
+        "retrieval",
+        "generation"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0263",
+        "EV-0232",
+        "EV-0228"
+      ],
+      "files_read": [
+        "lightrag/operate.py",
+        "lightrag/pipeline.py"
+      ]
+    },
+    {
+      "name": "lightrag.lightrag",
+      "responsibility": "The LightRAG class: wires storages and models together and exposes insert and query.",
+      "roles": [
+        "orchestration"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0268"
+      ],
+      "files_read": [
+        "lightrag/lightrag.py"
+      ]
+    },
+    {
+      "name": "lightrag.kg",
+      "responsibility": "Interchangeable backends for key-value, graph, vector and document-status storage, resolved by name.",
+      "roles": [
+        "persistence",
+        "retrieval"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0262",
+        "EV-0232",
+        "EV-0230",
+        "EV-0242",
+        "EV-0238",
+        "EV-0239",
+        "EV-0240"
+      ],
+      "files_read": [
+        "lightrag/kg/factory.py",
+        "lightrag/kg/__init__.py",
+        "lightrag/kg/networkx_impl.py"
+      ]
+    },
+    {
+      "name": "lightrag.llm",
+      "responsibility": "Model bindings for hosted and local providers, covering both completion and embeddings.",
+      "roles": [
+        "llm-provider-adapter"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0267",
+        "EV-0218",
+        "EV-0219",
+        "EV-0220",
+        "EV-0221"
+      ],
+      "files_read": [
+        "lightrag/llm/openai.py",
+        "lightrag/llm/bedrock.py"
+      ]
+    },
+    {
+      "name": "lightrag.api",
+      "responsibility": "FastAPI server with document, query and graph routes and Ollama- and OpenAI-compatible endpoints.",
+      "roles": [
+        "interface-http-api"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0265",
+        "EV-0248"
+      ],
+      "files_read": [
+        "lightrag/api/lightrag_server.py"
+      ]
+    },
+    {
+      "name": "lightrag.parser",
+      "responsibility": "Registry of document parsers, imported only when a document needs one.",
+      "roles": [
+        "ingestion"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0264"
+      ],
+      "files_read": [
+        "lightrag/parser/registry.py",
+        "lightrag/parser/plugins.py"
+      ]
+    },
+    {
+      "name": "lightrag.chunker",
+      "responsibility": "Built-in chunking strategies plus chunkers supplied by installed plugins.",
+      "roles": [
+        "chunking-indexing",
+        "plugin-host"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0269"
+      ],
+      "files_read": [
+        "lightrag/chunker/registry.py",
+        "lightrag/chunker/plugins.py"
+      ]
+    },
+    {
+      "name": "lightrag_cli",
+      "responsibility": "Client for a running server, including an MCP adapter that exposes it as tools.",
+      "roles": [
+        "interface-cli",
+        "tool-execution"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0271",
+        "EV-0229"
+      ],
+      "files_read": [
+        "lightrag-cli/lightrag_cli/mcp_server.py"
+      ]
+    }
+  ],
+  "architecture_hypotheses": [
+    {
+      "id": "HY-01",
+      "pattern_id": "graph-rag",
+      "pattern": "graph-rag",
+      "claim": "Answers use entities and relations that a model extracted into a graph, found by vector search and optionally combined with text chunks.",
+      "status": "SUPPORTED",
+      "confidence": 0.93,
+      "evidence_ids": [
+        "EV-0232",
+        "EV-0263",
+        "EV-0262"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "searched for community detection (Leiden, Louvain, community reports): none, so unlike microsoft/graphrag there are no pre-computed community summaries",
+        "a 'naive' chunk-only mode also exists, so graph use is optional per query"
+      ],
+      "how_to_falsify": "Show that kg_query builds its context without reading the graph storage."
+    },
+    {
+      "id": "HY-02",
+      "pattern_id": "pipeline",
+      "pattern": "pipeline",
+      "claim": "Documents move through parse, analyze and process queues, each with its own workers.",
+      "status": "SUPPORTED",
+      "confidence": 0.88,
+      "evidence_ids": [
+        "EV-0263",
+        "EV-0264",
+        "EV-0269"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "the query path is separate and does not use these queues"
+      ],
+      "how_to_falsify": "Show that documents are parsed and extracted in one call with no queue between stages."
+    },
+    {
+      "id": "HY-03",
+      "pattern_id": "client-server",
+      "pattern": "client-server",
+      "claim": "A FastAPI server exposes documents, queries and the graph to separate clients.",
+      "status": "SUPPORTED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0248",
+        "EV-0265",
+        "EV-0271"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "the core class can also be used as a library without the server"
+      ],
+      "how_to_falsify": "Show that lightrag_cli runs queries without contacting a server."
+    },
+    {
+      "id": "HY-04",
+      "pattern_id": "plugin",
+      "pattern": "plugin",
+      "claim": "Storage backends are chosen by name and imported on demand; parsers and chunkers can also come from installed entry points.",
+      "status": "INFERRED",
+      "confidence": 0.7,
+      "evidence_ids": [
+        "EV-0252",
+        "EV-0262",
+        "EV-0269"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "storage backends come from a fixed table in the package, a weaker form of plugin than entry points"
+      ],
+      "how_to_falsify": "Show that lightrag.parser.plugins and lightrag.chunker.plugins never load external entry points."
+    }
+  ],
+  "primitive_roles": [
+    {
+      "signature": "networkx",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0232"
+      ],
+      "rationale": "Default graph storage: it holds and persists the graph; no graph algorithm such as clustering or ranking was found."
+    },
+    {
+      "signature": "openai",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0218"
+      ],
+      "rationale": "One of many bindings chosen by configuration."
+    },
+    {
+      "signature": "tiktoken",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0228"
+      ],
+      "rationale": "Token budgets for chunks and context."
+    },
+    {
+      "signature": "postgres",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0238"
+      ],
+      "rationale": "Optional storage backend chosen by configuration."
+    },
+    {
+      "signature": "faiss",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0230"
+      ],
+      "rationale": "Optional vector backend; the default is NanoVectorDB, which the signatures do not cover."
+    },
+    {
+      "signature": "s3",
+      "role": "INCIDENTAL",
+      "evidence_ids": [
+        "EV-0245"
+      ],
+      "rationale": "aioboto3 is used only as a Bedrock runtime client for model calls; no object storage is accessed, so the object-store primitive is a false match here."
+    },
+    {
+      "signature": "llama-index",
+      "role": "INCIDENTAL",
+      "evidence_ids": [
+        "EV-0227"
+      ],
+      "rationale": "An optional model binding, not the retrieval path."
+    },
+    {
+      "signature": "langchain",
+      "role": "INCIDENTAL",
+      "evidence_ids": [
+        "EV-0226"
+      ],
+      "rationale": "The matched calls are in the evaluation module; separately, one chunking strategy uses langchain-text-splitters, which the signature does not cover."
+    }
+  ],
+  "ai_assessment": {
+    "classification": "AI_CORE",
+    "deterministic_core": [
+      "graph merging and storage",
+      "vector search",
+      "token budgeting",
+      "document parsing and chunking"
+    ],
+    "evidence_ids": [
+      "EV-0218",
+      "EV-0263"
+    ],
+    "rationale": "A model both builds the graph and writes the answers."
+  },
+  "unknowns": [
+    {
+      "question": "Which storage and model backends does a deployment use?",
+      "reason": "Selected by configuration at start-up."
+    }
+  ]
+}

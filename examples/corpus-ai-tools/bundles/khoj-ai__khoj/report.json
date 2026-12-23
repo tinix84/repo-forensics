@@ -1,0 +1,4748 @@
+{
+  "schema_version": "0.2.0",
+  "tool": {
+    "name": "repo-forensics",
+    "version": "0.2.0",
+    "tier": 1,
+    "requested_tier": 1,
+    "notes": []
+  },
+  "provenance": {
+    "url": "https://github.com/khoj-ai/khoj",
+    "commit_sha": "df727c9994dabfe12139b5bbcb55bf05280306e9",
+    "requested_ref": "df727c9994dabfe12139b5bbcb55bf05280306e9",
+    "default_branch": null,
+    "dirty": false,
+    "analyzed_at": "2026-12-23T10:39:54+00:00",
+    "license": "AGPL-3.0",
+    "license_file": "LICENSE",
+    "pinned": true,
+    "clone_path": "/tmp/w2/khoj/repo"
+  },
+  "fingerprint": {
+    "languages": {
+      "Python": {
+        "kind": "programming",
+        "files": 262,
+        "code_lines": 34581,
+        "comment_lines": 3264,
+        "blank_lines": 7029,
+        "source_code_lines": 24531,
+        "source_share": 0.4876,
+        "code_lines_by_class": {
+          "source": 24531,
+          "migrations": 3216,
+          "test": 6834
+        }
+      },
+      "TypeScript": {
+        "kind": "programming",
+        "files": 101,
+        "code_lines": 23700,
+        "comment_lines": 938,
+        "blank_lines": 2479,
+        "source_code_lines": 23700,
+        "source_share": 0.4711,
+        "code_lines_by_class": {
+          "source": 23700
+        }
+      },
+      "JavaScript": {
+        "kind": "programming",
+        "files": 20,
+        "code_lines": 11844,
+        "comment_lines": 1106,
+        "blank_lines": 709,
+        "source_code_lines": 1672,
+        "source_share": 0.0332,
+        "code_lines_by_class": {
+          "docs": 237,
+          "generated": 9935,
+          "source": 1672
+        }
+      },
+      "CSS": {
+        "kind": "markup",
+        "files": 27,
+        "code_lines": 5327,
+        "comment_lines": 0,
+        "blank_lines": 841,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "docs": 86,
+          "other": 5236,
+          "generated": 5
+        }
+      },
+      "HTML": {
+        "kind": "markup",
+        "files": 14,
+        "code_lines": 3847,
+        "comment_lines": 0,
+        "blank_lines": 462,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "other": 2146,
+          "test": 1701
+        }
+      },
+      "Markdown": {
+        "kind": "docs",
+        "files": 44,
+        "code_lines": 1285,
+        "comment_lines": 0,
+        "blank_lines": 496,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "docs": 1259,
+          "test": 26
+        }
+      },
+      "Shell": {
+        "kind": "programming",
+        "files": 2,
+        "code_lines": 262,
+        "comment_lines": 76,
+        "blank_lines": 57,
+        "source_code_lines": 262,
+        "source_share": 0.0052,
+        "code_lines_by_class": {
+          "source": 262
+        }
+      },
+      "Dockerfile": {
+        "kind": "programming",
+        "files": 3,
+        "code_lines": 77,
+        "comment_lines": 39,
+        "blank_lines": 15,
+        "source_code_lines": 77,
+        "source_share": 0.0015,
+        "code_lines_by_class": {
+          "source": 77
+        }
+      },
+      "Java": {
+        "kind": "programming",
+        "files": 3,
+        "code_lines": 64,
+        "comment_lines": 5,
+        "blank_lines": 26,
+        "source_code_lines": 64,
+        "source_share": 0.0013,
+        "code_lines_by_class": {
+          "source": 64
+        }
+      },
+      "JSON": {
+        "kind": "data",
+        "files": 27,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0,
+          "docs": 0
+        }
+      },
+      "YAML": {
+        "kind": "data",
+        "files": 21,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0,
+          "test": 0
+        }
+      },
+      "TOML": {
+        "kind": "data",
+        "files": 1,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0
+        }
+      },
+      "INI": {
+        "kind": "data",
+        "files": 1,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0
+        }
+      },
+      "XML": {
+        "kind": "data",
+        "files": 6,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0
+        }
+      }
+    },
+    "analysis_coverage": {
+      "Python": "deep",
+      "TypeScript": "fingerprint-only",
+      "JavaScript": "fingerprint-only",
+      "Shell": "fingerprint-only",
+      "Dockerfile": "fingerprint-only",
+      "Java": "fingerprint-only"
+    },
+    "file_classes": {
+      "source": 231,
+      "config": 47,
+      "other": 131,
+      "docs": 106,
+      "generated": 9,
+      "test": 71,
+      "auxiliary": 6,
+      "migrations": 116
+    },
+    "files_total": 717,
+    "manifests": [
+      {
+        "path": ".devcontainer/Dockerfile",
+        "ecosystem": "container",
+        "build_system": "docker"
+      },
+      {
+        "path": "Dockerfile",
+        "ecosystem": "container",
+        "build_system": "docker"
+      },
+      {
+        "path": "docker-compose.yml",
+        "ecosystem": "container",
+        "build_system": "docker-compose"
+      },
+      {
+        "path": "documentation/package.json",
+        "ecosystem": "javascript",
+        "build_system": "npm"
+      },
+      {
+        "path": "pyproject.toml",
+        "ecosystem": "python",
+        "build_system": "pyproject",
+        "build_backend": "hatchling.build"
+      },
+      {
+        "path": "src/interface/android/app/build.gradle",
+        "ecosystem": "java",
+        "build_system": "gradle"
+      },
+      {
+        "path": "src/interface/android/build.gradle",
+        "ecosystem": "java",
+        "build_system": "gradle"
+      },
+      {
+        "path": "src/interface/desktop/package.json",
+        "ecosystem": "javascript",
+        "build_system": "npm"
+      },
+      {
+        "path": "src/interface/obsidian/package.json",
+        "ecosystem": "javascript",
+        "build_system": "npm"
+      },
+      {
+        "path": "src/interface/obsidian/tsconfig.json",
+        "ecosystem": "typescript",
+        "build_system": "tsc"
+      },
+      {
+        "path": "src/interface/web/package.json",
+        "ecosystem": "javascript",
+        "build_system": "npm"
+      },
+      {
+        "path": "src/interface/web/tsconfig.json",
+        "ecosystem": "typescript",
+        "build_system": "tsc"
+      },
+      {
+        "path": "src/telemetry/Dockerfile",
+        "ecosystem": "container",
+        "build_system": "docker"
+      },
+      {
+        "path": "src/telemetry/requirements.txt",
+        "ecosystem": "python",
+        "build_system": "pip-requirements"
+      }
+    ],
+    "build_systems": [
+      "docker",
+      "docker-compose",
+      "gradle",
+      "hatchling",
+      "npm",
+      "pip-requirements",
+      "pyproject",
+      "tsc",
+      "uv",
+      "yarn"
+    ],
+    "package_roots": [
+      {
+        "dir": ".",
+        "manifests": [
+          "pyproject.toml"
+        ]
+      },
+      {
+        "dir": "documentation",
+        "manifests": [
+          "package.json"
+        ]
+      },
+      {
+        "dir": "src/interface/android",
+        "manifests": [
+          "build.gradle"
+        ]
+      },
+      {
+        "dir": "src/interface/android/app",
+        "manifests": [
+          "build.gradle"
+        ]
+      },
+      {
+        "dir": "src/interface/desktop",
+        "manifests": [
+          "package.json"
+        ]
+      },
+      {
+        "dir": "src/interface/obsidian",
+        "manifests": [
+          "package.json"
+        ]
+      },
+      {
+        "dir": "src/interface/web",
+        "manifests": [
+          "package.json"
+        ]
+      }
+    ],
+    "multi_package": true,
+    "ci": [
+      ".github/workflows/auto-triage.yml",
+      ".github/workflows/build_khoj_el.yml",
+      ".github/workflows/codespell.yml",
+      ".github/workflows/desktop.yml",
+      ".github/workflows/dockerize.yml",
+      ".github/workflows/dockerize_telemetry_server.yml",
+      ".github/workflows/github_pages_deploy.yml",
+      ".github/workflows/pr-gate.yml",
+      ".github/workflows/pre-commit.yml",
+      ".github/workflows/pypi.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/run_evals.yml",
+      ".github/workflows/test.yml",
+      ".github/workflows/test_khoj_el.yml"
+    ]
+  },
+  "entrypoints": [
+    {
+      "name": "khoj",
+      "type": "cli",
+      "module": "khoj.main",
+      "spec": "khoj.main:run",
+      "path": "src/khoj/main.py",
+      "detection": "declared console script",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0119"
+    },
+    {
+      "name": null,
+      "type": "http",
+      "module": "khoj.app.asgi",
+      "spec": null,
+      "path": "src/khoj/app/asgi.py",
+      "detection": "call `django.core.asgi.get_asgi_application`",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0120"
+    },
+    {
+      "name": null,
+      "type": "scheduled-job",
+      "module": "khoj.configure",
+      "spec": null,
+      "path": "src/khoj/configure.py",
+      "detection": "call `schedule.every`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0121"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": "khoj.main",
+      "spec": null,
+      "path": "src/khoj/main.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0122"
+    },
+    {
+      "name": null,
+      "type": "http",
+      "module": "khoj.main",
+      "spec": null,
+      "path": "src/khoj/main.py",
+      "detection": "call `fastapi.FastAPI`",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0123"
+    },
+    {
+      "name": null,
+      "type": "scheduled-job",
+      "module": "khoj.main",
+      "spec": null,
+      "path": "src/khoj/main.py",
+      "detection": "call `apscheduler.schedulers.background.BackgroundScheduler`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0124"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": "khoj.manage",
+      "spec": null,
+      "path": "src/khoj/manage.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0125"
+    },
+    {
+      "name": null,
+      "type": "scheduled-job",
+      "module": "khoj.routers.api_automation",
+      "spec": null,
+      "path": "src/khoj/routers/api_automation.py",
+      "detection": "call `apscheduler.triggers.cron.CronTrigger.from_crontab`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0126"
+    },
+    {
+      "name": null,
+      "type": "scheduled-job",
+      "module": "khoj.routers.helpers",
+      "spec": null,
+      "path": "src/khoj/routers/helpers.py",
+      "detection": "call `apscheduler.triggers.cron.CronTrigger.from_crontab`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0127"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": "khoj.utils.cli",
+      "spec": null,
+      "path": "src/khoj/utils/cli.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0128"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": "telemetry.telemetry",
+      "spec": null,
+      "path": "src/telemetry/telemetry.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0129"
+    },
+    {
+      "name": null,
+      "type": "http",
+      "module": "telemetry.telemetry",
+      "spec": null,
+      "path": "src/telemetry/telemetry.py",
+      "detection": "call `fastapi.FastAPI`",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0130"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": "telemetry.telemetry",
+      "spec": null,
+      "path": "src/telemetry/telemetry.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0131"
+    },
+    {
+      "name": null,
+      "type": "library-api",
+      "module": "khoj",
+      "spec": null,
+      "path": "src/khoj/__init__.py",
+      "detection": "importable top-level package declared by a package manifest",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0132"
+    }
+  ],
+  "repo_shape": {
+    "hypothesis": [
+      "service (HTTP)",
+      "CLI application",
+      "library (importable package)"
+    ],
+    "status": "INFERRED",
+    "evidence_id": "EV-0177"
+  },
+  "dependencies": {
+    "declared": [
+      {
+        "name": "beautifulsoup4",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "beautifulsoup4 ~= 4.12.3"
+      },
+      {
+        "name": "dateparser",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "dateparser >= 1.1.1"
+      },
+      {
+        "name": "defusedxml",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "defusedxml == 0.7.1"
+      },
+      {
+        "name": "fastapi",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "fastapi >= 0.110.0"
+      },
+      {
+        "name": "python-multipart",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "python-multipart >= 0.0.31"
+      },
+      {
+        "name": "jinja2",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "jinja2 == 3.1.6"
+      },
+      {
+        "name": "openai",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "openai >= 3.74.1, < 4.0.0"
+      },
+      {
+        "name": "tiktoken",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "tiktoken >= 0.3.2"
+      },
+      {
+        "name": "tenacity",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "tenacity >= 9.0.0"
+      },
+      {
+        "name": "magika",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "magika ~= 0.5.1"
+      },
+      {
+        "name": "pillow",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pillow >= 13.0.0"
+      },
+      {
+        "name": "pydantic",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pydantic[email] >= 2.0.0"
+      },
+      {
+        "name": "pyyaml",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pyyaml ~= 6.0"
+      },
+      {
+        "name": "rich",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "rich >= 13.3.1"
+      },
+      {
+        "name": "click",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "click < 8.2.2"
+      },
+      {
+        "name": "schedule",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "schedule == 1.1.0"
+      },
+      {
+        "name": "sentence-transformers",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "sentence-transformers == 3.4.1"
+      },
+      {
+        "name": "einops",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "einops == 0.8.0"
+      },
+      {
+        "name": "transformers",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "transformers >= 4.53.0"
+      },
+      {
+        "name": "torch",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "torch == 2.6.0"
+      },
+      {
+        "name": "uvicorn",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "uvicorn >= 0.31.1"
+      },
+      {
+        "name": "aiohttp",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "aiohttp ~= 3.14.4"
+      },
+      {
+        "name": "langchain-text-splitters",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "langchain-text-splitters == 0.3.11"
+      },
+      {
+        "name": "langchain-community",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "langchain-community == 0.3.31"
+      },
+      {
+        "name": "requests",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "requests >= 2.33.0"
+      },
+      {
+        "name": "anyio",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "anyio >= 4.14.2, < 5"
+      },
+      {
+        "name": "pymupdf",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pymupdf == 1.24.11"
+      },
+      {
+        "name": "django",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "django == 5.2.20"
+      },
+      {
+        "name": "django-unfold",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "django-unfold == 0.42.0"
+      },
+      {
+        "name": "authlib",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "authlib == 1.9.12"
+      },
+      {
+        "name": "itsdangerous",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "itsdangerous == 2.1.2"
+      },
+      {
+        "name": "httpx",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "httpx == 0.28.1"
+      },
+      {
+        "name": "httpx2",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "httpx2 >= 2.12.0, < 3.0.0"
+      },
+      {
+        "name": "pgvector",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pgvector == 0.2.4"
+      },
+      {
+        "name": "psycopg2-binary",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "psycopg2-binary == 2.9.9"
+      },
+      {
+        "name": "lxml",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "lxml == 6.1.0"
+      },
+      {
+        "name": "tzdata",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "tzdata == 2023.3"
+      },
+      {
+        "name": "rapidocr-onnxruntime",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "rapidocr-onnxruntime == 1.4.4"
+      },
+      {
+        "name": "openai-whisper",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "openai-whisper >= 20231117"
+      },
+      {
+        "name": "django-phonenumber-field",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "django-phonenumber-field == 7.3.0"
+      },
+      {
+        "name": "phonenumbers",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "phonenumbers == 8.13.27"
+      },
+      {
+        "name": "markdownify",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "markdownify ~= 0.14.1"
+      },
+      {
+        "name": "markdown-it-py",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "markdown-it-py ~= 3.0.0"
+      },
+      {
+        "name": "websockets",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "websockets == 13.0"
+      },
+      {
+        "name": "psutil",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "psutil >= 5.8.0"
+      },
+      {
+        "name": "huggingface-hub",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "huggingface-hub[hf_xet] >= 0.22.2"
+      },
+      {
+        "name": "apscheduler",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "apscheduler ~= 3.10.0"
+      },
+      {
+        "name": "pytz",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pytz ~= 2024.1"
+      },
+      {
+        "name": "cron-descriptor",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "cron-descriptor == 1.4.3"
+      },
+      {
+        "name": "django-apscheduler",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "django_apscheduler == 0.7.0"
+      },
+      {
+        "name": "anthropic",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "anthropic == 2.23.0"
+      },
+      {
+        "name": "docx2txt",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "docx2txt == 0.8"
+      },
+      {
+        "name": "google-genai",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "google-genai == 3.12.0"
+      },
+      {
+        "name": "google-auth",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "google-auth ~= 2.63.7"
+      },
+      {
+        "name": "pyjson5",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pyjson5 == 1.6.7"
+      },
+      {
+        "name": "resend",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "resend == 1.2.0"
+      },
+      {
+        "name": "email-validator",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "email-validator == 2.2.0"
+      },
+      {
+        "name": "e2b-code-interpreter",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "e2b-code-interpreter ~= 1.0.0"
+      },
+      {
+        "name": "mcp",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "mcp >= 1.30.0, < 2"
+      },
+      {
+        "name": "pyasn1",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pyasn1 >= 0.6.5"
+      },
+      {
+        "name": "gunicorn",
+        "scope": "optional:prod",
+        "manifest": "pyproject.toml",
+        "raw": "gunicorn == 22.0.0"
+      },
+      {
+        "name": "stripe",
+        "scope": "optional:prod",
+        "manifest": "pyproject.toml",
+        "raw": "stripe == 7.3.0"
+      },
+      {
+        "name": "twilio",
+        "scope": "optional:prod",
+        "manifest": "pyproject.toml",
+        "raw": "twilio == 8.11"
+      },
+      {
+        "name": "boto3",
+        "scope": "optional:prod",
+        "manifest": "pyproject.toml",
+        "raw": "boto3 >= 1.34.57"
+      },
+      {
+        "name": "pgserver",
+        "scope": "optional:local",
+        "manifest": "pyproject.toml",
+        "raw": "pgserver == 0.1.4"
+      },
+      {
+        "name": "khoj",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "khoj[prod,local]"
+      },
+      {
+        "name": "pytest",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "pytest >= 7.1.2"
+      },
+      {
+        "name": "pytest-xdist",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "pytest-xdist[psutil]"
+      },
+      {
+        "name": "pytest-django",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "pytest-django == 4.5.2"
+      },
+      {
+        "name": "pytest-asyncio",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "pytest-asyncio == 0.21.1"
+      },
+      {
+        "name": "freezegun",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "freezegun >= 1.2.0"
+      },
+      {
+        "name": "factory-boy",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "factory-boy >= 3.2.1"
+      },
+      {
+        "name": "mypy",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "mypy >= 1.0.1"
+      },
+      {
+        "name": "ruff",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "ruff >= 0.12.0"
+      },
+      {
+        "name": "pre-commit",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "pre-commit >= 3.0.4"
+      },
+      {
+        "name": "gitpython",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "gitpython ~= 3.2.1"
+      },
+      {
+        "name": "datasets",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "datasets"
+      },
+      {
+        "name": "pandas",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "pandas"
+      },
+      {
+        "name": "torch",
+        "scope": "dev",
+        "manifest": "pyproject.toml",
+        "raw": "torch"
+      },
+      {
+        "name": "torch",
+        "scope": "dev",
+        "manifest": "pyproject.toml",
+        "raw": "torch"
+      },
+      {
+        "name": "hatchling",
+        "scope": "build",
+        "manifest": "pyproject.toml",
+        "raw": "hatchling"
+      },
+      {
+        "name": "hatch-vcs",
+        "scope": "build",
+        "manifest": "pyproject.toml",
+        "raw": "hatch-vcs"
+      },
+      {
+        "name": "uvicorn",
+        "scope": "runtime",
+        "manifest": "src/telemetry/requirements.txt",
+        "raw": "uvicorn"
+      },
+      {
+        "name": "fastapi",
+        "scope": "runtime",
+        "manifest": "src/telemetry/requirements.txt",
+        "raw": "fastapi"
+      },
+      {
+        "name": "posthog",
+        "scope": "runtime",
+        "manifest": "src/telemetry/requirements.txt",
+        "raw": "posthog"
+      },
+      {
+        "name": "python-dotenv",
+        "scope": "runtime",
+        "manifest": "src/telemetry/requirements.txt",
+        "raw": "python-dotenv"
+      }
+    ],
+    "declared_counts": {
+      "runtime": 62,
+      "optional": 18,
+      "dev": 1,
+      "build": 2
+    },
+    "third_party_imported": [
+      {
+        "import_name": "PIL",
+        "distribution_guess": "pillow",
+        "declared_as": [
+          "pillow"
+        ],
+        "modules_importing": 6,
+        "production_modules_importing": 6,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 6
+        }
+      },
+      {
+        "import_name": "aiohttp",
+        "distribution_guess": "aiohttp",
+        "declared_as": [
+          "aiohttp",
+          "django",
+          "fastapi",
+          "httpx",
+          "requests"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "anthropic",
+        "distribution_guess": "anthropic",
+        "declared_as": [
+          "anthropic"
+        ],
+        "modules_importing": 5,
+        "production_modules_importing": 4,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "apscheduler",
+        "distribution_guess": "apscheduler",
+        "declared_as": [
+          "apscheduler"
+        ],
+        "modules_importing": 7,
+        "production_modules_importing": 6,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 8,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "asgiref",
+        "distribution_guess": "asgiref",
+        "declared_as": [],
+        "modules_importing": 15,
+        "production_modules_importing": 12,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 12,
+          "test": 3
+        }
+      },
+      {
+        "import_name": "authlib",
+        "distribution_guess": "authlib",
+        "declared_as": [
+          "authlib"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "boto3",
+        "distribution_guess": "boto3",
+        "declared_as": [
+          "boto3"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "bs4",
+        "distribution_guess": "beautifulsoup4",
+        "declared_as": [
+          "beautifulsoup4"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3
+        }
+      },
+      {
+        "import_name": "cron_descriptor",
+        "distribution_guess": "cron-descriptor",
+        "declared_as": [
+          "cron-descriptor"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3
+        }
+      },
+      {
+        "import_name": "dateparser",
+        "distribution_guess": "dateparser",
+        "declared_as": [
+          "dateparser"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "dateutil",
+        "distribution_guess": "python-dateutil",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "django",
+        "distribution_guess": "django",
+        "declared_as": [
+          "django",
+          "fastapi"
+        ],
+        "modules_importing": 20,
+        "production_modules_importing": 19,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 48,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "django_apscheduler",
+        "distribution_guess": "django-apscheduler",
+        "declared_as": [
+          "django-apscheduler"
+        ],
+        "modules_importing": 4,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 6,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "dotenv",
+        "distribution_guess": "python-dotenv",
+        "declared_as": [
+          "python-dotenv"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "e2b_code_interpreter",
+        "distribution_guess": "e2b-code-interpreter",
+        "declared_as": [
+          "e2b-code-interpreter"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "email_validator",
+        "distribution_guess": "email-validator",
+        "declared_as": [
+          "email-validator"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "factory",
+        "distribution_guess": "factory",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 1
+        }
+      },
+      {
+        "import_name": "fastapi",
+        "distribution_guess": "fastapi",
+        "declared_as": [
+          "django",
+          "fastapi"
+        ],
+        "modules_importing": 21,
+        "production_modules_importing": 17,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 29,
+          "test": 8
+        }
+      },
+      {
+        "import_name": "freezegun",
+        "distribution_guess": "freezegun",
+        "declared_as": [
+          "freezegun"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 3
+        }
+      },
+      {
+        "import_name": "git",
+        "distribution_guess": "git",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "google",
+        "distribution_guess": "google",
+        "declared_as": [
+          "google-genai"
+        ],
+        "modules_importing": 5,
+        "production_modules_importing": 4,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 9,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "httpx",
+        "distribution_guess": "httpx",
+        "declared_as": [
+          "aiohttp",
+          "httpx",
+          "requests"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "httpx2",
+        "distribution_guess": "httpx2",
+        "declared_as": [
+          "httpx2"
+        ],
+        "modules_importing": 4,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "jinja2",
+        "distribution_guess": "jinja2",
+        "declared_as": [
+          "jinja2"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "langchain_community",
+        "distribution_guess": "langchain-community",
+        "declared_as": [
+          "langchain-community"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "langchain_core",
+        "distribution_guess": "langchain-core",
+        "declared_as": [
+          "langchain-community"
+        ],
+        "modules_importing": 11,
+        "production_modules_importing": 9,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 9,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "langchain_text_splitters",
+        "distribution_guess": "langchain-text-splitters",
+        "declared_as": [
+          "langchain-text-splitters"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "magika",
+        "distribution_guess": "magika",
+        "declared_as": [
+          "magika"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "markdown_it",
+        "distribution_guess": "markdown-it",
+        "declared_as": [
+          "markdown-it-py"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "markdownify",
+        "distribution_guess": "markdownify",
+        "declared_as": [
+          "markdownify"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "mcp",
+        "distribution_guess": "mcp",
+        "declared_as": [
+          "mcp"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 4
+        }
+      },
+      {
+        "import_name": "numpy",
+        "distribution_guess": "numpy",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "openai",
+        "distribution_guess": "openai",
+        "declared_as": [
+          "openai"
+        ],
+        "modules_importing": 13,
+        "production_modules_importing": 12,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 20,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "pgserver",
+        "distribution_guess": "pgserver",
+        "declared_as": [
+          "pgserver"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "pgvector",
+        "distribution_guess": "pgvector",
+        "declared_as": [
+          "pgvector"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "phonenumber_field",
+        "distribution_guess": "phonenumber-field",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "playwright",
+        "distribution_guess": "playwright",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "posthog",
+        "distribution_guess": "posthog",
+        "declared_as": [
+          "posthog"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "psutil",
+        "distribution_guess": "psutil",
+        "declared_as": [
+          "psutil"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "pydantic",
+        "distribution_guess": "pydantic",
+        "declared_as": [
+          "pydantic"
+        ],
+        "modules_importing": 16,
+        "production_modules_importing": 14,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 15,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "pyjson5",
+        "distribution_guess": "pyjson5",
+        "declared_as": [
+          "pyjson5"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3
+        }
+      },
+      {
+        "import_name": "pytest",
+        "distribution_guess": "pytest",
+        "declared_as": [
+          "pytest"
+        ],
+        "modules_importing": 25,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 25
+        }
+      },
+      {
+        "import_name": "pytz",
+        "distribution_guess": "pytz",
+        "declared_as": [
+          "pytz"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "rapidocr_onnxruntime",
+        "distribution_guess": "rapidocr-onnxruntime",
+        "declared_as": [
+          "rapidocr-onnxruntime"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "requests",
+        "distribution_guess": "requests",
+        "declared_as": [
+          "aiohttp",
+          "httpx",
+          "requests"
+        ],
+        "modules_importing": 8,
+        "production_modules_importing": 8,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 8
+        }
+      },
+      {
+        "import_name": "resend",
+        "distribution_guess": "resend",
+        "declared_as": [
+          "resend"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "rich",
+        "distribution_guess": "rich",
+        "declared_as": [
+          "rich"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "schedule",
+        "distribution_guess": "schedule",
+        "declared_as": [
+          "schedule"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "scipy",
+        "distribution_guess": "scipy",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 1
+        }
+      },
+      {
+        "import_name": "sentence_transformers",
+        "distribution_guess": "sentence-transformers",
+        "declared_as": [
+          "sentence-transformers"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3
+        }
+      },
+      {
+        "import_name": "starlette",
+        "distribution_guess": "starlette",
+        "declared_as": [
+          "django",
+          "fastapi"
+        ],
+        "modules_importing": 14,
+        "production_modules_importing": 14,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 29
+        }
+      },
+      {
+        "import_name": "stripe",
+        "distribution_guess": "stripe",
+        "declared_as": [
+          "stripe"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "tenacity",
+        "distribution_guess": "tenacity",
+        "declared_as": [
+          "tenacity"
+        ],
+        "modules_importing": 5,
+        "production_modules_importing": 5,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5
+        }
+      },
+      {
+        "import_name": "tiktoken",
+        "distribution_guess": "tiktoken",
+        "declared_as": [
+          "tiktoken"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "torch",
+        "distribution_guess": "torch",
+        "declared_as": [
+          "torch"
+        ],
+        "modules_importing": 5,
+        "production_modules_importing": 5,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5
+        }
+      },
+      {
+        "import_name": "tqdm",
+        "distribution_guess": "tqdm",
+        "declared_as": [],
+        "modules_importing": 5,
+        "production_modules_importing": 5,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5
+        }
+      },
+      {
+        "import_name": "transformers",
+        "distribution_guess": "transformers",
+        "declared_as": [
+          "transformers"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "twilio",
+        "distribution_guess": "twilio",
+        "declared_as": [
+          "twilio"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "unfold",
+        "distribution_guess": "unfold",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "urllib3",
+        "distribution_guess": "urllib3",
+        "declared_as": [
+          "aiohttp",
+          "httpx",
+          "requests"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "uvicorn",
+        "distribution_guess": "uvicorn",
+        "declared_as": [
+          "uvicorn"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "whisper",
+        "distribution_guess": "whisper",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "yaml",
+        "distribution_guess": "pyyaml",
+        "declared_as": [
+          "pyyaml"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3
+        }
+      }
+    ],
+    "stdlib_imported": {
+      "logging": 62,
+      "typing": 59,
+      "os": 45,
+      "json": 29,
+      "datetime": 23,
+      "re": 21,
+      "asyncio": 17,
+      "pathlib": 12,
+      "urllib": 12,
+      "base64": 12,
+      "io": 11,
+      "uuid": 9,
+      "time": 9,
+      "copy": 9,
+      "math": 7,
+      "tempfile": 7,
+      "textwrap": 7,
+      "collections": 7,
+      "enum": 6,
+      "random": 6,
+      "importlib": 5,
+      "abc": 5,
+      "functools": 4,
+      "threading": 4,
+      "unittest": 4,
+      "secrets": 3,
+      "sys": 3,
+      "contextlib": 3,
+      "hashlib": 3,
+      "ast": 3,
+      "concurrent": 3,
+      "types": 3,
+      "atexit": 2,
+      "zipfile": 2,
+      "itertools": 2,
+      "mimetypes": 2,
+      "dataclasses": 2,
+      "platform": 2,
+      "subprocess": 2,
+      "argparse": 2,
+      "__future__": 2,
+      "csv": 1,
+      "traceback": 1,
+      "locale": 1,
+      "warnings": 1,
+      "fnmatch": 1,
+      "calendar": 1,
+      "ipaddress": 1,
+      "gzip": 1,
+      "sqlite3": 1,
+      "shutil": 1,
+      "glob": 1,
+      "socketserver": 1,
+      "http": 1,
+      "stat": 1
+    },
+    "imported_not_declared": [
+      "asgiref",
+      "dateutil",
+      "git",
+      "numpy",
+      "phonenumber_field",
+      "playwright",
+      "tqdm",
+      "unfold",
+      "whisper"
+    ],
+    "declared_not_imported": [
+      "anyio",
+      "click",
+      "defusedxml",
+      "django-phonenumber-field",
+      "django-unfold",
+      "docx2txt",
+      "einops",
+      "google-auth",
+      "huggingface-hub",
+      "itsdangerous",
+      "lxml",
+      "openai-whisper",
+      "phonenumbers",
+      "pyasn1",
+      "pymupdf",
+      "tzdata",
+      "websockets"
+    ]
+  },
+  "module_graph": {
+    "production_modules": 110,
+    "test_modules": 36,
+    "edges": 330,
+    "fan_in": {
+      "n": 110,
+      "median": 1.0,
+      "p90": 5.1,
+      "p95": 16.75,
+      "max": 48
+    },
+    "fan_out": {
+      "n": 110,
+      "median": 2.0,
+      "p90": 7.0,
+      "p95": 10.55,
+      "max": 26
+    },
+    "module_code_lines": {
+      "n": 110,
+      "median": 89.5,
+      "p90": 544.4,
+      "p95": 975.1,
+      "max": 2736
+    },
+    "cycles": [
+      [
+        "khoj.processor.conversation.anthropic.anthropic_chat",
+        "khoj.processor.conversation.anthropic.utils",
+        "khoj.processor.conversation.google.gemini_chat",
+        "khoj.processor.conversation.google.utils",
+        "khoj.processor.conversation.openai.gpt",
+        "khoj.processor.conversation.openai.utils",
+        "khoj.processor.conversation.utils",
+        "khoj.routers.helpers"
+      ],
+      [
+        "khoj.configure",
+        "khoj.routers.api"
+      ]
+    ],
+    "import_time_cycles": [],
+    "hubs": [
+      {
+        "module": "khoj.utils.helpers",
+        "fan_in": 48
+      },
+      {
+        "module": "khoj.database.models",
+        "fan_in": 45
+      },
+      {
+        "module": "khoj.database.adapters",
+        "fan_in": 25
+      },
+      {
+        "module": "khoj.utils.rawconfig",
+        "fan_in": 22
+      },
+      {
+        "module": "khoj.processor.conversation.utils",
+        "fan_in": 19
+      },
+      {
+        "module": "khoj.routers.helpers",
+        "fan_in": 19
+      }
+    ],
+    "top_fan_out": [
+      {
+        "module": "khoj.routers.helpers",
+        "fan_out": 26
+      },
+      {
+        "module": "khoj.configure",
+        "fan_out": 20
+      },
+      {
+        "module": "khoj.routers.api_chat",
+        "fan_out": 18
+      },
+      {
+        "module": "khoj.processor.operator",
+        "fan_out": 14
+      },
+      {
+        "module": "khoj.processor.conversation.utils",
+        "fan_out": 11
+      },
+      {
+        "module": "khoj.routers.research",
+        "fan_out": 11
+      },
+      {
+        "module": "khoj.processor.image.generate",
+        "fan_out": 10
+      },
+      {
+        "module": "khoj.processor.operator.operator_agent_binary",
+        "fan_out": 9
+      },
+      {
+        "module": "khoj.search_type.text_search",
+        "fan_out": 8
+      },
+      {
+        "module": "khoj.database.adapters",
+        "fan_out": 7
+      }
+    ],
+    "orphans": [
+      "gunicorn-config",
+      "khoj.app.urls",
+      "khoj.database.admin",
+      "khoj.database.apps",
+      "khoj.database.management.commands.change_default_model",
+      "khoj.database.management.commands.change_generated_images_url",
+      "khoj.database.management.commands.convert_images_png_to_webp",
+      "khoj.database.management.commands.delete_orphaned_fileobjects",
+      "khoj.database.management.commands.manage_memories",
+      "khoj.database.tests"
+    ],
+    "reachable_from_entrypoints": 79
+  },
+  "components": {
+    "method": {
+      "rule": "directory",
+      "depth": 2,
+      "main_package": "khoj",
+      "main_package_share": 0.9973,
+      "min_file_share_for_own_component": 0.05,
+      "split_dominant": [
+        "khoj.processor"
+      ],
+      "synthetic_buckets": [
+        "(top-level scripts)",
+        "khoj (root modules)",
+        "khoj.processor (other)"
+      ]
+    },
+    "items": [
+      {
+        "name": "khoj.routers",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/routers"
+        ],
+        "modules": 18,
+        "code_lines": 7134,
+        "depends_on": {
+          "khoj.database": 26,
+          "khoj.utils": 23,
+          "khoj.processor.conversation": 12,
+          "khoj.processor.content": 10,
+          "khoj.processor.tools": 5,
+          "khoj.search_filter": 3,
+          "khoj.app": 2,
+          "khoj.processor.operator": 2,
+          "khoj.processor (other)": 2,
+          "khoj (root modules)": 1,
+          "khoj.processor.image": 1,
+          "khoj.search_type": 1
+        },
+        "depended_on_by": {
+          "khoj (root modules)": 13,
+          "khoj.database": 1,
+          "khoj.processor.conversation": 1,
+          "khoj.processor.image": 2,
+          "khoj.processor.operator": 2,
+          "khoj.processor.tools": 2
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "fastapi": 22,
+          "starlette": 20,
+          "django": 7,
+          "asgiref": 5,
+          "apscheduler": 4,
+          "pydantic": 4,
+          "cron_descriptor": 2,
+          "google": 2
+        },
+        "signals": [
+          "filesystem",
+          "http-client",
+          "http-server",
+          "langchain",
+          "openai",
+          "s3"
+        ],
+        "entrypoints": [
+          "scheduled-job"
+        ],
+        "imported_by_tests": 11,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0162"
+      },
+      {
+        "name": "khoj.processor.conversation",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/processor/conversation",
+          "src/khoj/processor/conversation/anthropic",
+          "src/khoj/processor/conversation/google",
+          "src/khoj/processor/conversation/openai"
+        ],
+        "modules": 13,
+        "code_lines": 3967,
+        "depends_on": {
+          "khoj.utils": 7,
+          "khoj.search_filter": 4,
+          "khoj.database": 2,
+          "khoj.routers": 1
+        },
+        "depended_on_by": {
+          "khoj.database": 1,
+          "khoj.processor.image": 2,
+          "khoj.processor.operator": 7,
+          "khoj.processor.tools": 2,
+          "khoj.routers": 12,
+          "khoj.utils": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "openai": 9,
+          "langchain_core": 8,
+          "pydantic": 4,
+          "google": 4,
+          "anthropic": 3,
+          "tenacity": 3,
+          "httpx2": 3,
+          "git": 2
+        },
+        "signals": [
+          "anthropic",
+          "filesystem",
+          "google-genai",
+          "http-client",
+          "langchain",
+          "openai"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 7,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0163"
+      },
+      {
+        "name": "khoj.processor.operator",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/processor/operator"
+        ],
+        "modules": 11,
+        "code_lines": 3774,
+        "depends_on": {
+          "khoj.utils": 10,
+          "khoj.database": 7,
+          "khoj.processor.conversation": 7,
+          "khoj.routers": 2
+        },
+        "depended_on_by": {
+          "khoj.routers": 2
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "openai": 5,
+          "PIL": 3,
+          "pydantic": 3,
+          "anthropic": 1,
+          "numpy": 1,
+          "playwright": 1
+        },
+        "signals": [
+          "anthropic",
+          "browser-automation",
+          "openai",
+          "subprocess"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0164"
+      },
+      {
+        "name": "khoj.database",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/database",
+          "src/khoj/database/adapters",
+          "src/khoj/database/management",
+          "src/khoj/database/management/commands",
+          "src/khoj/database/models"
+        ],
+        "modules": 13,
+        "code_lines": 3533,
+        "depends_on": {
+          "khoj.utils": 5,
+          "khoj.search_filter": 3,
+          "khoj.processor.conversation": 1,
+          "khoj.processor (other)": 1,
+          "khoj (root modules)": 1,
+          "khoj.routers": 1
+        },
+        "depended_on_by": {
+          "khoj (root modules)": 4,
+          "khoj.processor (other)": 1,
+          "khoj.processor.content": 10,
+          "khoj.processor.conversation": 2,
+          "khoj.processor.image": 2,
+          "khoj.processor.operator": 7,
+          "khoj.processor.tools": 4,
+          "khoj.routers": 26,
+          "khoj.search_type": 2,
+          "khoj.utils": 3
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "django": 28,
+          "django_apscheduler": 5,
+          "asgiref": 2,
+          "apscheduler": 2,
+          "pgvector": 2,
+          "tqdm": 2,
+          "pydantic": 2,
+          "fastapi": 1
+        },
+        "signals": [
+          "http-server",
+          "pgvector",
+          "torch"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 17,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0165"
+      },
+      {
+        "name": "khoj.processor.content",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/processor/content",
+          "src/khoj/processor/content/docx",
+          "src/khoj/processor/content/github",
+          "src/khoj/processor/content/images",
+          "src/khoj/processor/content/markdown",
+          "src/khoj/processor/content/notion",
+          "src/khoj/processor/content/org_mode",
+          "src/khoj/processor/content/pdf",
+          "src/khoj/processor/content/plaintext"
+        ],
+        "modules": 18,
+        "code_lines": 1770,
+        "depends_on": {
+          "khoj.utils": 19,
+          "khoj.database": 10,
+          "khoj.search_filter": 1
+        },
+        "depended_on_by": {
+          "khoj.routers": 10,
+          "khoj.search_type": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "langchain_community": 2,
+          "urllib3": 2,
+          "requests": 1,
+          "tqdm": 1,
+          "magika": 1,
+          "rapidocr_onnxruntime": 1,
+          "bs4": 1,
+          "langchain_text_splitters": 1
+        },
+        "signals": [
+          "filesystem",
+          "http-client",
+          "langchain"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 11,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0166"
+      },
+      {
+        "name": "khoj.utils",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/utils"
+        ],
+        "modules": 11,
+        "code_lines": 1626,
+        "depends_on": {
+          "khoj.database": 3,
+          "khoj.processor.conversation": 1,
+          "khoj.processor (other)": 1
+        },
+        "depended_on_by": {
+          "khoj (root modules)": 8,
+          "khoj.app": 1,
+          "khoj.database": 5,
+          "khoj.processor (other)": 2,
+          "khoj.processor.content": 19,
+          "khoj.processor.conversation": 7,
+          "khoj.processor.image": 3,
+          "khoj.processor.operator": 10,
+          "khoj.processor.tools": 4,
+          "khoj.routers": 23,
+          "khoj.search_filter": 3,
+          "khoj.search_type": 5
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "openai": 4,
+          "google": 3,
+          "torch": 2,
+          "pydantic": 2,
+          "requests": 1,
+          "asgiref": 1,
+          "apscheduler": 1,
+          "tqdm": 1
+        },
+        "signals": [
+          "anthropic",
+          "dynamic-import",
+          "filesystem",
+          "google-genai",
+          "http-client",
+          "openai",
+          "sentence-transformers",
+          "tiktoken",
+          "torch",
+          "transformers"
+        ],
+        "entrypoints": [
+          "cli"
+        ],
+        "imported_by_tests": 14,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0167"
+      },
+      {
+        "name": "khoj.processor.tools",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/processor/tools"
+        ],
+        "modules": 4,
+        "code_lines": 921,
+        "depends_on": {
+          "khoj.database": 4,
+          "khoj.utils": 4,
+          "khoj.routers": 2,
+          "khoj.processor.conversation": 2
+        },
+        "depended_on_by": {
+          "khoj.routers": 5
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "mcp": 4,
+          "aiohttp": 2,
+          "asgiref": 1,
+          "bs4": 1,
+          "tenacity": 1,
+          "markdownify": 1,
+          "httpx": 1,
+          "e2b_code_interpreter": 1
+        },
+        "signals": [
+          "http-client",
+          "mcp"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0168"
+      },
+      {
+        "name": "khoj (root modules)",
+        "synthetic": true,
+        "paths": [
+          "src/khoj"
+        ],
+        "modules": 4,
+        "code_lines": 595,
+        "depends_on": {
+          "khoj.routers": 13,
+          "khoj.utils": 8,
+          "khoj.database": 4,
+          "khoj.processor (other)": 1
+        },
+        "depended_on_by": {
+          "khoj.database": 1,
+          "khoj.routers": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "starlette": 9,
+          "django": 8,
+          "fastapi": 5,
+          "schedule": 2,
+          "openai": 1,
+          "requests": 1,
+          "asgiref": 1,
+          "apscheduler": 1
+        },
+        "signals": [
+          "http-client",
+          "http-server",
+          "openai"
+        ],
+        "entrypoints": [
+          "cli",
+          "http",
+          "library-api",
+          "scheduled-job",
+          "script"
+        ],
+        "imported_by_tests": 3,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0169"
+      },
+      {
+        "name": "khoj.processor.image",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/processor/image/generate.py"
+        ],
+        "modules": 1,
+        "code_lines": 361,
+        "depends_on": {
+          "khoj.utils": 3,
+          "khoj.database": 2,
+          "khoj.processor.conversation": 2,
+          "khoj.routers": 2,
+          "khoj.processor (other)": 1
+        },
+        "depended_on_by": {
+          "khoj.routers": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {},
+        "signals": [
+          "google-genai",
+          "http-client",
+          "openai"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 0,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0170"
+      },
+      {
+        "name": "khoj.app",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/app"
+        ],
+        "modules": 4,
+        "code_lines": 215,
+        "depends_on": {
+          "khoj.utils": 1
+        },
+        "depended_on_by": {
+          "khoj.routers": 2
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "django": 5,
+          "pgserver": 1
+        },
+        "signals": [
+          "http-server"
+        ],
+        "entrypoints": [
+          "http"
+        ],
+        "imported_by_tests": 0,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0171"
+      },
+      {
+        "name": "khoj.search_filter",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/search_filter"
+        ],
+        "modules": 5,
+        "code_lines": 207,
+        "depends_on": {
+          "khoj.utils": 3
+        },
+        "depended_on_by": {
+          "khoj.database": 3,
+          "khoj.processor.content": 1,
+          "khoj.processor.conversation": 4,
+          "khoj.routers": 3
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "dateparser": 1,
+          "dateutil": 1
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 3,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0172"
+      },
+      {
+        "name": "khoj.search_type",
+        "synthetic": false,
+        "paths": [
+          "src/khoj/search_type"
+        ],
+        "modules": 2,
+        "code_lines": 199,
+        "depends_on": {
+          "khoj.utils": 5,
+          "khoj.database": 2,
+          "khoj.processor.content": 1
+        },
+        "depended_on_by": {
+          "khoj.routers": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "requests": 1,
+          "asgiref": 1,
+          "torch": 1,
+          "sentence_transformers": 1
+        },
+        "signals": [
+          "http-client",
+          "sentence-transformers",
+          "torch"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 4,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0173"
+      },
+      {
+        "name": "khoj.processor (other)",
+        "synthetic": true,
+        "paths": [
+          "src/khoj/processor",
+          "src/khoj/processor/speech"
+        ],
+        "modules": 4,
+        "code_lines": 163,
+        "depends_on": {
+          "khoj.utils": 2,
+          "khoj.database": 1
+        },
+        "depended_on_by": {
+          "khoj (root modules)": 1,
+          "khoj.database": 1,
+          "khoj.processor.image": 1,
+          "khoj.routers": 2,
+          "khoj.utils": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "requests": 2,
+          "torch": 1,
+          "tqdm": 1,
+          "bs4": 1,
+          "tenacity": 1,
+          "sentence_transformers": 1,
+          "markdown_it": 1
+        },
+        "signals": [
+          "http-client",
+          "sentence-transformers",
+          "torch"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0174"
+      },
+      {
+        "name": "telemetry",
+        "synthetic": false,
+        "paths": [
+          "src/telemetry/telemetry.py"
+        ],
+        "modules": 1,
+        "code_lines": 56,
+        "depends_on": {},
+        "depended_on_by": {},
+        "dependency_depth": 0,
+        "third_party": {
+          "fastapi": 1,
+          "uvicorn": 1,
+          "dotenv": 1,
+          "posthog": 1
+        },
+        "signals": [
+          "http-server",
+          "sqlite3"
+        ],
+        "entrypoints": [
+          "cli",
+          "http",
+          "script"
+        ],
+        "imported_by_tests": 0,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0175"
+      },
+      {
+        "name": "(top-level scripts)",
+        "synthetic": true,
+        "paths": [
+          "gunicorn-config.py"
+        ],
+        "modules": 1,
+        "code_lines": 10,
+        "depends_on": {},
+        "depended_on_by": {},
+        "dependency_depth": 0,
+        "third_party": {},
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 0,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0176"
+      }
+    ],
+    "cycles": [
+      [
+        "khoj (root modules)",
+        "khoj.app",
+        "khoj.database",
+        "khoj.processor (other)",
+        "khoj.processor.content",
+        "khoj.processor.conversation",
+        "khoj.processor.image",
+        "khoj.processor.operator",
+        "khoj.processor.tools",
+        "khoj.routers",
+        "khoj.search_filter",
+        "khoj.search_type",
+        "khoj.utils"
+      ]
+    ],
+    "import_time_cycles": [
+      [
+        "khoj (root modules)",
+        "khoj.app",
+        "khoj.database",
+        "khoj.processor (other)",
+        "khoj.processor.content",
+        "khoj.processor.conversation",
+        "khoj.processor.image",
+        "khoj.processor.operator",
+        "khoj.processor.tools",
+        "khoj.routers",
+        "khoj.search_filter",
+        "khoj.search_type",
+        "khoj.utils"
+      ]
+    ]
+  },
+  "signals": [
+    {
+      "signature": "anthropic",
+      "library": "anthropic",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 5,
+      "production_call_sites": 7,
+      "test_sites": 3,
+      "production_modules": [
+        "khoj.processor.conversation.anthropic.utils",
+        "khoj.processor.conversation.utils",
+        "khoj.processor.operator.operator_agent_anthropic",
+        "khoj.utils.helpers"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0135"
+    },
+    {
+      "signature": "google-genai",
+      "library": "google-genai",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 7,
+      "production_call_sites": 36,
+      "test_sites": 4,
+      "production_modules": [
+        "khoj.processor.conversation.google.utils",
+        "khoj.processor.conversation.utils",
+        "khoj.processor.image.generate",
+        "khoj.utils.helpers"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0136"
+    },
+    {
+      "signature": "langchain",
+      "library": "langchain",
+      "category": "ai",
+      "subcategory": "llm-orchestration-framework",
+      "primitive": "llm-orchestration",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 11,
+      "production_call_sites": 55,
+      "test_sites": 13,
+      "production_modules": [
+        "khoj.processor.content.docx.docx_to_entries",
+        "khoj.processor.content.pdf.pdf_to_entries",
+        "khoj.processor.conversation.anthropic.anthropic_chat",
+        "khoj.processor.conversation.anthropic.utils",
+        "khoj.processor.conversation.google.gemini_chat",
+        "khoj.processor.conversation.google.utils",
+        "khoj.processor.conversation.openai.gpt",
+        "khoj.processor.conversation.openai.utils",
+        "khoj.processor.conversation.prompts",
+        "khoj.processor.conversation.utils",
+        "khoj.routers.helpers"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0142"
+    },
+    {
+      "signature": "mcp",
+      "library": "mcp",
+      "category": "ai",
+      "subcategory": "agent-tool-protocol",
+      "primitive": "tool-calling-protocol",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 4,
+      "production_call_sites": 5,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.processor.tools.mcp"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0144"
+    },
+    {
+      "signature": "openai",
+      "library": "openai",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 21,
+      "production_call_sites": 11,
+      "test_sites": 3,
+      "production_modules": [
+        "khoj.configure",
+        "khoj.processor.conversation.openai.utils",
+        "khoj.processor.conversation.openai.whisper",
+        "khoj.processor.conversation.utils",
+        "khoj.processor.image.generate",
+        "khoj.processor.operator.grounding_agent",
+        "khoj.processor.operator.grounding_agent_uitars",
+        "khoj.processor.operator.operator_agent_openai",
+        "khoj.routers.api",
+        "khoj.utils.helpers",
+        "khoj.utils.initialization",
+        "khoj.utils.models",
+        "khoj.utils.state"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0134"
+    },
+    {
+      "signature": "sentence-transformers",
+      "library": "sentence-transformers",
+      "category": "ai",
+      "subcategory": "embeddings",
+      "primitive": "text-embedding",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 3,
+      "production_call_sites": 4,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.processor.embeddings",
+        "khoj.search_type.text_search",
+        "khoj.utils.helpers"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {
+        "cross-encoder-reranking": 1
+      },
+      "evidence_id": "EV-0139"
+    },
+    {
+      "signature": "tiktoken",
+      "library": "tiktoken",
+      "category": "ai",
+      "subcategory": "tokenization",
+      "primitive": "bpe-tokenization",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 1,
+      "production_call_sites": 2,
+      "test_sites": 2,
+      "production_modules": [
+        "khoj.utils.helpers"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0143"
+    },
+    {
+      "signature": "torch",
+      "library": "pytorch",
+      "category": "ai",
+      "subcategory": "tensor-framework",
+      "primitive": "tensor-computation-autodiff",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 5,
+      "production_call_sites": 20,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.database.adapters",
+        "khoj.processor.embeddings",
+        "khoj.search_type.text_search",
+        "khoj.utils.helpers",
+        "khoj.utils.models"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0141"
+    },
+    {
+      "signature": "transformers",
+      "library": "transformers",
+      "category": "ai",
+      "subcategory": "model-library",
+      "primitive": "neural-network-inference",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 1,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.utils.helpers"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {
+        "tokenization": 1
+      },
+      "evidence_id": "EV-0137"
+    },
+    {
+      "signature": "browser-automation",
+      "library": "playwright / selenium",
+      "category": "boundary",
+      "subcategory": "browser-automation",
+      "primitive": "browser-automation",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.processor.operator.operator_environment_browser"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0156"
+    },
+    {
+      "signature": "dynamic-import",
+      "library": "importlib",
+      "category": "boundary",
+      "subcategory": "dynamic-import",
+      "primitive": "dynamic-import",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.utils.helpers"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0154"
+    },
+    {
+      "signature": "filesystem",
+      "library": "builtins / shutil",
+      "category": "boundary",
+      "subcategory": "filesystem",
+      "primitive": "filesystem-io",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 3,
+      "production_call_sites": 12,
+      "test_sites": 26,
+      "production_modules": [
+        "khoj.processor.content.docx.docx_to_entries",
+        "khoj.processor.content.images.image_to_entries",
+        "khoj.processor.content.org_mode.orgnode",
+        "khoj.processor.content.pdf.pdf_to_entries",
+        "khoj.processor.conversation.utils",
+        "khoj.routers.api",
+        "khoj.utils.helpers",
+        "khoj.utils.jsonl"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0155"
+    },
+    {
+      "signature": "http-client",
+      "library": "requests / httpx / aiohttp / urllib",
+      "category": "boundary",
+      "subcategory": "http-client",
+      "primitive": "outbound-http",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 14,
+      "production_call_sites": 33,
+      "test_sites": 6,
+      "production_modules": [
+        "khoj.configure",
+        "khoj.processor.content.github.github_to_entries",
+        "khoj.processor.content.markdown.markdown_to_entries",
+        "khoj.processor.content.notion.notion_to_entries",
+        "khoj.processor.content.plaintext.plaintext_to_entries",
+        "khoj.processor.conversation.utils",
+        "khoj.processor.embeddings",
+        "khoj.processor.image.generate",
+        "khoj.processor.speech.text_to_speech",
+        "khoj.processor.tools.online_search",
+        "khoj.processor.tools.run_code",
+        "khoj.routers.helpers",
+        "khoj.routers.notion",
+        "khoj.search_type.text_search",
+        "khoj.utils.helpers"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0150"
+    },
+    {
+      "signature": "http-server",
+      "library": "web frameworks",
+      "category": "boundary",
+      "subcategory": "http-server",
+      "primitive": "inbound-http",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 106,
+      "production_call_sites": 624,
+      "test_sites": 28,
+      "production_modules": [
+        "khoj.app.asgi",
+        "khoj.app.settings",
+        "khoj.app.urls",
+        "khoj.configure",
+        "khoj.database.adapters",
+        "khoj.database.admin",
+        "khoj.database.apps",
+        "khoj.database.management.commands.change_default_model",
+        "khoj.database.management.commands.change_generated_images_url",
+        "khoj.database.management.commands.convert_images_png_to_webp",
+        "khoj.database.management.commands.delete_orphaned_fileobjects",
+        "khoj.database.management.commands.manage_memories",
+        "khoj.database.models",
+        "khoj.main",
+        "khoj.manage",
+        "khoj.routers.api",
+        "khoj.routers.api_agents",
+        "khoj.routers.api_automation",
+        "khoj.routers.api_chat",
+        "khoj.routers.api_content",
+        "khoj.routers.api_memories",
+        "khoj.routers.api_model",
+        "khoj.routers.api_phone",
+        "khoj.routers.api_subscription",
+        "khoj.routers.auth",
+        "khoj.routers.email",
+        "khoj.routers.helpers",
+        "khoj.routers.notion",
+        "khoj.routers.web_client",
+        "telemetry.telemetry"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0151"
+    },
+    {
+      "signature": "subprocess",
+      "library": "subprocess / os",
+      "category": "boundary",
+      "subcategory": "shell",
+      "primitive": "subprocess-execution",
+      "usage_level": "IMPORTED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 0,
+      "test_sites": 2,
+      "production_modules": [
+        "khoj.processor.operator.operator_environment_computer"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0153"
+    },
+    {
+      "signature": "websocket",
+      "library": "websockets",
+      "category": "boundary",
+      "subcategory": "websocket",
+      "primitive": "bidirectional-stream",
+      "usage_level": "DECLARED",
+      "declared": true,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 0,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0152"
+    },
+    {
+      "signature": "pgvector",
+      "library": "pgvector",
+      "category": "storage",
+      "subcategory": "vector-store",
+      "primitive": "approximate-nearest-neighbor",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 2,
+      "production_call_sites": 4,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.database.adapters",
+        "khoj.database.models"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0147"
+    },
+    {
+      "signature": "s3",
+      "library": "boto3",
+      "category": "storage",
+      "subcategory": "object-store",
+      "primitive": "object-store",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 1,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.routers.storage"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0149"
+    },
+    {
+      "signature": "sqlite3",
+      "library": "sqlite3 (stdlib)",
+      "category": "storage",
+      "subcategory": "relational-store",
+      "primitive": "relational-store",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "telemetry.telemetry"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0145"
+    },
+    {
+      "signature": "pandas-io",
+      "library": "pandas",
+      "category": "storage",
+      "subcategory": "tabular-data",
+      "primitive": "dataframe",
+      "usage_level": "DECLARED",
+      "declared": true,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 3,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0148"
+    },
+    {
+      "signature": "postgres",
+      "library": "psycopg / asyncpg",
+      "category": "storage",
+      "subcategory": "relational-store",
+      "primitive": "relational-store",
+      "usage_level": "DECLARED",
+      "declared": true,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 0,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0146"
+    }
+  ],
+  "ai": {
+    "status": "AI_PRESENT",
+    "classification": "DEFERRED_TO_INFERENCE",
+    "classification_options": [
+      "AI_CORE",
+      "AI_SUPPORTING",
+      "NO_AI_FOUND",
+      "UNKNOWN"
+    ],
+    "components": [
+      {
+        "signature": "openai",
+        "library": "openai",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0134"
+      },
+      {
+        "signature": "anthropic",
+        "library": "anthropic",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0135"
+      },
+      {
+        "signature": "google-genai",
+        "library": "google-genai",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0136"
+      },
+      {
+        "signature": "transformers",
+        "library": "transformers",
+        "subcategory": "model-library",
+        "primitive": "neural-network-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0137"
+      },
+      {
+        "signature": "sentence-transformers",
+        "library": "sentence-transformers",
+        "subcategory": "embeddings",
+        "primitive": "text-embedding",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0139"
+      },
+      {
+        "signature": "torch",
+        "library": "pytorch",
+        "subcategory": "tensor-framework",
+        "primitive": "tensor-computation-autodiff",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0141"
+      },
+      {
+        "signature": "langchain",
+        "library": "langchain",
+        "subcategory": "llm-orchestration-framework",
+        "primitive": "llm-orchestration",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0142"
+      },
+      {
+        "signature": "tiktoken",
+        "library": "tiktoken",
+        "subcategory": "tokenization",
+        "primitive": "bpe-tokenization",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0143"
+      },
+      {
+        "signature": "mcp",
+        "library": "mcp",
+        "subcategory": "agent-tool-protocol",
+        "primitive": "tool-calling-protocol",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0144"
+      },
+      {
+        "signature": "pgvector",
+        "library": "pgvector",
+        "subcategory": "vector-store",
+        "primitive": "approximate-nearest-neighbor",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0147"
+      }
+    ],
+    "note": "Signature database is finite: NO_AI_SIGNATURE_FOUND is not proof of absence."
+  },
+  "config": {
+    "env_vars": [
+      "ANTHROPIC_API_KEY",
+      "AWS_ACCESS_KEY",
+      "AWS_IMAGE_UPLOAD_BUCKET",
+      "AWS_SECRET_KEY",
+      "AWS_USER_UPLOADED_IMAGES_BUCKET_NAME",
+      "DEFAULT_FROM_EMAIL",
+      "DJANGO_SETTINGS_MODULE",
+      "E2B_API_KEY",
+      "E2B_TEMPLATE",
+      "ELEVEN_LABS_API_KEY",
+      "EMAIL_HOST",
+      "EMAIL_HOST_PASSWORD",
+      "EMAIL_HOST_USER",
+      "EMAIL_PORT",
+      "EXA_API_KEY",
+      "EXA_API_URL",
+      "FIRECRAWL_API_KEY",
+      "FIRECRAWL_API_URL",
+      "GEMINI_API_KEY",
+      "GENERIC_OAUTH_CLIENT_ID",
+      "GENERIC_OAUTH_CLIENT_SECRET",
+      "GENERIC_OAUTH_ISSUER",
+      "GENERIC_OAUTH_PROVIDER_NAME",
+      "GOOGLE_CLIENT_ID",
+      "GOOGLE_CLIENT_SECRET",
+      "GOOGLE_SEARCH_API_KEY",
+      "GOOGLE_SEARCH_ENGINE_ID",
+      "GUNICORN_GRACEFUL_TIMEOUT",
+      "GUNICORN_KEEP_ALIVE",
+      "GUNICORN_TIMEOUT",
+      "GUNICORN_WORKERS",
+      "KHOJ_ADMIN_EMAIL",
+      "KHOJ_ADMIN_PASSWORD",
+      "KHOJ_ALLOWED_DOMAIN",
+      "KHOJ_CDP_URL",
+      "KHOJ_CLOUD_SUBSCRIPTION_URL",
+      "KHOJ_DEFAULT_CHAT_MODEL",
+      "KHOJ_DJANGO_SECRET_KEY",
+      "KHOJ_DOMAIN",
+      "KHOJ_LLM_SEED",
+      "KHOJ_OPERATOR_ITERATIONS",
+      "KHOJ_RESEARCH_ITERATIONS",
+      "KHOJ_SEARXNG_URL",
+      "KHOJ_TERRARIUM_URL",
+      "NOTION_OAUTH_CLIENT_ID",
+      "NOTION_OAUTH_CLIENT_SECRET",
+      "NOTION_REDIRECT_URI",
+      "OLOSTEP_API_KEY",
+      "OLOSTEP_API_URL",
+      "OPENAI_API_KEY",
+      "OPENAI_BASE_URL",
+      "PGSERVER_DATA_DIR",
+      "POSTGRES_DB",
+      "POSTGRES_HOST",
+      "POSTGRES_PASSWORD",
+      "POSTGRES_PORT",
+      "POSTGRES_USER",
+      "POSTHOG_API_KEY",
+      "PROMPTRACE_DIR",
+      "RESEND_API_KEY",
+      "RESEND_AUDIENCE_ID",
+      "RESEND_EMAIL",
+      "SERPER_DEV_API_KEY",
+      "STRIPE_API_KEY",
+      "STRIPE_KHOJ_PRODUCT_ID",
+      "STRIPE_SIGNING_SECRET",
+      "TOKENIZERS_PARALLELISM",
+      "TWILIO_ACCOUNT_SID",
+      "TWILIO_AUTH_TOKEN",
+      "TWILIO_VERIFICATION_SID"
+    ]
+  },
+  "complexity": {
+    "status": "measured",
+    "tool": "lizard 1.26.2",
+    "scope": "production Python modules",
+    "functions": 932,
+    "cyclomatic": {
+      "n": 932,
+      "median": 3.0,
+      "p90": 12.0,
+      "p95": 18.0,
+      "max": 152
+    },
+    "nloc": {
+      "n": 932,
+      "median": 9.0,
+      "p90": 47.0,
+      "p95": 69.9,
+      "max": 548
+    },
+    "functions_cc_gt_10": 114,
+    "functions_cc_gt_20": 35,
+    "hotspots": [
+      {
+        "module": "khoj.routers.api_chat",
+        "component": "khoj.routers",
+        "file": "src/khoj/routers/api_chat.py",
+        "function": "event_generator",
+        "line": 678,
+        "cc": 152,
+        "nloc": 548,
+        "params": 6
+      },
+      {
+        "module": "khoj.processor.operator.operator_environment_computer",
+        "component": "khoj.processor.operator",
+        "file": "src/khoj/processor/operator/operator_environment_computer.py",
+        "function": "step",
+        "line": 179,
+        "cc": 82,
+        "nloc": 266,
+        "params": 2
+      },
+      {
+        "module": "khoj.routers.research",
+        "component": "khoj.routers",
+        "file": "src/khoj/routers/research.py",
+        "function": "execute_tool",
+        "line": 64,
+        "cc": 65,
+        "nloc": 181,
+        "params": 14
+      },
+      {
+        "module": "khoj.processor.content.org_mode.orgnode",
+        "component": "khoj.processor.content",
+        "file": "src/khoj/processor/content/org_mode/orgnode.py",
+        "function": "makelist",
+        "line": 61,
+        "cc": 58,
+        "nloc": 168,
+        "params": 4
+      },
+      {
+        "module": "khoj.processor.conversation.openai.utils",
+        "component": "khoj.processor.conversation",
+        "file": "src/khoj/processor/conversation/openai/utils.py",
+        "function": "completion_with_backoff",
+        "line": 95,
+        "cc": 58,
+        "nloc": 126,
+        "params": 7
+      },
+      {
+        "module": "khoj.processor.operator.operator_agent_anthropic",
+        "component": "khoj.processor.operator",
+        "file": "src/khoj/processor/operator/operator_agent_anthropic.py",
+        "function": "act",
+        "line": 56,
+        "cc": 57,
+        "nloc": 156,
+        "params": 2
+      },
+      {
+        "module": "khoj.processor.conversation.openai.utils",
+        "component": "khoj.processor.conversation",
+        "file": "src/khoj/processor/conversation/openai/utils.py",
+        "function": "responses_chat_completion_with_backoff",
+        "line": 503,
+        "cc": 54,
+        "nloc": 120,
+        "params": 6
+      },
+      {
+        "module": "khoj.routers.research",
+        "component": "khoj.routers",
+        "file": "src/khoj/routers/research.py",
+        "function": "research",
+        "line": 475,
+        "cc": 53,
+        "nloc": 194,
+        "params": 16
+      },
+      {
+        "module": "khoj.processor.operator.grounding_agent_uitars",
+        "component": "khoj.processor.operator",
+        "file": "src/khoj/processor/operator/grounding_agent_uitars.py",
+        "function": "parsing_response_to_pyautogui_code",
+        "line": 752,
+        "cc": 52,
+        "nloc": 137,
+        "params": 5
+      },
+      {
+        "module": "khoj.processor.operator.operator_environment_browser",
+        "component": "khoj.processor.operator",
+        "file": "src/khoj/processor/operator/operator_environment_browser.py",
+        "function": "step",
+        "line": 132,
+        "cc": 52,
+        "nloc": 182,
+        "params": 2
+      }
+    ]
+  },
+  "duplication": {
+    "status": "not_implemented"
+  },
+  "toolchain": [
+    {
+      "tool": "ruff",
+      "version": "ruff 0.17.8",
+      "tier": 1,
+      "question": "correctness",
+      "command": [
+        "ruff",
+        "check",
+        "--isolated",
+        "--select",
+        "F,E9,B,PLE",
+        "--output-format",
+        "sarif",
+        "--exit-zero",
+        "--no-cache",
+        "gunicorn-config.py",
+        "src/khoj/__init__.py",
+        "src/khoj/app/__init__.py",
+        "src/khoj/app/asgi.py",
+        "src/khoj/app/settings.py",
+        "src/khoj/app/urls.py",
+        "src/khoj/configure.py",
+        "src/khoj/database/__init__.py",
+        "src/khoj/database/adapters/__init__.py",
+        "src/khoj/database/admin.py",
+        "src/khoj/database/apps.py",
+        "src/khoj/database/management/__init__.py",
+        "src/khoj/database/management/commands/__init__.py",
+        "src/khoj/database/management/commands/change_default_model.py",
+        "src/khoj/database/management/commands/change_generated_images_url.py",
+        "src/khoj/database/management/commands/convert_images_png_to_webp.py",
+        "src/khoj/database/management/commands/delete_orphaned_fileobjects.py",
+        "src/khoj/database/management/commands/manage_memories.py",
+        "src/khoj/database/models/__init__.py",
+        "src/khoj/database/tests.py",
+        "src/khoj/main.py",
+        "src/khoj/manage.py",
+        "src/khoj/processor/__init__.py",
+        "src/khoj/processor/content/__init__.py",
+        "src/khoj/processor/content/docx/__init__.py",
+        "src/khoj/processor/content/docx/docx_to_entries.py",
+        "src/khoj/processor/content/github/__init__.py",
+        "src/khoj/processor/content/github/github_to_entries.py",
+        "src/khoj/processor/content/images/__init__.py",
+        "src/khoj/processor/content/images/image_to_entries.py",
+        "src/khoj/processor/content/markdown/__init__.py",
+        "src/khoj/processor/content/markdown/markdown_to_entries.py",
+        "src/khoj/processor/content/notion/notion_to_entries.py",
+        "src/khoj/processor/content/org_mode/__init__.py",
+        "src/khoj/processor/content/org_mode/org_to_entries.py",
+        "src/khoj/processor/content/org_mode/orgnode.py",
+        "src/khoj/processor/content/pdf/__init__.py",
+        "src/khoj/processor/content/pdf/pdf_to_entries.py",
+        "src/khoj/processor/content/plaintext/__init__.py",
+        "src/khoj/processor/content/plaintext/plaintext_to_entries.py",
+        "src/khoj/processor/content/text_to_entries.py",
+        "src/khoj/processor/conversation/__init__.py",
+        "src/khoj/processor/conversation/anthropic/__init__.py",
+        "src/khoj/processor/conversation/anthropic/anthropic_chat.py",
+        "src/khoj/processor/conversation/anthropic/utils.py",
+        "src/khoj/processor/conversation/google/__init__.py",
+        "src/khoj/processor/conversation/google/gemini_chat.py",
+        "src/khoj/processor/conversation/google/utils.py",
+        "src/khoj/processor/conversation/openai/__init__.py",
+        "src/khoj/processor/conversation/openai/gpt.py",
+        "src/khoj/processor/conversation/openai/utils.py",
+        "src/khoj/processor/conversation/openai/whisper.py",
+        "src/khoj/processor/conversation/prompts.py",
+        "src/khoj/processor/conversation/utils.py",
+        "src/khoj/processor/embeddings.py",
+        "src/khoj/processor/image/generate.py",
+        "src/khoj/processor/operator/__init__.py",
+        "src/khoj/processor/operator/grounding_agent.py",
+        "src/khoj/processor/operator/grounding_agent_uitars.py",
+        "src/khoj/processor/operator/operator_actions.py",
+        "src/khoj/processor/operator/operator_agent_anthropic.py",
+        "src/khoj/processor/operator/operator_agent_base.py",
+        "src/khoj/processor/operator/operator_agent_binary.py",
+        "src/khoj/processor/operator/operator_agent_openai.py",
+        "src/khoj/processor/operator/operator_environment_base.py",
+        "src/khoj/processor/operator/operator_environment_browser.py",
+        "src/khoj/processor/operator/operator_environment_computer.py",
+        "src/khoj/processor/speech/__init__.py",
+        "src/khoj/processor/speech/text_to_speech.py",
+        "src/khoj/processor/tools/__init__.py",
+        "src/khoj/processor/tools/mcp.py",
+        "src/khoj/processor/tools/online_search.py",
+        "src/khoj/processor/tools/run_code.py",
+        "src/khoj/routers/__init__.py",
+        "src/khoj/routers/api.py",
+        "src/khoj/routers/api_agents.py",
+        "src/khoj/routers/api_automation.py",
+        "src/khoj/routers/api_chat.py",
+        "src/khoj/routers/api_content.py",
+        "src/khoj/routers/api_memories.py",
+        "src/khoj/routers/api_model.py",
+        "src/khoj/routers/api_phone.py",
+        "src/khoj/routers/api_subscription.py",
+        "src/khoj/routers/auth.py",
+        "src/khoj/routers/email.py",
+        "src/khoj/routers/helpers.py",
+        "src/khoj/routers/notion.py",
+        "src/khoj/routers/research.py",
+        "src/khoj/routers/storage.py",
+        "src/khoj/routers/twilio.py",
+        "src/khoj/routers/web_client.py",
+        "src/khoj/search_filter/__init__.py",
+        "src/khoj/search_filter/base_filter.py",
+        "src/khoj/search_filter/date_filter.py",
+        "src/khoj/search_filter/file_filter.py",
+        "src/khoj/search_filter/word_filter.py",
+        "src/khoj/search_type/__init__.py",
+        "src/khoj/search_type/text_search.py",
+        "src/khoj/utils/__init__.py",
+        "src/khoj/utils/cli.py",
+        "src/khoj/utils/config.py",
+        "src/khoj/utils/constants.py",
+        "src/khoj/utils/helpers.py",
+        "src/khoj/utils/initialization.py",
+        "src/khoj/utils/jsonl.py",
+        "src/khoj/utils/models.py",
+        "src/khoj/utils/rawconfig.py",
+        "src/khoj/utils/state.py",
+        "src/khoj/utils/yaml.py",
+        "src/telemetry/telemetry.py"
+      ],
+      "status": "ok",
+      "exit_code": 0,
+      "duration_s": 0.04,
+      "note": null,
+      "findings": 179
+    },
+    {
+      "tool": "vulture",
+      "version": "vulture 2.16",
+      "tier": 1,
+      "question": "dead-code",
+      "command": [
+        "vulture",
+        "--min-confidence",
+        "60",
+        "gunicorn-config.py",
+        "src/khoj/__init__.py",
+        "src/khoj/app/__init__.py",
+        "src/khoj/app/asgi.py",
+        "src/khoj/app/settings.py",
+        "src/khoj/app/urls.py",
+        "src/khoj/configure.py",
+        "src/khoj/database/__init__.py",
+        "src/khoj/database/adapters/__init__.py",
+        "src/khoj/database/admin.py",
+        "src/khoj/database/apps.py",
+        "src/khoj/database/management/__init__.py",
+        "src/khoj/database/management/commands/__init__.py",
+        "src/khoj/database/management/commands/change_default_model.py",
+        "src/khoj/database/management/commands/change_generated_images_url.py",
+        "src/khoj/database/management/commands/convert_images_png_to_webp.py",
+        "src/khoj/database/management/commands/delete_orphaned_fileobjects.py",
+        "src/khoj/database/management/commands/manage_memories.py",
+        "src/khoj/database/models/__init__.py",
+        "src/khoj/database/tests.py",
+        "src/khoj/main.py",
+        "src/khoj/manage.py",
+        "src/khoj/processor/__init__.py",
+        "src/khoj/processor/content/__init__.py",
+        "src/khoj/processor/content/docx/__init__.py",
+        "src/khoj/processor/content/docx/docx_to_entries.py",
+        "src/khoj/processor/content/github/__init__.py",
+        "src/khoj/processor/content/github/github_to_entries.py",
+        "src/khoj/processor/content/images/__init__.py",
+        "src/khoj/processor/content/images/image_to_entries.py",
+        "src/khoj/processor/content/markdown/__init__.py",
+        "src/khoj/processor/content/markdown/markdown_to_entries.py",
+        "src/khoj/processor/content/notion/notion_to_entries.py",
+        "src/khoj/processor/content/org_mode/__init__.py",
+        "src/khoj/processor/content/org_mode/org_to_entries.py",
+        "src/khoj/processor/content/org_mode/orgnode.py",
+        "src/khoj/processor/content/pdf/__init__.py",
+        "src/khoj/processor/content/pdf/pdf_to_entries.py",
+        "src/khoj/processor/content/plaintext/__init__.py",
+        "src/khoj/processor/content/plaintext/plaintext_to_entries.py",
+        "src/khoj/processor/content/text_to_entries.py",
+        "src/khoj/processor/conversation/__init__.py",
+        "src/khoj/processor/conversation/anthropic/__init__.py",
+        "src/khoj/processor/conversation/anthropic/anthropic_chat.py",
+        "src/khoj/processor/conversation/anthropic/utils.py",
+        "src/khoj/processor/conversation/google/__init__.py",
+        "src/khoj/processor/conversation/google/gemini_chat.py",
+        "src/khoj/processor/conversation/google/utils.py",
+        "src/khoj/processor/conversation/openai/__init__.py",
+        "src/khoj/processor/conversation/openai/gpt.py",
+        "src/khoj/processor/conversation/openai/utils.py",
+        "src/khoj/processor/conversation/openai/whisper.py",
+        "src/khoj/processor/conversation/prompts.py",
+        "src/khoj/processor/conversation/utils.py",
+        "src/khoj/processor/embeddings.py",
+        "src/khoj/processor/image/generate.py",
+        "src/khoj/processor/operator/__init__.py",
+        "src/khoj/processor/operator/grounding_agent.py",
+        "src/khoj/processor/operator/grounding_agent_uitars.py",
+        "src/khoj/processor/operator/operator_actions.py",
+        "src/khoj/processor/operator/operator_agent_anthropic.py",
+        "src/khoj/processor/operator/operator_agent_base.py",
+        "src/khoj/processor/operator/operator_agent_binary.py",
+        "src/khoj/processor/operator/operator_agent_openai.py",
+        "src/khoj/processor/operator/operator_environment_base.py",
+        "src/khoj/processor/operator/operator_environment_browser.py",
+        "src/khoj/processor/operator/operator_environment_computer.py",
+        "src/khoj/processor/speech/__init__.py",
+        "src/khoj/processor/speech/text_to_speech.py",
+        "src/khoj/processor/tools/__init__.py",
+        "src/khoj/processor/tools/mcp.py",
+        "src/khoj/processor/tools/online_search.py",
+        "src/khoj/processor/tools/run_code.py",
+        "src/khoj/routers/__init__.py",
+        "src/khoj/routers/api.py",
+        "src/khoj/routers/api_agents.py",
+        "src/khoj/routers/api_automation.py",
+        "src/khoj/routers/api_chat.py",
+        "src/khoj/routers/api_content.py",
+        "src/khoj/routers/api_memories.py",
+        "src/khoj/routers/api_model.py",
+        "src/khoj/routers/api_phone.py",
+        "src/khoj/routers/api_subscription.py",
+        "src/khoj/routers/auth.py",
+        "src/khoj/routers/email.py",
+        "src/khoj/routers/helpers.py",
+        "src/khoj/routers/notion.py",
+        "src/khoj/routers/research.py",
+        "src/khoj/routers/storage.py",
+        "src/khoj/routers/twilio.py",
+        "src/khoj/routers/web_client.py",
+        "src/khoj/search_filter/__init__.py",
+        "src/khoj/search_filter/base_filter.py",
+        "src/khoj/search_filter/date_filter.py",
+        "src/khoj/search_filter/file_filter.py",
+        "src/khoj/search_filter/word_filter.py",
+        "src/khoj/search_type/__init__.py",
+        "src/khoj/search_type/text_search.py",
+        "src/khoj/utils/__init__.py",
+        "src/khoj/utils/cli.py",
+        "src/khoj/utils/config.py",
+        "src/khoj/utils/constants.py",
+        "src/khoj/utils/helpers.py",
+        "src/khoj/utils/initialization.py",
+        "src/khoj/utils/jsonl.py",
+        "src/khoj/utils/models.py",
+        "src/khoj/utils/rawconfig.py",
+        "src/khoj/utils/state.py",
+        "src/khoj/utils/yaml.py",
+        "src/telemetry/telemetry.py"
+      ],
+      "status": "ok",
+      "exit_code": 3,
+      "duration_s": 0.45,
+      "note": null,
+      "findings": 418
+    },
+    {
+      "tool": "bandit",
+      "version": "bandit 1.9.4",
+      "tier": 1,
+      "question": "security",
+      "command": [
+        "bandit",
+        "-r",
+        "gunicorn-config.py",
+        "src/khoj/__init__.py",
+        "src/khoj/app/__init__.py",
+        "src/khoj/app/asgi.py",
+        "src/khoj/app/settings.py",
+        "src/khoj/app/urls.py",
+        "src/khoj/configure.py",
+        "src/khoj/database/__init__.py",
+        "src/khoj/database/adapters/__init__.py",
+        "src/khoj/database/admin.py",
+        "src/khoj/database/apps.py",
+        "src/khoj/database/management/__init__.py",
+        "src/khoj/database/management/commands/__init__.py",
+        "src/khoj/database/management/commands/change_default_model.py",
+        "src/khoj/database/management/commands/change_generated_images_url.py",
+        "src/khoj/database/management/commands/convert_images_png_to_webp.py",
+        "src/khoj/database/management/commands/delete_orphaned_fileobjects.py",
+        "src/khoj/database/management/commands/manage_memories.py",
+        "src/khoj/database/models/__init__.py",
+        "src/khoj/database/tests.py",
+        "src/khoj/main.py",
+        "src/khoj/manage.py",
+        "src/khoj/processor/__init__.py",
+        "src/khoj/processor/content/__init__.py",
+        "src/khoj/processor/content/docx/__init__.py",
+        "src/khoj/processor/content/docx/docx_to_entries.py",
+        "src/khoj/processor/content/github/__init__.py",
+        "src/khoj/processor/content/github/github_to_entries.py",
+        "src/khoj/processor/content/images/__init__.py",
+        "src/khoj/processor/content/images/image_to_entries.py",
+        "src/khoj/processor/content/markdown/__init__.py",
+        "src/khoj/processor/content/markdown/markdown_to_entries.py",
+        "src/khoj/processor/content/notion/notion_to_entries.py",
+        "src/khoj/processor/content/org_mode/__init__.py",
+        "src/khoj/processor/content/org_mode/org_to_entries.py",
+        "src/khoj/processor/content/org_mode/orgnode.py",
+        "src/khoj/processor/content/pdf/__init__.py",
+        "src/khoj/processor/content/pdf/pdf_to_entries.py",
+        "src/khoj/processor/content/plaintext/__init__.py",
+        "src/khoj/processor/content/plaintext/plaintext_to_entries.py",
+        "src/khoj/processor/content/text_to_entries.py",
+        "src/khoj/processor/conversation/__init__.py",
+        "src/khoj/processor/conversation/anthropic/__init__.py",
+        "src/khoj/processor/conversation/anthropic/anthropic_chat.py",
+        "src/khoj/processor/conversation/anthropic/utils.py",
+        "src/khoj/processor/conversation/google/__init__.py",
+        "src/khoj/processor/conversation/google/gemini_chat.py",
+        "src/khoj/processor/conversation/google/utils.py",
+        "src/khoj/processor/conversation/openai/__init__.py",
+        "src/khoj/processor/conversation/openai/gpt.py",
+        "src/khoj/processor/conversation/openai/utils.py",
+        "src/khoj/processor/conversation/openai/whisper.py",
+        "src/khoj/processor/conversation/prompts.py",
+        "src/khoj/processor/conversation/utils.py",
+        "src/khoj/processor/embeddings.py",
+        "src/khoj/processor/image/generate.py",
+        "src/khoj/processor/operator/__init__.py",
+        "src/khoj/processor/operator/grounding_agent.py",
+        "src/khoj/processor/operator/grounding_agent_uitars.py",
+        "src/khoj/processor/operator/operator_actions.py",
+        "src/khoj/processor/operator/operator_agent_anthropic.py",
+        "src/khoj/processor/operator/operator_agent_base.py",
+        "src/khoj/processor/operator/operator_agent_binary.py",
+        "src/khoj/processor/operator/operator_agent_openai.py",
+        "src/khoj/processor/operator/operator_environment_base.py",
+        "src/khoj/processor/operator/operator_environment_browser.py",
+        "src/khoj/processor/operator/operator_environment_computer.py",
+        "src/khoj/processor/speech/__init__.py",
+        "src/khoj/processor/speech/text_to_speech.py",
+        "src/khoj/processor/tools/__init__.py",
+        "src/khoj/processor/tools/mcp.py",
+        "src/khoj/processor/tools/online_search.py",
+        "src/khoj/processor/tools/run_code.py",
+        "src/khoj/routers/__init__.py",
+        "src/khoj/routers/api.py",
+        "src/khoj/routers/api_agents.py",
+        "src/khoj/routers/api_automation.py",
+        "src/khoj/routers/api_chat.py",
+        "src/khoj/routers/api_content.py",
+        "src/khoj/routers/api_memories.py",
+        "src/khoj/routers/api_model.py",
+        "src/khoj/routers/api_phone.py",
+        "src/khoj/routers/api_subscription.py",
+        "src/khoj/routers/auth.py",
+        "src/khoj/routers/email.py",
+        "src/khoj/routers/helpers.py",
+        "src/khoj/routers/notion.py",
+        "src/khoj/routers/research.py",
+        "src/khoj/routers/storage.py",
+        "src/khoj/routers/twilio.py",
+        "src/khoj/routers/web_client.py",
+        "src/khoj/search_filter/__init__.py",
+        "src/khoj/search_filter/base_filter.py",
+        "src/khoj/search_filter/date_filter.py",
+        "src/khoj/search_filter/file_filter.py",
+        "src/khoj/search_filter/word_filter.py",
+        "src/khoj/search_type/__init__.py",
+        "src/khoj/search_type/text_search.py",
+        "src/khoj/utils/__init__.py",
+        "src/khoj/utils/cli.py",
+        "src/khoj/utils/config.py",
+        "src/khoj/utils/constants.py",
+        "src/khoj/utils/helpers.py",
+        "src/khoj/utils/initialization.py",
+        "src/khoj/utils/jsonl.py",
+        "src/khoj/utils/models.py",
+        "src/khoj/utils/rawconfig.py",
+        "src/khoj/utils/state.py",
+        "src/khoj/utils/yaml.py",
+        "src/telemetry/telemetry.py",
+        "-f",
+        "json",
+        "-q"
+      ],
+      "status": "ok",
+      "exit_code": 1,
+      "duration_s": 1.51,
+      "note": null,
+      "findings": 41
+    }
+  ],
+  "dynamic": {
+    "status": "not_run",
+    "reason": "tier < 2"
+  },
+  "fusion": {
+    "rules": {
+      "dead_code": {
+        "status": "ok",
+        "verdicts": {
+          "not-a-callable (imports/variables: name-binding only)": 264,
+          "unverified": 154
+        },
+        "run_data": false
+      },
+      "reachability": {
+        "status": "not_run"
+      },
+      "coupling": {
+        "status": "not_run"
+      },
+      "dependencies": {
+        "status": "not_run"
+      },
+      "security": {
+        "status": "ok",
+        "rules": [
+          {
+            "rule": "B324",
+            "name": "hashlib",
+            "severity": "high",
+            "count": 4,
+            "status": "SUPPORTED",
+            "evidence_id": "EV-0230"
+          },
+          {
+            "rule": "B701",
+            "name": "jinja2_autoescape_false",
+            "severity": "high",
+            "count": 1,
+            "status": "SUPPORTED",
+            "evidence_id": "EV-0231"
+          },
+          {
+            "rule": "B501",
+            "name": "request_with_no_cert_validation",
+            "severity": "high",
+            "count": 1,
+            "status": "SUPPORTED",
+            "evidence_id": "EV-0232"
+          },
+          {
+            "rule": "B113",
+            "name": "request_without_timeout",
+            "severity": "medium",
+            "count": 13,
+            "status": "INFERRED",
+            "evidence_id": "EV-0233"
+          },
+          {
+            "rule": "B614",
+            "name": "pytorch_load",
+            "severity": "medium",
+            "count": 2,
+            "status": "INFERRED",
+            "evidence_id": "EV-0234"
+          },
+          {
+            "rule": "B608",
+            "name": "hardcoded_sql_expressions",
+            "severity": "medium",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0235"
+          },
+          {
+            "rule": "B604",
+            "name": "any_other_function_with_shell_equals_true",
+            "severity": "medium",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0236"
+          },
+          {
+            "rule": "B104",
+            "name": "hardcoded_bind_all_interfaces",
+            "severity": "medium",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0237"
+          },
+          {
+            "rule": "B615",
+            "name": "huggingface_unsafe_download",
+            "severity": "medium",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0238"
+          },
+          {
+            "rule": "B311",
+            "name": "blacklist",
+            "severity": "low",
+            "count": 9,
+            "status": "INFERRED",
+            "evidence_id": "EV-0239"
+          },
+          {
+            "rule": "B101",
+            "name": "assert_used",
+            "severity": "low",
+            "count": 4,
+            "status": "INFERRED",
+            "evidence_id": "EV-0240"
+          },
+          {
+            "rule": "B106",
+            "name": "hardcoded_password_funcarg",
+            "severity": "low",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0241"
+          },
+          {
+            "rule": "B404",
+            "name": "blacklist",
+            "severity": "low",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0242"
+          },
+          {
+            "rule": "B105",
+            "name": "hardcoded_password_string",
+            "severity": "low",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0243"
+          }
+        ]
+      },
+      "tests_types": {
+        "status": "not_run"
+      }
+    },
+    "claims": [
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "dispatch: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0205"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "authenticate: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0206"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "dispatch: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0207"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "dispatch: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0208"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "update_content_index_regularly: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0209"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "upload_telemetry: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0210"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "delete_old_user_requests: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0211"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "wakeup_scheduler: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0212"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "aget_user_by_email: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0213"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_user_by_email: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0214"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "aget_user_by_uuid: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0215"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "retrieve_user: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0216"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "aget_agent_by_name: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0217"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_agent_by_slug: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0218"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "has_any_chat_model: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0219"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_all_chat_models: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0220"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "set_user_chat_model: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0221"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "delete_all_file_objects: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0222"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "aupdate_raw_text: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0223"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "acreate_file_object: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0224"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "aget_file_objects_by_names: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0225"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "adelete_all_file_objects: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0226"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "does_entry_exist: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0227"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_entries_by_date_filter: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0228"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "aget_automation: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0229"
+      }
+    ],
+    "principles": "1. A tool finding is a fact about the tool's output, not about the code.\n2. Agreement only counts when methods are independent. ruff F401 and vulture's unused-import\n   check are both name-binding analyses: their agreement is one method, not two.\n3. Static analysis says what MAY happen; a run says what DID happen. One observed execution\n   refutes \"never used\"; absence of execution in one run is only weak support for it.\n4. Every dynamic claim names its run; a failed or partial run is never read as \"nothing ran\"."
+  },
+  "tests": {
+    "test_modules": 36,
+    "test_functions": 327,
+    "test_code_lines": 6834,
+    "production_code_lines": 24531,
+    "test_to_production_ratio": 0.279,
+    "frameworks": [
+      "pytest",
+      "unittest"
+    ],
+    "components_imported_by_tests": [
+      "khoj (root modules)",
+      "khoj.database",
+      "khoj.processor (other)",
+      "khoj.processor.content",
+      "khoj.processor.conversation",
+      "khoj.processor.operator",
+      "khoj.processor.tools",
+      "khoj.routers",
+      "khoj.search_filter",
+      "khoj.search_type",
+      "khoj.utils"
+    ],
+    "components_not_imported_by_tests": [
+      "(top-level scripts)",
+      "khoj.app",
+      "khoj.processor.image",
+      "telemetry"
+    ],
+    "note": "Static inventory only: 'imported by tests' is not coverage."
+  },
+  "smells": [
+    {
+      "rule": "cyclic_dependency",
+      "target": "khoj.processor.conversation.anthropic.anthropic_chat, khoj.processor.conversation.anthropic.utils, khoj.processor.conversation.google.gemini_chat, khoj.processor.conversation.google.utils…",
+      "detail": "8-module cycle (only via function-level imports)",
+      "severity": "info",
+      "evidence_id": "EV-0026"
+    },
+    {
+      "rule": "cyclic_dependency",
+      "target": "khoj.configure, khoj.routers.api",
+      "detail": "2-module cycle (only via function-level imports)",
+      "severity": "info",
+      "evidence_id": "EV-0027"
+    },
+    {
+      "rule": "god_module",
+      "target": "khoj.processor.conversation.utils",
+      "detail": "fan-in 19, fan-out 11, 985 LOC",
+      "severity": "warn",
+      "evidence_id": "EV-0028"
+    },
+    {
+      "rule": "god_module",
+      "target": "khoj.routers.helpers",
+      "detail": "fan-in 19, fan-out 26, 2736 LOC",
+      "severity": "warn",
+      "evidence_id": "EV-0029"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "khoj.database.adapters",
+      "detail": "1946 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0030"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "khoj.processor.conversation.prompts",
+      "detail": "1020 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0031"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "khoj.processor.conversation.utils",
+      "detail": "985 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0032"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "khoj.routers.api_chat",
+      "detail": "1473 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0033"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "khoj.routers.helpers",
+      "detail": "2736 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0034"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "khoj.utils.helpers",
+      "detail": "1034 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0035"
+    },
+    {
+      "rule": "undeclared_import",
+      "target": "asgiref, dateutil, git, numpy, phonenumber_field, playwright…",
+      "detail": "9 packages imported but not declared (relying on transitive deps?)",
+      "severity": "info",
+      "evidence_id": "EV-0101"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "anyio",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0102"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "click",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0103"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "defusedxml",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0104"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "django-phonenumber-field",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0105"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "django-unfold",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0106"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "docx2txt",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0107"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "einops",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0108"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "google-auth",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0109"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "huggingface-hub",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0110"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "itsdangerous",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0111"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "lxml",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0112"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "openai-whisper",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0113"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "phonenumbers",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0114"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "pyasn1",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0115"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "pymupdf",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0116"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "tzdata",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0117"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "websockets",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0118"
+    },
+    {
+      "rule": "component_cycle",
+      "target": "khoj (root modules), khoj.app, khoj.database, khoj.processor (other)…",
+      "detail": "13-component cycle at import time (involves a merged bucket)",
+      "severity": "info",
+      "evidence_id": "EV-0160"
+    },
+    {
+      "rule": "component_without_direct_tests",
+      "target": "khoj.processor.image",
+      "detail": "no test module imports any of its modules",
+      "severity": "info",
+      "evidence_id": "EV-0170"
+    },
+    {
+      "rule": "component_without_direct_tests",
+      "target": "khoj.app",
+      "detail": "no test module imports any of its modules",
+      "severity": "info",
+      "evidence_id": "EV-0171"
+    },
+    {
+      "rule": "component_without_direct_tests",
+      "target": "telemetry",
+      "detail": "no test module imports any of its modules",
+      "severity": "info",
+      "evidence_id": "EV-0175"
+    },
+    {
+      "rule": "component_without_direct_tests",
+      "target": "(top-level scripts)",
+      "detail": "no test module imports any of its modules",
+      "severity": "info",
+      "evidence_id": "EV-0176"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "48 more functions",
+      "detail": "CC 16–39",
+      "severity": "info",
+      "evidence_id": "EV-0179"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.routers.api_chat::event_generator",
+      "detail": "CC 152, 548 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0180"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.operator.operator_environment_computer::step",
+      "detail": "CC 82, 266 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0181"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.routers.research::execute_tool",
+      "detail": "CC 65, 181 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0182"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.content.org_mode.orgnode::makelist",
+      "detail": "CC 58, 168 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0183"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.conversation.openai.utils::completion_with_backoff",
+      "detail": "CC 58, 126 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0184"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.operator.operator_agent_anthropic::act",
+      "detail": "CC 57, 156 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0185"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.conversation.openai.utils::responses_chat_completion_with_backoff",
+      "detail": "CC 54, 120 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0186"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.routers.research::research",
+      "detail": "CC 53, 194 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0187"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.operator.grounding_agent_uitars::parsing_response_to_pyautogui_code",
+      "detail": "CC 52, 137 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0188"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.operator.operator_environment_browser::step",
+      "detail": "CC 52, 182 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0189"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.operator::operate_environment",
+      "detail": "CC 48, 159 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0190"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.routers.helpers::configure_content",
+      "detail": "CC 46, 140 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0191"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.routers.research::apick_next_tool",
+      "detail": "CC 45, 163 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0192"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.operator.grounding_agent_uitars::parsing_response_to_action",
+      "detail": "CC 44, 121 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0193"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "khoj.processor.conversation.openai.utils::format_message_for_api",
+      "detail": "CC 42, 103 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0194"
+    }
+  ],
+  "architecture_hypotheses": [],
+  "unknowns": [
+    {
+      "question": "What is the internal structure of the TypeScript code?",
+      "reason": "TypeScript is 47% of production code; v0.1 analyzes Python only.",
+      "evidence_id": "EV-0005"
+    },
+    {
+      "question": "Which modules are loaded dynamically at runtime?",
+      "reason": "importlib/`__import__` calls exist; the static import graph may be missing edges.",
+      "evidence_id": "EV-0157"
+    },
+    {
+      "question": "Which concrete models/backends/endpoints are used when deployed?",
+      "reason": "Behavior is selected at runtime via environment variables: EMAIL_HOST, EMAIL_HOST_PASSWORD, EMAIL_HOST_USER, EXA_API_URL, FIRECRAWL_API_URL, GENERIC_OAUTH_PROVIDER_NAME, GOOGLE_SEARCH_ENGINE_ID, KHOJ_CDP_URL, KHOJ_CLOUD_SUBSCRIPTION_URL, KHOJ_DEFAULT_CHAT_MODEL.",
+      "evidence_id": "EV-0159"
+    },
+    {
+      "question": "Do the tests pass, and what do they cover?",
+      "reason": "Tier 0/1 never executes repository code; coverage requires a sandboxed Tier 2 run.",
+      "evidence_id": "EV-0196"
+    },
+    {
+      "question": "How much code is duplicated?",
+      "reason": "Duplication analysis is not implemented in v0.1.",
+      "evidence_id": "EV-0197"
+    }
+  ],
+  "checklist": [
+    {
+      "gate": "Repository pinned to commit",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Languages identified",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Build systems identified",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Entry points located",
+      "status": "done",
+      "note": "Python only"
+    },
+    {
+      "gate": "Internal modules mapped",
+      "status": "done",
+      "note": "Python only"
+    },
+    {
+      "gate": "Dependency inventory generated",
+      "status": "done",
+      "note": "direct Python deps only; SBOM/transitive in v0.2"
+    },
+    {
+      "gate": "Dependency graph generated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Cycles calculated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Fan-in/fan-out calculated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Components inferred",
+      "status": "partial",
+      "note": "directory-based; responsibilities deferred to inference step"
+    },
+    {
+      "gate": "External boundaries mapped",
+      "status": "done",
+      "note": "signature-based"
+    },
+    {
+      "gate": "Storage mechanisms mapped",
+      "status": "done",
+      "note": "signature-based"
+    },
+    {
+      "gate": "Computational primitives identified",
+      "status": "done",
+      "note": "signature-based; CENTRAL level deferred to inference"
+    },
+    {
+      "gate": "AI/ML usage identified",
+      "status": "partial",
+      "note": "presence measured; core vs supporting deferred to inference"
+    },
+    {
+      "gate": "Complexity measured",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Duplication measured",
+      "status": "not_done",
+      "note": "planned"
+    },
+    {
+      "gate": "External static analyzers run",
+      "status": "done",
+      "note": "ruff:ok, vulture:ok, bandit:ok"
+    },
+    {
+      "gate": "Dynamic run (tests, entry probes)",
+      "status": "not_done",
+      "note": "tier < 2"
+    },
+    {
+      "gate": "Independent methods fused",
+      "status": "done",
+      "note": "25 fused claims"
+    },
+    {
+      "gate": "Tests inventoried",
+      "status": "done",
+      "note": "static only"
+    },
+    {
+      "gate": "Architecture patterns hypothesized",
+      "status": "deferred_to_inference",
+      "note": ""
+    },
+    {
+      "gate": "Architecture smells identified",
+      "status": "done",
+      "note": "signals, not verdicts"
+    },
+    {
+      "gate": "Evidence confidence attached",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Counter-evidence recorded",
+      "status": "partial",
+      "note": "mechanical counter-evidence only; hypotheses must add their own"
+    },
+    {
+      "gate": "Unknowns explicitly listed",
+      "status": "done",
+      "note": ""
+    }
+  ],
+  "evidence_summary": {
+    "CONFIRMED": 189,
+    "SUPPORTED": 11,
+    "INFERRED": 38,
+    "UNKNOWN": 5
+  },
+  "evidence_digest": "sha256:31ccab512458f82107256b450b9107fa"
+}

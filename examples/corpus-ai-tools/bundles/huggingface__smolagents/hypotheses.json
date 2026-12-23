@@ -1,0 +1,245 @@
+{
+  "schema_version": "0.2.0",
+  "commit_sha": "536e43b8d73c1f2b40ac70df0458df3eefd2152b",
+  "evidence_digest": "sha256:67012cace89165d313e90276a8567dbf",
+  "components": [
+    {
+      "name": "smolagents.agents",
+      "responsibility": "Runs the step loop: call the model, execute its tool calls or code, store observations, and repeat until a final answer or the step limit.",
+      "roles": [
+        "orchestration",
+        "generation"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0085"
+      ],
+      "files_read": [
+        "src/smolagents/agents.py"
+      ]
+    },
+    {
+      "name": "smolagents.models",
+      "responsibility": "One Model interface over hosted APIs (OpenAI, LiteLLM, Bedrock, Hugging Face) and local engines (transformers, vLLM, MLX).",
+      "roles": [
+        "llm-provider-adapter",
+        "model-runtime"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0084",
+        "EV-0059",
+        "EV-0058",
+        "EV-0061",
+        "EV-0060"
+      ],
+      "files_read": [
+        "src/smolagents/models.py"
+      ]
+    },
+    {
+      "name": "smolagents.tools",
+      "responsibility": "Tool base class, validation, and loaders from functions, the Hub, Spaces, LangChain and MCP servers.",
+      "roles": [
+        "tool-execution",
+        "domain-model"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0087",
+        "EV-0066"
+      ],
+      "files_read": [
+        "src/smolagents/tools.py"
+      ]
+    },
+    {
+      "name": "smolagents.local_python_executor",
+      "responsibility": "Interprets model-written Python by walking its syntax tree with an import allow-list.",
+      "roles": [
+        "tool-execution"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0086"
+      ],
+      "files_read": [
+        "src/smolagents/local_python_executor.py"
+      ]
+    },
+    {
+      "name": "smolagents.remote_executors",
+      "responsibility": "Runs model-written code in E2B, Docker, Modal or Blaxel sandboxes and returns results.",
+      "roles": [
+        "tool-execution"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0088",
+        "EV-0071"
+      ],
+      "files_read": [
+        "src/smolagents/remote_executors.py"
+      ]
+    },
+    {
+      "name": "smolagents.cli",
+      "responsibility": "Command-line entry that builds a model, tools and an agent and runs one prompt.",
+      "roles": [
+        "interface-cli"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0095"
+      ],
+      "files_read": [
+        "src/smolagents/cli.py"
+      ]
+    },
+    {
+      "name": "smolagents.gradio_ui",
+      "responsibility": "Gradio chat interface that streams an agent's steps.",
+      "roles": [
+        "interface-ui"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0092"
+      ],
+      "files_read": [
+        "src/smolagents/gradio_ui.py"
+      ]
+    },
+    {
+      "name": "smolagents.mcp_client",
+      "responsibility": "Connects to MCP servers and exposes their tools to agents.",
+      "roles": [
+        "tool-execution"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0100"
+      ],
+      "files_read": [
+        "src/smolagents/mcp_client.py"
+      ]
+    }
+  ],
+  "architecture_hypotheses": [
+    {
+      "id": "HY-01",
+      "pattern_id": "agent-loop",
+      "pattern": "agent-loop",
+      "claim": "MultiStepAgent repeatedly asks the model for an action, executes it and records the observation until a final answer or max_steps.",
+      "status": "SUPPORTED",
+      "confidence": 0.95,
+      "evidence_ids": [
+        "EV-0085",
+        "EV-0086",
+        "EV-0087"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "searched _run_stream for a single-shot path: none, every run goes through the step loop"
+      ],
+      "how_to_falsify": "Find a run path in agents.py that returns an answer without entering _run_stream."
+    },
+    {
+      "id": "HY-02",
+      "pattern_id": "library-facade",
+      "pattern": "library-facade",
+      "claim": "The package is mainly imported: a small public API over agents, tools, models and executors, with a thin CLI on top.",
+      "status": "INFERRED",
+      "confidence": 0.65,
+      "evidence_ids": [
+        "EV-0101",
+        "EV-0085"
+      ],
+      "counter_evidence_ids": [
+        "EV-0095"
+      ],
+      "counter_evidence_notes": [
+        "a CLI and a web UI also ship in the package"
+      ],
+      "how_to_falsify": "Show that the CLI carries logic the library API does not expose."
+    }
+  ],
+  "primitive_roles": [
+    {
+      "signature": "openai",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0058"
+      ],
+      "rationale": "One of several model backends; the caller chooses."
+    },
+    {
+      "signature": "litellm",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0059"
+      ],
+      "rationale": "One of several model backends; the caller chooses."
+    },
+    {
+      "signature": "transformers",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0061"
+      ],
+      "rationale": "Local model backend chosen by the caller."
+    },
+    {
+      "signature": "vllm",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0060"
+      ],
+      "rationale": "Local model backend chosen by the caller."
+    },
+    {
+      "signature": "s3",
+      "role": "INCIDENTAL",
+      "evidence_ids": [
+        "EV-0070"
+      ],
+      "rationale": "boto3 is used only as a Bedrock runtime client for model calls; no object storage is accessed, so the object-store primitive is a false match here."
+    },
+    {
+      "signature": "mcp",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0066"
+      ],
+      "rationale": "Optional source of tools for the agent."
+    }
+  ],
+  "ai_assessment": {
+    "classification": "AI_CORE",
+    "deterministic_core": [
+      "step loop and memory",
+      "syntax-tree Python interpreter",
+      "tool schema validation"
+    ],
+    "evidence_ids": [
+      "EV-0058",
+      "EV-0059",
+      "EV-0085"
+    ],
+    "rationale": "Without a model the loop has no actions to run."
+  },
+  "unknowns": [
+    {
+      "question": "Which model backend and executor do users run?",
+      "reason": "Both are constructor arguments chosen by the caller."
+    }
+  ]
+}

@@ -2,6 +2,56 @@
   "schema_version": "0.2.0",
   "repos": [
     {
+      "repo": "Aider-AI/aider",
+      "commit_sha": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "evidence_digest": "sha256:5a3ef178316140783c1728f117ea2885",
+      "tool_version": "0.2.0",
+      "inference": true,
+      "inference_rejected": 0,
+      "added_at": "2026-12-23T10:40:11+00:00",
+      "path": "bundles/Aider-AI__aider"
+    },
+    {
+      "repo": "HKUDS/LightRAG",
+      "commit_sha": "b0ca8a0e2af907561d347cca3b789fed0900b97f",
+      "evidence_digest": "sha256:e2adf146bf9791d09fe52425e2123587",
+      "tool_version": "0.2.0",
+      "inference": true,
+      "inference_rejected": 0,
+      "added_at": "2026-12-23T10:40:11+00:00",
+      "path": "bundles/HKUDS__LightRAG"
+    },
+    {
+      "repo": "deepset-ai/haystack",
+      "commit_sha": "239098158f1d427bb817b5cf3aad318733cc54e2",
+      "evidence_digest": "sha256:73d80dfe7909b4397dff95676bf4bbe1",
+      "tool_version": "0.2.0",
+      "inference": true,
+      "inference_rejected": 0,
+      "added_at": "2026-12-23T10:40:11+00:00",
+      "path": "bundles/deepset-ai__haystack"
+    },
+    {
+      "repo": "huggingface/smolagents",
+      "commit_sha": "536e43b8d73c1f2b40ac70df0458df3eefd2152b",
+      "evidence_digest": "sha256:67012cace89165d313e90276a8567dbf",
+      "tool_version": "0.2.0",
+      "inference": true,
+      "inference_rejected": 0,
+      "added_at": "2026-12-23T10:40:11+00:00",
+      "path": "bundles/huggingface__smolagents"
+    },
+    {
+      "repo": "khoj-ai/khoj",
+      "commit_sha": "df727c9994dabfe12139b5bbcb55bf05280306e9",
+      "evidence_digest": "sha256:31ccab512458f82107256b450b9107fa",
+      "tool_version": "0.2.0",
+      "inference": true,
+      "inference_rejected": 0,
+      "added_at": "2026-12-23T10:40:11+00:00",
+      "path": "bundles/khoj-ai__khoj"
+    },
+    {
       "repo": "microsoft/graphrag",
       "commit_sha": "5faaaf4f5685fa2056fa8c3bf9342cb089f2942f",
       "evidence_digest": "sha256:9d55352a58ece8f1afcc8246803f6063",
