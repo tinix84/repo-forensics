@@ -2,6 +2,13 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- `compare.html`: search, filters (tool, primitive category, role, pattern, what the tools have in common), and
+  links from each tool, component and evidence item to the tool's own `report.html`. A missing report is
+  labelled instead of linked.
+
 ## [0.2.0] - 2026-10-12
 
 ### Added

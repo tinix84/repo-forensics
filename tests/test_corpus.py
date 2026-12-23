@@ -1,7 +1,9 @@
 """Corpus: cross-repository facts, shared primitives, role implementations, weakest-link status."""
 
 import json
+import re
 import shutil
+from html.parser import HTMLParser
 
 import pytest
 
@@ -95,6 +97,62 @@ def test_similarity_and_page(corpus):
     assert 0 < s["jaccard"] < 1 and "approximate-nearest-neighbor" in s["shared"]
     page = (c / "compare.html").read_text()
     assert "Shared primitives" in page and 'id="ev-' in page
+
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.tags = []
+        self.feed(path.read_text(encoding="utf-8"))
+
+    def handle_starttag(self, tag, attrs):
+        self.tags.append((tag, dict(attrs)))
+
+    def having(self, attr):
+        return [a for _, a in self.tags if attr in a]
+
+    def report_links(self):
+        return [a["href"] for t, a in self.tags if t == "a" and a.get("class") == "report"]
+
+
+def test_page_links_each_tool_to_its_report(corpus):
+    c, res = corpus
+    links = Page(c / "compare.html").report_links()
+    assert {x.split("#")[0] for x in links} == {f"bundles/{p['repo'].replace('/', '__')}/report.html" for p in res["repos"]}
+    fragments = [x for x in links if "#" in x]
+    assert any("#comp-" in x for x in fragments) and any("#EV-" in x for x in fragments)
+    for x in fragments:
+        target, fragment = x.split("#")
+        assert fragment in {a["id"] for a in Page(c / target).having("id")}, x
+
+
+def test_missing_report_is_named_but_not_linked(corpus, tmp_path):
+    src, res = corpus
+    c = tmp_path / "corpus"
+    shutil.copytree(src, c)
+    gone, kept = (p["repo"] for p in res["repos"])
+    (c / "bundles" / gone.replace("/", "__") / "report.html").unlink()
+    compare(c)
+    links = Page(c / "compare.html").report_links()
+    assert links and all((c / x.split("#")[0]).is_file() for x in links)
+    assert {x.split("/")[1] for x in links} == {kept.replace("/", "__")}
+    assert "report not saved" in (c / "compare.html").read_text(encoding="utf-8")
+
+
+def test_page_filters_cover_every_tool_primitive_role_and_pattern(corpus):
+    c, res = corpus
+    page = Page(c / "compare.html")
+    assert next(a for a in page.having("id") if a["id"] == "filters").get("hidden", "") is None    # shown by the script only
+    assert [a["data-name"] for a in page.having("data-name")] == [p["repo"] for p in res["repos"]]
+    options = {a["value"] for t, a in page.tags if t == "option"}
+    items = page.having("data-count")
+    assert len(items) == len(res["primitives"]) + len(res["roles"]) + len(res["patterns"])
+    assert {k for a in items for k in a["data-item"].split() if not k.startswith("primitive:")} <= options
+    assert all(f"role:{r['role']}" in options for r in res["roles"])
+    assert all(f"pattern:{p['pattern']}" in options for p in res["patterns"])
+    ann = next(a for a in items if "primitive:approximate-nearest-neighbor" in a["data-item"].split())
+    assert ann["data-used"] == "0 1"
+    assert re.search(r'data-s="[^"]*hnswlib', (c / "compare.html").read_text(encoding="utf-8"))
 
 
 def test_corpus_rejects_unpinned_bundles(tmp_path):

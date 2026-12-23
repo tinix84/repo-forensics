@@ -102,6 +102,12 @@ repo-forensics corpus add analysis/llm analysis/graphrag analysis/private-gpt --
 repo-forensics corpus compare --corpus corpus     # facts.jsonl, compare.json, compare.html
 ```
 
+`compare.html` can be searched and filtered by tool, primitive, role, pattern and by what the tools have in
+common; the active filters are kept in the address, so a view can be bookmarked. Each tool links to its own
+`report.html` in the corpus, and a report that is not there is shown as "report not saved".
+
+![The comparison page filtered to what two tools share](docs/corpus-compare.png)
+
 Facts are triples with global evidence references (`owner/repo@sha12#EV-0042`); a statement that
 spans repositories takes the weakest status of its inputs. Worked example:
 [`examples/corpus-ai-tools/`](examples/corpus-ai-tools/) (simonw/llm, microsoft/graphrag, zylon-ai/private-gpt).
