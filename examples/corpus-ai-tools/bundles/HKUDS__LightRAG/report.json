@@ -13,11 +13,11 @@
     "requested_ref": "b0ca8a0e2af907561d347cca3b789fed0900b97f",
     "default_branch": null,
     "dirty": false,
-    "analyzed_at": "2026-12-23T10:39:52+00:00",
+    "analyzed_at": "2026-12-23T11:28:37+00:00",
     "license": "MIT",
     "license_file": "LICENSE",
     "pinned": true,
-    "clone_path": "/tmp/w2/LightRAG/repo"
+    "clone_path": "/tmp/wn/HKUDS__LightRAG/repo"
   },
   "fingerprint": {
     "languages": {
@@ -3805,6 +3805,7 @@
         },
         "signals": [
           "anthropic",
+          "aws-model-inference",
           "filesystem",
           "google-genai",
           "http-client",
@@ -3812,7 +3813,6 @@
           "numpy-linalg",
           "ollama",
           "openai",
-          "s3",
           "tiktoken",
           "torch",
           "transformers"
@@ -4083,13 +4083,31 @@
       "declared": true,
       "production_import_sites": 1,
       "production_call_sites": 2,
-      "test_sites": 13,
+      "test_sites": 9,
       "production_modules": [
         "lightrag.llm.anthropic"
       ],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
       "evidence_id": "EV-0219"
+    },
+    {
+      "signature": "aws-model-inference",
+      "library": "boto3 (Bedrock / SageMaker)",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 3,
+      "test_sites": 0,
+      "production_modules": [
+        "lightrag.llm.bedrock"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0221"
     },
     {
       "signature": "google-genai",
@@ -4125,7 +4143,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0226"
+      "evidence_id": "EV-0227"
     },
     {
       "signature": "llama-index",
@@ -4143,7 +4161,7 @@
       ],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0227"
+      "evidence_id": "EV-0228"
     },
     {
       "signature": "mcp",
@@ -4153,7 +4171,7 @@
       "primitive": "tool-calling-protocol",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 3,
+      "production_import_sites": 2,
       "production_call_sites": 7,
       "test_sites": 6,
       "production_modules": [
@@ -4161,7 +4179,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0229"
+      "evidence_id": "EV-0230"
     },
     {
       "signature": "ollama",
@@ -4179,7 +4197,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0221"
+      "evidence_id": "EV-0222"
     },
     {
       "signature": "openai",
@@ -4189,14 +4207,12 @@
       "primitive": "hosted-llm-inference",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 9,
+      "production_import_sites": 6,
       "production_call_sites": 5,
-      "test_sites": 33,
+      "test_sites": 26,
       "production_modules": [
-        "lightrag.llm.deprecated.siliconcloud",
         "lightrag.llm.nvidia_openai",
         "lightrag.llm.openai",
-        "lightrag.llm.openai_responses",
         "reproduce.Step_2",
         "reproduce.batch_eval"
       ],
@@ -4223,7 +4239,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0228"
+      "evidence_id": "EV-0229"
     },
     {
       "signature": "torch",
@@ -4241,7 +4257,7 @@
       ],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0225"
+      "evidence_id": "EV-0226"
     },
     {
       "signature": "transformers",
@@ -4263,7 +4279,7 @@
         "tokenization": 1,
         "causal-language-model": 1
       },
-      "evidence_id": "EV-0222"
+      "evidence_id": "EV-0223"
     },
     {
       "signature": "bisect",
@@ -4282,7 +4298,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0235"
+      "evidence_id": "EV-0236"
     },
     {
       "signature": "faiss",
@@ -4302,7 +4318,7 @@
       "refined_primitives": {
         "exact-nearest-neighbor": 4
       },
-      "evidence_id": "EV-0230"
+      "evidence_id": "EV-0231"
     },
     {
       "signature": "heapq",
@@ -4321,7 +4337,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0234"
+      "evidence_id": "EV-0235"
     },
     {
       "signature": "networkx",
@@ -4340,7 +4356,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0232"
+      "evidence_id": "EV-0233"
     },
     {
       "signature": "numpy-linalg",
@@ -4363,7 +4379,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0233"
+      "evidence_id": "EV-0234"
     },
     {
       "signature": "spacy",
@@ -4381,7 +4397,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0236"
+      "evidence_id": "EV-0237"
     },
     {
       "signature": "dynamic-import",
@@ -4467,7 +4483,7 @@
       "primitive": "outbound-http",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 7,
+      "production_import_sites": 6,
       "production_call_sites": 18,
       "test_sites": 199,
       "production_modules": [
@@ -4477,7 +4493,6 @@
         "lightrag.llm.deprecated.siliconcloud",
         "lightrag.llm.jina",
         "lightrag.llm.lollms",
-        "lightrag.llm.ollama",
         "lightrag.parser.markdown.parser",
         "lightrag.rerank",
         "lightrag.tools.download_cache",
@@ -4496,12 +4511,10 @@
       "primitive": "inbound-http",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 27,
+      "production_import_sites": 24,
       "production_call_sites": 199,
-      "test_sites": 308,
+      "test_sites": 304,
       "production_modules": [
-        "lightrag.api.admission_middleware",
-        "lightrag.api.asgi_helpers",
         "lightrag.api.auth",
         "lightrag.api.lightrag_server",
         "lightrag.api.routers.document_routes",
@@ -4605,7 +4618,7 @@
       ],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0241"
+      "evidence_id": "EV-0242"
     },
     {
       "signature": "pandas-io",
@@ -4623,7 +4636,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0244"
+      "evidence_id": "EV-0245"
     },
     {
       "signature": "pgvector",
@@ -4641,7 +4654,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0243"
+      "evidence_id": "EV-0244"
     },
     {
       "signature": "pickle",
@@ -4678,7 +4691,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0238"
+      "evidence_id": "EV-0239"
     },
     {
       "signature": "pymongo",
@@ -4688,16 +4701,16 @@
       "primitive": "document-store",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 11,
+      "production_import_sites": 8,
       "production_call_sites": 11,
-      "test_sites": 38,
+      "test_sites": 33,
       "production_modules": [
         "lightrag.kg.mongo_impl",
         "lightrag.tools.migrate_mongo_doc_filter"
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0239"
+      "evidence_id": "EV-0240"
     },
     {
       "signature": "qdrant",
@@ -4715,7 +4728,7 @@
       ],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0242"
+      "evidence_id": "EV-0243"
     },
     {
       "signature": "redis",
@@ -4725,33 +4738,15 @@
       "primitive": "key-value-store",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 2,
+      "production_import_sites": 1,
       "production_call_sites": 5,
-      "test_sites": 16,
+      "test_sites": 11,
       "production_modules": [
         "lightrag.kg.redis_impl"
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0240"
-    },
-    {
-      "signature": "s3",
-      "library": "boto3",
-      "category": "storage",
-      "subcategory": "object-store",
-      "primitive": "object-store",
-      "usage_level": "CALLED",
-      "declared": true,
-      "production_import_sites": 3,
-      "production_call_sites": 4,
-      "test_sites": 5,
-      "production_modules": [
-        "lightrag.llm.bedrock"
-      ],
-      "reachable_from_entrypoint": true,
-      "refined_primitives": {},
-      "evidence_id": "EV-0245"
+      "evidence_id": "EV-0241"
     },
     {
       "signature": "sqlite3",
@@ -4763,7 +4758,7 @@
       "declared": false,
       "production_import_sites": 6,
       "production_call_sites": 6,
-      "test_sites": 4,
+      "test_sites": 2,
       "production_modules": [
         "lightrag.api.routers.document_routes",
         "lightrag.tools.chunk_tracking_repair",
@@ -4774,7 +4769,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0237"
+      "evidence_id": "EV-0238"
     }
   ],
   "ai": {
@@ -4812,12 +4807,20 @@
         "evidence_id": "EV-0220"
       },
       {
+        "signature": "aws-model-inference",
+        "library": "boto3 (Bedrock / SageMaker)",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0221"
+      },
+      {
         "signature": "ollama",
         "library": "ollama",
         "subcategory": "local-model-runtime",
         "primitive": "local-llm-inference",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0221"
+        "evidence_id": "EV-0222"
       },
       {
         "signature": "transformers",
@@ -4825,7 +4828,7 @@
         "subcategory": "model-library",
         "primitive": "neural-network-inference",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0222"
+        "evidence_id": "EV-0223"
       },
       {
         "signature": "torch",
@@ -4833,7 +4836,7 @@
         "subcategory": "tensor-framework",
         "primitive": "tensor-computation-autodiff",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0225"
+        "evidence_id": "EV-0226"
       },
       {
         "signature": "langchain",
@@ -4841,7 +4844,7 @@
         "subcategory": "llm-orchestration-framework",
         "primitive": "llm-orchestration",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0226"
+        "evidence_id": "EV-0227"
       },
       {
         "signature": "llama-index",
@@ -4849,7 +4852,7 @@
         "subcategory": "llm-orchestration-framework",
         "primitive": "retrieval-augmented-generation",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0227"
+        "evidence_id": "EV-0228"
       },
       {
         "signature": "tiktoken",
@@ -4857,7 +4860,7 @@
         "subcategory": "tokenization",
         "primitive": "bpe-tokenization",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0228"
+        "evidence_id": "EV-0229"
       },
       {
         "signature": "mcp",
@@ -4865,7 +4868,7 @@
         "subcategory": "agent-tool-protocol",
         "primitive": "tool-calling-protocol",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0229"
+        "evidence_id": "EV-0230"
       },
       {
         "signature": "faiss",
@@ -4873,7 +4876,7 @@
         "subcategory": "vector-index",
         "primitive": "approximate-nearest-neighbor",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0230"
+        "evidence_id": "EV-0231"
       },
       {
         "signature": "chromadb",
@@ -4881,7 +4884,7 @@
         "subcategory": "vector-store",
         "primitive": "approximate-nearest-neighbor",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0241"
+        "evidence_id": "EV-0242"
       },
       {
         "signature": "qdrant",
@@ -4889,7 +4892,7 @@
         "subcategory": "vector-store",
         "primitive": "approximate-nearest-neighbor",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0242"
+        "evidence_id": "EV-0243"
       },
       {
         "signature": "pgvector",
@@ -4897,7 +4900,7 @@
         "subcategory": "vector-store",
         "primitive": "approximate-nearest-neighbor",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0243"
+        "evidence_id": "EV-0244"
       }
     ],
     "note": "Signature database is finite: NO_AI_SIGNATURE_FOUND is not proof of absence."
@@ -5450,7 +5453,7 @@
       ],
       "status": "ok",
       "exit_code": 0,
-      "duration_s": 0.07,
+      "duration_s": 0.1,
       "note": null,
       "findings": 299
     },
@@ -5680,7 +5683,7 @@
       ],
       "status": "ok",
       "exit_code": 3,
-      "duration_s": 2.09,
+      "duration_s": 2.96,
       "note": null,
       "findings": 396
     },
@@ -5912,7 +5915,7 @@
       ],
       "status": "ok",
       "exit_code": 1,
-      "duration_s": 7.38,
+      "duration_s": 9.74,
       "note": null,
       "findings": 193
     }
@@ -6795,5 +6798,5 @@
     "INFERRED": 43,
     "UNKNOWN": 7
   },
-  "evidence_digest": "sha256:e2adf146bf9791d09fe52425e2123587"
+  "evidence_digest": "sha256:9cc288284e159891c9f8cf9f6b94926c"
 }

@@ -13,11 +13,11 @@
     "requested_ref": "239098158f1d427bb817b5cf3aad318733cc54e2",
     "default_branch": null,
     "dirty": false,
-    "analyzed_at": "2026-12-23T10:39:52+00:00",
+    "analyzed_at": "2026-12-23T11:28:37+00:00",
     "license": "Apache-2.0",
     "license_file": "LICENSE",
     "pinned": true,
-    "clone_path": "/tmp/w2/haystack/repo"
+    "clone_path": "/tmp/wn/deepset-ai__haystack/repo"
   },
   "fingerprint": {
     "languages": {
@@ -2519,7 +2519,7 @@
       "declared": true,
       "production_import_sites": 32,
       "production_call_sites": 29,
-      "test_sites": 430,
+      "test_sites": 425,
       "production_modules": [
         "haystack.components.classifiers.openai_decisions_document_classifier",
         "haystack.components.embedders.azure_document_embedder",
@@ -2773,7 +2773,7 @@
       "declared": true,
       "production_import_sites": 6,
       "production_call_sites": 10,
-      "test_sites": 80,
+      "test_sites": 77,
       "production_modules": [
         ".github.utils.docs_search_sync",
         "haystack.components.fetchers.link_content",
@@ -3344,7 +3344,7 @@
       ],
       "status": "ok",
       "exit_code": 0,
-      "duration_s": 0.04,
+      "duration_s": 0.05,
       "note": null,
       "findings": 17
     },
@@ -3652,7 +3652,7 @@
       ],
       "status": "ok",
       "exit_code": 3,
-      "duration_s": 0.65,
+      "duration_s": 0.68,
       "note": null,
       "findings": 85
     },
@@ -3962,7 +3962,7 @@
       ],
       "status": "ok",
       "exit_code": 1,
-      "duration_s": 1.99,
+      "duration_s": 3.18,
       "note": null,
       "findings": 61
     }
@@ -4680,5 +4680,5 @@
     "INFERRED": 37,
     "UNKNOWN": 5
   },
-  "evidence_digest": "sha256:73d80dfe7909b4397dff95676bf4bbe1"
+  "evidence_digest": "sha256:22bd1c1b2673fedefd3d18ada9a34f85"
 }

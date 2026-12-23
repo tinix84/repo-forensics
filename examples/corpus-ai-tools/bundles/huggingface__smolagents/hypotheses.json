@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "commit_sha": "536e43b8d73c1f2b40ac70df0458df3eefd2152b",
-  "evidence_digest": "sha256:67012cace89165d313e90276a8567dbf",
+  "evidence_digest": "sha256:46d7fda918869a4fff6fa6fd3dbedba9",
   "components": [
     {
       "name": "smolagents.agents",
@@ -30,10 +30,11 @@
       "confidence": 0.9,
       "evidence_ids": [
         "EV-0084",
-        "EV-0059",
+        "EV-0060",
         "EV-0058",
-        "EV-0061",
-        "EV-0060"
+        "EV-0059",
+        "EV-0062",
+        "EV-0061"
       ],
       "files_read": [
         "src/smolagents/models.py"
@@ -50,7 +51,7 @@
       "confidence": 0.8,
       "evidence_ids": [
         "EV-0087",
-        "EV-0066"
+        "EV-0067"
       ],
       "files_read": [
         "src/smolagents/tools.py"
@@ -185,7 +186,7 @@
       "signature": "litellm",
       "role": "UNKNOWN",
       "evidence_ids": [
-        "EV-0059"
+        "EV-0060"
       ],
       "rationale": "One of several model backends; the caller chooses."
     },
@@ -193,7 +194,7 @@
       "signature": "transformers",
       "role": "UNKNOWN",
       "evidence_ids": [
-        "EV-0061"
+        "EV-0062"
       ],
       "rationale": "Local model backend chosen by the caller."
     },
@@ -201,23 +202,23 @@
       "signature": "vllm",
       "role": "UNKNOWN",
       "evidence_ids": [
-        "EV-0060"
+        "EV-0061"
       ],
       "rationale": "Local model backend chosen by the caller."
     },
     {
-      "signature": "s3",
-      "role": "INCIDENTAL",
+      "signature": "aws-model-inference",
+      "role": "UNKNOWN",
       "evidence_ids": [
-        "EV-0070"
+        "EV-0059"
       ],
-      "rationale": "boto3 is used only as a Bedrock runtime client for model calls; no object storage is accessed, so the object-store primitive is a false match here."
+      "rationale": "One of several model backends, chosen by configuration or by the caller."
     },
     {
       "signature": "mcp",
       "role": "SUPPORTING",
       "evidence_ids": [
-        "EV-0066"
+        "EV-0067"
       ],
       "rationale": "Optional source of tools for the agent."
     }
@@ -231,7 +232,7 @@
     ],
     "evidence_ids": [
       "EV-0058",
-      "EV-0059",
+      "EV-0060",
       "EV-0085"
     ],
     "rationale": "Without a model the loop has no actions to run."

@@ -13,11 +13,11 @@
     "requested_ref": "536e43b8d73c1f2b40ac70df0458df3eefd2152b",
     "default_branch": null,
     "dirty": false,
-    "analyzed_at": "2026-12-23T10:39:50+00:00",
+    "analyzed_at": "2026-12-23T11:28:35+00:00",
     "license": "Apache-2.0",
     "license_file": "LICENSE",
     "pinned": true,
-    "clone_path": "/tmp/w2/smolagents/repo"
+    "clone_path": "/tmp/wn/huggingface__smolagents/repo"
   },
   "fingerprint": {
     "languages": {
@@ -1782,9 +1782,9 @@
           "boto3": 1
         },
         "signals": [
+          "aws-model-inference",
           "litellm",
           "openai",
-          "s3",
           "torch",
           "transformers",
           "vllm"
@@ -2401,6 +2401,24 @@
   },
   "signals": [
     {
+      "signature": "aws-model-inference",
+      "library": "boto3 (Bedrock / SageMaker)",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "smolagents.models"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0059"
+    },
+    {
       "signature": "litellm",
       "library": "litellm",
       "category": "ai",
@@ -2416,7 +2434,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0059"
+      "evidence_id": "EV-0060"
     },
     {
       "signature": "openai",
@@ -2428,7 +2446,7 @@
       "declared": true,
       "production_import_sites": 2,
       "production_call_sites": 2,
-      "test_sites": 12,
+      "test_sites": 11,
       "production_modules": [
         "smolagents.models"
       ],
@@ -2455,7 +2473,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0064"
+      "evidence_id": "EV-0065"
     },
     {
       "signature": "transformers",
@@ -2478,7 +2496,7 @@
         "tokenization": 1,
         "causal-language-model": 1
       },
-      "evidence_id": "EV-0061"
+      "evidence_id": "EV-0062"
     },
     {
       "signature": "vllm",
@@ -2496,7 +2514,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0060"
+      "evidence_id": "EV-0061"
     },
     {
       "signature": "mcp",
@@ -2514,7 +2532,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0066"
+      "evidence_id": "EV-0067"
     },
     {
       "signature": "langchain",
@@ -2530,7 +2548,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0065"
+      "evidence_id": "EV-0066"
     },
     {
       "signature": "rank-bm25",
@@ -2546,7 +2564,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0067"
+      "evidence_id": "EV-0068"
     },
     {
       "signature": "browser-automation",
@@ -2633,7 +2651,7 @@
       "primitive": "outbound-http",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 10,
+      "production_import_sites": 8,
       "production_call_sites": 10,
       "test_sites": 3,
       "production_modules": [
@@ -2715,24 +2733,6 @@
       "evidence_id": "EV-0071"
     },
     {
-      "signature": "s3",
-      "library": "boto3",
-      "category": "storage",
-      "subcategory": "object-store",
-      "primitive": "object-store",
-      "usage_level": "CALLED",
-      "declared": true,
-      "production_import_sites": 1,
-      "production_call_sites": 1,
-      "test_sites": 0,
-      "production_modules": [
-        "smolagents.models"
-      ],
-      "reachable_from_entrypoint": true,
-      "refined_primitives": {},
-      "evidence_id": "EV-0070"
-    },
-    {
       "signature": "pandas-io",
       "library": "pandas",
       "category": "storage",
@@ -2746,7 +2746,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0069"
+      "evidence_id": "EV-0070"
     },
     {
       "signature": "sqlalchemy",
@@ -2762,7 +2762,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0068"
+      "evidence_id": "EV-0069"
     }
   ],
   "ai": {
@@ -2784,12 +2784,20 @@
         "evidence_id": "EV-0058"
       },
       {
+        "signature": "aws-model-inference",
+        "library": "boto3 (Bedrock / SageMaker)",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0059"
+      },
+      {
         "signature": "litellm",
         "library": "litellm",
         "subcategory": "llm-gateway",
         "primitive": "hosted-llm-inference",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0059"
+        "evidence_id": "EV-0060"
       },
       {
         "signature": "vllm",
@@ -2797,7 +2805,7 @@
         "subcategory": "local-model-runtime",
         "primitive": "local-llm-inference",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0060"
+        "evidence_id": "EV-0061"
       },
       {
         "signature": "transformers",
@@ -2805,7 +2813,7 @@
         "subcategory": "model-library",
         "primitive": "neural-network-inference",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0061"
+        "evidence_id": "EV-0062"
       },
       {
         "signature": "torch",
@@ -2813,7 +2821,7 @@
         "subcategory": "tensor-framework",
         "primitive": "tensor-computation-autodiff",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0064"
+        "evidence_id": "EV-0065"
       },
       {
         "signature": "langchain",
@@ -2821,7 +2829,7 @@
         "subcategory": "llm-orchestration-framework",
         "primitive": "llm-orchestration",
         "usage_level": "NON_PRODUCTION_ONLY",
-        "evidence_id": "EV-0065"
+        "evidence_id": "EV-0066"
       },
       {
         "signature": "mcp",
@@ -2829,7 +2837,7 @@
         "subcategory": "agent-tool-protocol",
         "primitive": "tool-calling-protocol",
         "usage_level": "IMPORTED",
-        "evidence_id": "EV-0066"
+        "evidence_id": "EV-0067"
       }
     ],
     "note": "Signature database is finite: NO_AI_SIGNATURE_FOUND is not proof of absence."
@@ -3008,7 +3016,7 @@
       ],
       "status": "ok",
       "exit_code": 0,
-      "duration_s": 0.04,
+      "duration_s": 0.01,
       "note": null,
       "findings": 59
     },
@@ -3043,7 +3051,7 @@
       ],
       "status": "ok",
       "exit_code": 3,
-      "duration_s": 0.19,
+      "duration_s": 0.28,
       "note": null,
       "findings": 58
     },
@@ -3080,7 +3088,7 @@
       ],
       "status": "ok",
       "exit_code": 1,
-      "duration_s": 0.64,
+      "duration_s": 0.98,
       "note": null,
       "findings": 45
     }
@@ -3724,5 +3732,5 @@
     "INFERRED": 37,
     "UNKNOWN": 4
   },
-  "evidence_digest": "sha256:67012cace89165d313e90276a8567dbf"
+  "evidence_digest": "sha256:46d7fda918869a4fff6fa6fd3dbedba9"
 }

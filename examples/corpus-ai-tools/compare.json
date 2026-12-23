@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2.0",
-  "generated_at": "2026-12-23T10:40:11+00:00",
+  "generated_at": "2026-12-23T11:29:18+00:00",
   "repos": [
     {
       "repo": "Aider-AI/aider",
@@ -264,16 +264,19 @@
           "usage_level": "CALLED",
           "libraries": [
             "anthropic",
+            "boto3 (Bedrock / SageMaker)",
             "google-genai",
             "openai"
           ],
           "library_levels": {
             "anthropic": "CALLED",
+            "boto3 (Bedrock / SageMaker)": "CALLED",
             "google-genai": "CALLED",
             "openai": "CALLED"
           },
           "evidence": [
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0219",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0221",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0220",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0218"
           ],
@@ -299,15 +302,18 @@
         "huggingface/smolagents": {
           "usage_level": "CALLED",
           "libraries": [
+            "boto3 (Bedrock / SageMaker)",
             "litellm",
             "openai"
           ],
           "library_levels": {
+            "boto3 (Bedrock / SageMaker)": "CALLED",
             "litellm": "CALLED",
             "openai": "CALLED"
           },
           "evidence": [
             "huggingface/smolagents@536e43b8d73c#EV-0059",
+            "huggingface/smolagents@536e43b8d73c#EV-0060",
             "huggingface/smolagents@536e43b8d73c#EV-0058"
           ],
           "role": "UNKNOWN",
@@ -371,13 +377,16 @@
         "zylon-ai/private-gpt": {
           "usage_level": "CALLED",
           "libraries": [
+            "boto3 (Bedrock / SageMaker)",
             "openai"
           ],
           "library_levels": {
+            "boto3 (Bedrock / SageMaker)": "CALLED",
             "openai": "CALLED",
             "anthropic": "DECLARED"
           },
           "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0141",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0139",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0140"
           ],
@@ -390,143 +399,12 @@
       "shared": true,
       "libraries_across_repos": [
         "anthropic",
+        "boto3 (Bedrock / SageMaker)",
         "google-genai",
         "litellm",
         "openai"
       ],
-      "claim": "8 of 8 repositories import or call hosted-llm-inference via 4 different libraries",
-      "status": "CONFIRMED"
-    },
-    {
-      "primitive": "relational-store",
-      "category": "storage",
-      "cells": {
-        "Aider-AI/aider": {
-          "usage_level": "IMPORTED",
-          "libraries": [
-            "sqlite3 (stdlib)"
-          ],
-          "library_levels": {
-            "sqlite3 (stdlib)": "IMPORTED",
-            "sqlalchemy": "DECLARED"
-          },
-          "evidence": [
-            "Aider-AI/aider@5dc9490bb35f#EV-0264",
-            "Aider-AI/aider@5dc9490bb35f#EV-0265"
-          ],
-          "role": "INCIDENTAL",
-          "role_status": "INFERRED",
-          "refined": []
-        },
-        "HKUDS/LightRAG": {
-          "usage_level": "CALLED",
-          "libraries": [
-            "psycopg / asyncpg",
-            "sqlite3 (stdlib)"
-          ],
-          "library_levels": {
-            "psycopg / asyncpg": "CALLED",
-            "sqlite3 (stdlib)": "CALLED"
-          },
-          "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0238",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0237"
-          ],
-          "role": "UNKNOWN",
-          "role_status": "INFERRED",
-          "refined": []
-        },
-        "huggingface/smolagents": {
-          "usage_level": "DECLARED",
-          "libraries": [
-            "sqlalchemy"
-          ],
-          "library_levels": {
-            "sqlalchemy": "DECLARED"
-          },
-          "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0068"
-          ],
-          "role": null,
-          "role_status": null,
-          "refined": []
-        },
-        "khoj-ai/khoj": {
-          "usage_level": "CALLED",
-          "libraries": [
-            "sqlite3 (stdlib)"
-          ],
-          "library_levels": {
-            "sqlite3 (stdlib)": "CALLED",
-            "psycopg / asyncpg": "DECLARED"
-          },
-          "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0145",
-            "khoj-ai/khoj@df727c9994da#EV-0146"
-          ],
-          "role": "INCIDENTAL",
-          "role_status": "INFERRED",
-          "refined": []
-        },
-        "microsoft/graphrag": {
-          "usage_level": "CALLED",
-          "libraries": [
-            "sqlite3 (stdlib)"
-          ],
-          "library_levels": {
-            "sqlite3 (stdlib)": "CALLED"
-          },
-          "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0114"
-          ],
-          "role": null,
-          "role_status": null,
-          "refined": []
-        },
-        "simonw/llm": {
-          "usage_level": "CALLED",
-          "libraries": [
-            "sqlite3 (stdlib)"
-          ],
-          "library_levels": {
-            "sqlite3 (stdlib)": "CALLED"
-          },
-          "evidence": [
-            "simonw/llm@fe283cb9b4d9#EV-0031"
-          ],
-          "role": "SUPPORTING",
-          "role_status": "INFERRED",
-          "refined": []
-        },
-        "zylon-ai/private-gpt": {
-          "usage_level": "CALLED",
-          "libraries": [
-            "psycopg / asyncpg",
-            "sqlalchemy"
-          ],
-          "library_levels": {
-            "sqlalchemy": "CALLED",
-            "psycopg / asyncpg": "IMPORTED",
-            "mysql drivers": "DECLARED"
-          },
-          "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0149",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0150",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0151"
-          ],
-          "role": null,
-          "role_status": null,
-          "refined": []
-        }
-      },
-      "used_by": 6,
-      "shared": true,
-      "libraries_across_repos": [
-        "psycopg / asyncpg",
-        "sqlalchemy",
-        "sqlite3 (stdlib)"
-      ],
-      "claim": "6 of 8 repositories import or call relational-store via 3 different libraries",
+      "claim": "8 of 8 repositories import or call hosted-llm-inference via 5 different libraries",
       "status": "CONFIRMED"
     },
     {
@@ -557,7 +435,7 @@
             "tiktoken": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0228"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
           ],
           "role": "SUPPORTING",
           "role_status": "INFERRED",
@@ -617,7 +495,7 @@
             "tiktoken": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0145"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0146"
           ],
           "role": null,
           "role_status": null,
@@ -660,7 +538,7 @@
             "transformers": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0222"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0223"
           ],
           "role": null,
           "role_status": null,
@@ -693,7 +571,7 @@
             "transformers": "CALLED"
           },
           "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0061"
+            "huggingface/smolagents@536e43b8d73c#EV-0062"
           ],
           "role": "UNKNOWN",
           "role_status": "INFERRED",
@@ -728,7 +606,7 @@
             "transformers": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0141"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0142"
           ],
           "role": null,
           "role_status": null,
@@ -771,7 +649,7 @@
             "pandas": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0244"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0245"
           ],
           "role": null,
           "role_status": null,
@@ -801,7 +679,7 @@
             "pandas": "DECLARED"
           },
           "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0069"
+            "huggingface/smolagents@536e43b8d73c#EV-0070"
           ],
           "role": null,
           "role_status": null,
@@ -816,7 +694,7 @@
             "pandas": "DECLARED"
           },
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0148"
+            "khoj-ai/khoj@df727c9994da#EV-0149"
           ],
           "role": null,
           "role_status": null,
@@ -846,7 +724,7 @@
             "pandas": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0155"
           ],
           "role": null,
           "role_status": null,
@@ -862,49 +740,75 @@
       "status": "CONFIRMED"
     },
     {
-      "primitive": "object-store",
+      "primitive": "relational-store",
       "category": "storage",
       "cells": {
-        "HKUDS/LightRAG": {
-          "usage_level": "CALLED",
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
           "libraries": [
-            "boto3"
+            "sqlalchemy",
+            "sqlite3 (stdlib)"
           ],
           "library_levels": {
-            "boto3": "CALLED"
+            "sqlalchemy": "DECLARED",
+            "sqlite3 (stdlib)": "DECLARED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0245"
+            "Aider-AI/aider@5dc9490bb35f#EV-0265",
+            "Aider-AI/aider@5dc9490bb35f#EV-0264"
           ],
           "role": "INCIDENTAL",
           "role_status": "INFERRED",
           "refined": []
         },
-        "huggingface/smolagents": {
+        "HKUDS/LightRAG": {
           "usage_level": "CALLED",
           "libraries": [
-            "boto3"
+            "psycopg / asyncpg",
+            "sqlite3 (stdlib)"
           ],
           "library_levels": {
-            "boto3": "CALLED"
+            "psycopg / asyncpg": "CALLED",
+            "sqlite3 (stdlib)": "CALLED"
           },
           "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0070"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0239",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0238"
           ],
-          "role": "INCIDENTAL",
+          "role": "UNKNOWN",
           "role_status": "INFERRED",
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "sqlalchemy"
+          ],
+          "library_levels": {
+            "sqlalchemy": "DECLARED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0069"
+          ],
+          "role": null,
+          "role_status": null,
           "refined": []
         },
         "khoj-ai/khoj": {
           "usage_level": "CALLED",
           "libraries": [
-            "boto3"
+            "django (ORM)",
+            "sqlite3 (stdlib)"
           ],
           "library_levels": {
-            "boto3": "CALLED"
+            "django (ORM)": "CALLED",
+            "sqlite3 (stdlib)": "CALLED",
+            "psycopg / asyncpg": "DECLARED"
           },
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0149"
+            "khoj-ai/khoj@df727c9994da#EV-0146",
+            "khoj-ai/khoj@df727c9994da#EV-0145",
+            "khoj-ai/khoj@df727c9994da#EV-0147"
           ],
           "role": "SUPPORTING",
           "role_status": "INFERRED",
@@ -913,28 +817,48 @@
         "microsoft/graphrag": {
           "usage_level": "CALLED",
           "libraries": [
-            "azure-storage-blob"
+            "sqlite3 (stdlib)"
           ],
           "library_levels": {
-            "azure-storage-blob": "CALLED"
+            "sqlite3 (stdlib)": "CALLED"
           },
           "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0118"
+            "microsoft/graphrag@5faaaf4f5685#EV-0114"
           ],
           "role": null,
           "role_status": null,
           "refined": []
         },
+        "simonw/llm": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "sqlite3 (stdlib)"
+          ],
+          "library_levels": {
+            "sqlite3 (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "simonw/llm@fe283cb9b4d9#EV-0031"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
         "zylon-ai/private-gpt": {
           "usage_level": "CALLED",
           "libraries": [
-            "boto3"
+            "psycopg / asyncpg",
+            "sqlalchemy"
           ],
           "library_levels": {
-            "boto3": "CALLED"
+            "sqlalchemy": "CALLED",
+            "psycopg / asyncpg": "IMPORTED",
+            "mysql drivers": "DECLARED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0155"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0150",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0151",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0152"
           ],
           "role": null,
           "role_status": null,
@@ -944,10 +868,12 @@
       "used_by": 5,
       "shared": true,
       "libraries_across_repos": [
-        "azure-storage-blob",
-        "boto3"
+        "django (ORM)",
+        "psycopg / asyncpg",
+        "sqlalchemy",
+        "sqlite3 (stdlib)"
       ],
-      "claim": "5 of 8 repositories import or call object-store via 2 different libraries",
+      "claim": "5 of 8 repositories import or call relational-store via 4 different libraries",
       "status": "CONFIRMED"
     },
     {
@@ -978,7 +904,7 @@
             "pytorch": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0225"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0226"
           ],
           "role": null,
           "role_status": null,
@@ -1008,7 +934,7 @@
             "pytorch": "CALLED"
           },
           "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0064"
+            "huggingface/smolagents@536e43b8d73c#EV-0065"
           ],
           "role": null,
           "role_status": null,
@@ -1038,7 +964,7 @@
             "pytorch": "DECLARED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0142"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0143"
           ],
           "role": null,
           "role_status": null,
@@ -1066,7 +992,7 @@
             "mcp": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230"
           ],
           "role": null,
           "role_status": null,
@@ -1081,7 +1007,7 @@
             "mcp": "IMPORTED"
           },
           "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0066"
+            "huggingface/smolagents@536e43b8d73c#EV-0067"
           ],
           "role": "SUPPORTING",
           "role_status": "INFERRED",
@@ -1111,7 +1037,7 @@
             "mcp": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0146"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0147"
           ],
           "role": null,
           "role_status": null,
@@ -1145,10 +1071,10 @@
             "qdrant-client": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0241",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0243",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0242"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0231",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0242",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0244",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0243"
           ],
           "role": "UNKNOWN",
           "role_status": "INFERRED",
@@ -1165,7 +1091,7 @@
             "pgvector": "CALLED"
           },
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0147"
+            "khoj-ai/khoj@df727c9994da#EV-0148"
           ],
           "role": "CENTRAL",
           "role_status": "INFERRED",
@@ -1198,7 +1124,7 @@
             "qdrant-client": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154"
           ],
           "role": "SUPPORTING",
           "role_status": "INFERRED",
@@ -1248,7 +1174,7 @@
             "networkx": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0232"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233"
           ],
           "role": "SUPPORTING",
           "role_status": "INFERRED",
@@ -1323,7 +1249,7 @@
             "spacy": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0236"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0237"
           ],
           "role": null,
           "role_status": null,
@@ -1368,7 +1294,7 @@
             "spacy": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0148"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0149"
           ],
           "role": null,
           "role_status": null,
@@ -1411,7 +1337,7 @@
             "llama-index": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0227"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0228"
           ],
           "role": "INCIDENTAL",
           "role_status": "INFERRED",
@@ -1426,7 +1352,7 @@
             "llama-index": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0144"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0145"
           ],
           "role": "CENTRAL",
           "role_status": "INFERRED",
@@ -1454,7 +1380,7 @@
             "bisect (stdlib)": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0235"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0236"
           ],
           "role": null,
           "role_status": null,
@@ -1484,7 +1410,7 @@
             "bisect (stdlib)": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0147"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0148"
           ],
           "role": null,
           "role_status": null,
@@ -1512,7 +1438,7 @@
             "numpy": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0234"
           ],
           "role": null,
           "role_status": null,
@@ -1615,7 +1541,7 @@
             "pickle (stdlib)": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0156"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0157"
           ],
           "role": null,
           "role_status": null,
@@ -1631,6 +1557,65 @@
       "status": "CONFIRMED"
     },
     {
+      "primitive": "object-store",
+      "category": "storage",
+      "cells": {
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "boto3"
+          ],
+          "library_levels": {
+            "boto3": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0150"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "azure-storage-blob"
+          ],
+          "library_levels": {
+            "azure-storage-blob": "CALLED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0118"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "boto3"
+          ],
+          "library_levels": {
+            "boto3": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0156"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 3,
+      "shared": true,
+      "libraries_across_repos": [
+        "azure-storage-blob",
+        "boto3"
+      ],
+      "claim": "3 of 8 repositories import or call object-store via 2 different libraries",
+      "status": "CONFIRMED"
+    },
+    {
       "primitive": "llm-orchestration",
       "category": "ai",
       "cells": {
@@ -1643,7 +1628,7 @@
             "langchain": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0226"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0227"
           ],
           "role": "INCIDENTAL",
           "role_status": "INFERRED",
@@ -1658,7 +1643,7 @@
             "langchain": "NON_PRODUCTION_ONLY"
           },
           "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0065"
+            "huggingface/smolagents@536e43b8d73c#EV-0066"
           ],
           "role": null,
           "role_status": null,
@@ -1688,7 +1673,7 @@
             "langchain": "NON_PRODUCTION_ONLY"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0143"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0144"
           ],
           "role": null,
           "role_status": null,
@@ -1716,7 +1701,7 @@
             "ollama": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0221"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0222"
           ],
           "role": null,
           "role_status": null,
@@ -1731,7 +1716,7 @@
             "vllm": "CALLED"
           },
           "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0060"
+            "huggingface/smolagents@536e43b8d73c#EV-0061"
           ],
           "role": "UNKNOWN",
           "role_status": "INFERRED",
@@ -1822,7 +1807,7 @@
             "heapq (stdlib)": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0234"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0235"
           ],
           "role": null,
           "role_status": null,
@@ -1865,7 +1850,7 @@
             "pymongo / motor": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0239"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240"
           ],
           "role": null,
           "role_status": null,
@@ -1909,7 +1894,7 @@
             "redis": "CALLED"
           },
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0241"
           ],
           "role": null,
           "role_status": null,
@@ -1924,7 +1909,7 @@
             "redis": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0152"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
           ],
           "role": "SUPPORTING",
           "role_status": "INFERRED",
@@ -2025,7 +2010,7 @@
             "rank-bm25": "DECLARED"
           },
           "evidence": [
-            "huggingface/smolagents@536e43b8d73c#EV-0067"
+            "huggingface/smolagents@536e43b8d73c#EV-0068"
           ],
           "role": null,
           "role_status": null,
@@ -2043,12 +2028,11 @@
     {
       "a": "Aider-AI/aider",
       "b": "HKUDS/LightRAG",
-      "jaccard": 0.25,
+      "jaccard": 0.211,
       "shared": [
         "dataframe",
         "graph-processing",
         "hosted-llm-inference",
-        "relational-store",
         "retrieval-augmented-generation"
       ],
       "only_a": [],
@@ -2064,8 +2048,8 @@
         "local-llm-inference",
         "neural-network-inference",
         "object-serialization",
-        "object-store",
         "priority-queue",
+        "relational-store",
         "tensor-computation-autodiff",
         "tool-calling-protocol"
       ],
@@ -2074,14 +2058,13 @@
     {
       "a": "Aider-AI/aider",
       "b": "deepset-ai/haystack",
-      "jaccard": 0.231,
+      "jaccard": 0.25,
       "shared": [
         "dataframe",
         "graph-processing",
         "hosted-llm-inference"
       ],
       "only_a": [
-        "relational-store",
         "retrieval-augmented-generation"
       ],
       "only_b": [
@@ -2099,21 +2082,19 @@
     {
       "a": "Aider-AI/aider",
       "b": "huggingface/smolagents",
-      "jaccard": 0.091,
+      "jaccard": 0.111,
       "shared": [
         "hosted-llm-inference"
       ],
       "only_a": [
         "dataframe",
         "graph-processing",
-        "relational-store",
         "retrieval-augmented-generation"
       ],
       "only_b": [
         "local-llm-inference",
         "neural-network-inference",
         "object-serialization",
-        "object-store",
         "tensor-computation-autodiff",
         "tool-calling-protocol"
       ],
@@ -2122,10 +2103,9 @@
     {
       "a": "Aider-AI/aider",
       "b": "khoj-ai/khoj",
-      "jaccard": 0.154,
+      "jaccard": 0.077,
       "shared": [
-        "hosted-llm-inference",
-        "relational-store"
+        "hosted-llm-inference"
       ],
       "only_a": [
         "dataframe",
@@ -2138,6 +2118,7 @@
         "llm-orchestration",
         "neural-network-inference",
         "object-store",
+        "relational-store",
         "tensor-computation-autodiff",
         "text-embedding",
         "tool-calling-protocol"
@@ -2147,12 +2128,11 @@
     {
       "a": "Aider-AI/aider",
       "b": "microsoft/graphrag",
-      "jaccard": 0.308,
+      "jaccard": 0.231,
       "shared": [
         "dataframe",
         "graph-processing",
-        "hosted-llm-inference",
-        "relational-store"
+        "hosted-llm-inference"
       ],
       "only_a": [
         "retrieval-augmented-generation"
@@ -2165,34 +2145,35 @@
         "dense-linear-algebra",
         "document-store",
         "linguistic-parsing",
-        "object-store"
+        "object-store",
+        "relational-store"
       ],
       "status": "CONFIRMED"
     },
     {
       "a": "Aider-AI/aider",
       "b": "simonw/llm",
-      "jaccard": 0.4,
+      "jaccard": 0.2,
       "shared": [
-        "hosted-llm-inference",
-        "relational-store"
+        "hosted-llm-inference"
       ],
       "only_a": [
         "dataframe",
         "graph-processing",
         "retrieval-augmented-generation"
       ],
-      "only_b": [],
+      "only_b": [
+        "relational-store"
+      ],
       "status": "CONFIRMED"
     },
     {
       "a": "Aider-AI/aider",
       "b": "zylon-ai/private-gpt",
-      "jaccard": 0.286,
+      "jaccard": 0.214,
       "shared": [
         "dataframe",
         "hosted-llm-inference",
-        "relational-store",
         "retrieval-augmented-generation"
       ],
       "only_a": [
@@ -2207,6 +2188,7 @@
         "neural-network-inference",
         "object-serialization",
         "object-store",
+        "relational-store",
         "tool-calling-protocol"
       ],
       "status": "CONFIRMED"
@@ -2214,7 +2196,7 @@
     {
       "a": "HKUDS/LightRAG",
       "b": "deepset-ai/haystack",
-      "jaccard": 0.476,
+      "jaccard": 0.5,
       "shared": [
         "binary-search",
         "bpe-tokenization",
@@ -2234,7 +2216,6 @@
         "llm-orchestration",
         "local-llm-inference",
         "object-serialization",
-        "object-store",
         "relational-store",
         "retrieval-augmented-generation",
         "tool-calling-protocol"
@@ -2247,13 +2228,12 @@
     {
       "a": "HKUDS/LightRAG",
       "b": "huggingface/smolagents",
-      "jaccard": 0.35,
+      "jaccard": 0.316,
       "shared": [
         "hosted-llm-inference",
         "local-llm-inference",
         "neural-network-inference",
         "object-serialization",
-        "object-store",
         "tensor-computation-autodiff",
         "tool-calling-protocol"
       ],
@@ -2278,14 +2258,13 @@
     {
       "a": "HKUDS/LightRAG",
       "b": "khoj-ai/khoj",
-      "jaccard": 0.429,
+      "jaccard": 0.381,
       "shared": [
         "approximate-nearest-neighbor",
         "bpe-tokenization",
         "hosted-llm-inference",
         "llm-orchestration",
         "neural-network-inference",
-        "object-store",
         "relational-store",
         "tensor-computation-autodiff",
         "tool-calling-protocol"
@@ -2304,6 +2283,7 @@
         "retrieval-augmented-generation"
       ],
       "only_b": [
+        "object-store",
         "text-embedding"
       ],
       "status": "CONFIRMED"
@@ -2311,7 +2291,7 @@
     {
       "a": "HKUDS/LightRAG",
       "b": "microsoft/graphrag",
-      "jaccard": 0.455,
+      "jaccard": 0.409,
       "shared": [
         "approximate-nearest-neighbor",
         "bpe-tokenization",
@@ -2321,7 +2301,6 @@
         "graph-processing",
         "hosted-llm-inference",
         "linguistic-parsing",
-        "object-store",
         "relational-store"
       ],
       "only_a": [
@@ -2338,14 +2317,15 @@
       ],
       "only_b": [
         "columnar-file-format",
-        "community-detection"
+        "community-detection",
+        "object-store"
       ],
       "status": "CONFIRMED"
     },
     {
       "a": "HKUDS/LightRAG",
       "b": "simonw/llm",
-      "jaccard": 0.1,
+      "jaccard": 0.105,
       "shared": [
         "hosted-llm-inference",
         "relational-store"
@@ -2364,7 +2344,6 @@
         "local-llm-inference",
         "neural-network-inference",
         "object-serialization",
-        "object-store",
         "priority-queue",
         "retrieval-augmented-generation",
         "tensor-computation-autodiff",
@@ -2376,7 +2355,7 @@
     {
       "a": "HKUDS/LightRAG",
       "b": "zylon-ai/private-gpt",
-      "jaccard": 0.65,
+      "jaccard": 0.6,
       "shared": [
         "approximate-nearest-neighbor",
         "binary-search",
@@ -2387,7 +2366,6 @@
         "linguistic-parsing",
         "neural-network-inference",
         "object-serialization",
-        "object-store",
         "relational-store",
         "retrieval-augmented-generation",
         "tool-calling-protocol"
@@ -2401,13 +2379,15 @@
         "priority-queue",
         "tensor-computation-autodiff"
       ],
-      "only_b": [],
+      "only_b": [
+        "object-store"
+      ],
       "status": "CONFIRMED"
     },
     {
       "a": "deepset-ai/haystack",
       "b": "huggingface/smolagents",
-      "jaccard": 0.2,
+      "jaccard": 0.214,
       "shared": [
         "hosted-llm-inference",
         "neural-network-inference",
@@ -2426,7 +2406,6 @@
       "only_b": [
         "local-llm-inference",
         "object-serialization",
-        "object-store",
         "tool-calling-protocol"
       ],
       "status": "CONFIRMED"
@@ -2545,11 +2524,10 @@
     {
       "a": "huggingface/smolagents",
       "b": "khoj-ai/khoj",
-      "jaccard": 0.417,
+      "jaccard": 0.333,
       "shared": [
         "hosted-llm-inference",
         "neural-network-inference",
-        "object-store",
         "tensor-computation-autodiff",
         "tool-calling-protocol"
       ],
@@ -2561,6 +2539,7 @@
         "approximate-nearest-neighbor",
         "bpe-tokenization",
         "llm-orchestration",
+        "object-store",
         "relational-store",
         "text-embedding"
       ],
@@ -2569,10 +2548,9 @@
     {
       "a": "huggingface/smolagents",
       "b": "microsoft/graphrag",
-      "jaccard": 0.118,
+      "jaccard": 0.059,
       "shared": [
-        "hosted-llm-inference",
-        "object-store"
+        "hosted-llm-inference"
       ],
       "only_a": [
         "local-llm-inference",
@@ -2591,6 +2569,7 @@
         "document-store",
         "graph-processing",
         "linguistic-parsing",
+        "object-store",
         "relational-store"
       ],
       "status": "CONFIRMED"
@@ -2598,7 +2577,7 @@
     {
       "a": "huggingface/smolagents",
       "b": "simonw/llm",
-      "jaccard": 0.125,
+      "jaccard": 0.143,
       "shared": [
         "hosted-llm-inference"
       ],
@@ -2606,7 +2585,6 @@
         "local-llm-inference",
         "neural-network-inference",
         "object-serialization",
-        "object-store",
         "tensor-computation-autodiff",
         "tool-calling-protocol"
       ],
@@ -2618,12 +2596,11 @@
     {
       "a": "huggingface/smolagents",
       "b": "zylon-ai/private-gpt",
-      "jaccard": 0.333,
+      "jaccard": 0.267,
       "shared": [
         "hosted-llm-inference",
         "neural-network-inference",
         "object-serialization",
-        "object-store",
         "tool-calling-protocol"
       ],
       "only_a": [
@@ -2637,6 +2614,7 @@
         "dataframe",
         "key-value-store",
         "linguistic-parsing",
+        "object-store",
         "relational-store",
         "retrieval-augmented-generation"
       ],
@@ -2829,8 +2807,8 @@
           ],
           "evidence": [
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0232",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0228"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
           ],
           "status": "INFERRED"
         },
@@ -2885,9 +2863,9 @@
             "openai (hosted-llm-inference)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0162",
-            "khoj-ai/khoj@df727c9994da#EV-0151",
             "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0152",
+            "khoj-ai/khoj@df727c9994da#EV-0164",
             "khoj-ai/khoj@df727c9994da#EV-0134",
             "khoj-ai/khoj@df727c9994da#EV-0135",
             "khoj-ai/khoj@df727c9994da#EV-0136"
@@ -2983,6 +2961,7 @@
           ],
           "implementations": [
             "anthropic (hosted-llm-inference)",
+            "boto3 (Bedrock / SageMaker) (hosted-llm-inference)",
             "google-genai (hosted-llm-inference)",
             "ollama (local-llm-inference)",
             "openai (hosted-llm-inference)",
@@ -2993,7 +2972,8 @@
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0218",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0219",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0220",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0221"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0221",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0222"
           ],
           "status": "INFERRED"
         },
@@ -3023,6 +3003,7 @@
             }
           ],
           "implementations": [
+            "boto3 (Bedrock / SageMaker) (hosted-llm-inference)",
             "litellm (hosted-llm-inference)",
             "openai (hosted-llm-inference)",
             "transformers (neural-network-inference)",
@@ -3030,10 +3011,11 @@
           ],
           "evidence": [
             "huggingface/smolagents@536e43b8d73c#EV-0084",
-            "huggingface/smolagents@536e43b8d73c#EV-0059",
+            "huggingface/smolagents@536e43b8d73c#EV-0060",
             "huggingface/smolagents@536e43b8d73c#EV-0058",
-            "huggingface/smolagents@536e43b8d73c#EV-0061",
-            "huggingface/smolagents@536e43b8d73c#EV-0060"
+            "huggingface/smolagents@536e43b8d73c#EV-0059",
+            "huggingface/smolagents@536e43b8d73c#EV-0062",
+            "huggingface/smolagents@536e43b8d73c#EV-0061"
           ],
           "status": "INFERRED"
         },
@@ -3051,7 +3033,7 @@
             "openai (hosted-llm-inference)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0164",
             "khoj-ai/khoj@df727c9994da#EV-0134",
             "khoj-ai/khoj@df727c9994da#EV-0135",
             "khoj-ai/khoj@df727c9994da#EV-0136"
@@ -3103,13 +3085,14 @@
             }
           ],
           "implementations": [
+            "boto3 (Bedrock / SageMaker) (hosted-llm-inference)",
             "openai (hosted-llm-inference)",
             "transformers (neural-network-inference)"
           ],
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0174",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0139",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0144"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0145"
           ],
           "status": "INFERRED"
         }
@@ -3216,10 +3199,10 @@
             "langchain (llm-orchestration)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0162",
-            "khoj-ai/khoj@df727c9994da#EV-0151",
-            "khoj-ai/khoj@df727c9994da#EV-0164",
-            "khoj-ai/khoj@df727c9994da#EV-0156"
+            "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0152",
+            "khoj-ai/khoj@df727c9994da#EV-0165",
+            "khoj-ai/khoj@df727c9994da#EV-0157"
           ],
           "status": "INFERRED"
         },
@@ -3282,12 +3265,12 @@
           ],
           "evidence": [
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0262",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0232",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0242",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0238",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0231",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0243",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0239",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0241"
           ],
           "status": "INFERRED"
         },
@@ -3315,11 +3298,13 @@
             }
           ],
           "implementations": [
+            "django (ORM) (relational-store)",
             "pgvector (approximate-nearest-neighbor)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0165",
-            "khoj-ai/khoj@df727c9994da#EV-0147"
+            "khoj-ai/khoj@df727c9994da#EV-0166",
+            "khoj-ai/khoj@df727c9994da#EV-0148",
+            "khoj-ai/khoj@df727c9994da#EV-0146"
           ],
           "status": "INFERRED"
         },
@@ -3383,7 +3368,7 @@
           ],
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0172",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154"
           ],
           "status": "INFERRED"
         }
@@ -3437,15 +3422,15 @@
           ],
           "evidence": [
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0232",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0228",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0262",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0232",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0242",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0238",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0231",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0243",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0239",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0241"
           ],
           "status": "INFERRED"
         },
@@ -3487,9 +3472,10 @@
             "pgvector (approximate-nearest-neighbor)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0165",
-            "khoj-ai/khoj@df727c9994da#EV-0147",
-            "khoj-ai/khoj@df727c9994da#EV-0173",
+            "khoj-ai/khoj@df727c9994da#EV-0166",
+            "khoj-ai/khoj@df727c9994da#EV-0148",
+            "khoj-ai/khoj@df727c9994da#EV-0146",
+            "khoj-ai/khoj@df727c9994da#EV-0174",
             "khoj-ai/khoj@df727c9994da#EV-0139"
           ],
           "status": "INFERRED"
@@ -3539,7 +3525,7 @@
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0177",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0172",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154"
           ],
           "status": "INFERRED"
         }
@@ -3601,8 +3587,8 @@
             "sentence-transformers (text-embedding)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0166",
-            "khoj-ai/khoj@df727c9994da#EV-0174",
+            "khoj-ai/khoj@df727c9994da#EV-0167",
+            "khoj-ai/khoj@df727c9994da#EV-0175",
             "khoj-ai/khoj@df727c9994da#EV-0139"
           ],
           "status": "INFERRED"
@@ -3675,7 +3661,7 @@
           "implementations": [],
           "evidence": [
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0271",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230"
           ],
           "status": "INFERRED"
         },
@@ -3745,7 +3731,7 @@
           ],
           "evidence": [
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0271",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230"
           ],
           "status": "INFERRED"
         },
@@ -3804,7 +3790,7 @@
           ],
           "evidence": [
             "huggingface/smolagents@536e43b8d73c#EV-0087",
-            "huggingface/smolagents@536e43b8d73c#EV-0066",
+            "huggingface/smolagents@536e43b8d73c#EV-0067",
             "huggingface/smolagents@536e43b8d73c#EV-0086",
             "huggingface/smolagents@536e43b8d73c#EV-0088",
             "huggingface/smolagents@536e43b8d73c#EV-0071",
@@ -3831,9 +3817,9 @@
             "subprocess / os (subprocess-execution)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0164",
-            "khoj-ai/khoj@df727c9994da#EV-0156",
-            "khoj-ai/khoj@df727c9994da#EV-0168",
+            "khoj-ai/khoj@df727c9994da#EV-0165",
+            "khoj-ai/khoj@df727c9994da#EV-0157",
+            "khoj-ai/khoj@df727c9994da#EV-0169",
             "khoj-ai/khoj@df727c9994da#EV-0144"
           ],
           "status": "INFERRED"
@@ -3892,7 +3878,7 @@
           ],
           "implementations": [],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0169"
+            "khoj-ai/khoj@df727c9994da#EV-0170"
           ],
           "status": "INFERRED"
         },
@@ -3961,7 +3947,7 @@
           "implementations": [],
           "evidence": [
             "huggingface/smolagents@536e43b8d73c#EV-0087",
-            "huggingface/smolagents@536e43b8d73c#EV-0066"
+            "huggingface/smolagents@536e43b8d73c#EV-0067"
           ],
           "status": "INFERRED"
         },
@@ -4018,7 +4004,7 @@
             "requests / httpx / aiohttp / urllib (outbound-http)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0166"
+            "khoj-ai/khoj@df727c9994da#EV-0167"
           ],
           "status": "INFERRED"
         },
@@ -4085,8 +4071,8 @@
             "web frameworks (inbound-http)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0162",
-            "khoj-ai/khoj@df727c9994da#EV-0151"
+            "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0152"
           ],
           "status": "INFERRED"
         },
@@ -4103,7 +4089,7 @@
           ],
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0173",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0158"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0159"
           ],
           "status": "INFERRED"
         }
@@ -4149,8 +4135,8 @@
           ],
           "evidence": [
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0232",
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0228"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
           ],
           "status": "INFERRED"
         },
@@ -4199,7 +4185,7 @@
           ],
           "implementations": [],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0169"
+            "khoj-ai/khoj@df727c9994da#EV-0170"
           ],
           "status": "INFERRED"
         },
@@ -4224,7 +4210,7 @@
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0185",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0165",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0188",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0152"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
           ],
           "status": "INFERRED"
         }
@@ -4291,10 +4277,11 @@
           ],
           "evidence": [
             "huggingface/smolagents@536e43b8d73c#EV-0084",
-            "huggingface/smolagents@536e43b8d73c#EV-0059",
+            "huggingface/smolagents@536e43b8d73c#EV-0060",
             "huggingface/smolagents@536e43b8d73c#EV-0058",
-            "huggingface/smolagents@536e43b8d73c#EV-0061",
-            "huggingface/smolagents@536e43b8d73c#EV-0060"
+            "huggingface/smolagents@536e43b8d73c#EV-0059",
+            "huggingface/smolagents@536e43b8d73c#EV-0062",
+            "huggingface/smolagents@536e43b8d73c#EV-0061"
           ],
           "status": "INFERRED"
         },
@@ -4310,7 +4297,7 @@
             "pytorch (tensor-computation-autodiff)"
           ],
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0174",
+            "khoj-ai/khoj@df727c9994da#EV-0175",
             "khoj-ai/khoj@df727c9994da#EV-0139"
           ],
           "status": "INFERRED"
@@ -4438,8 +4425,8 @@
           "status": "SUPPORTED",
           "claim": "In research mode the model picks tools (document search, web, code, operator, MCP), sees the results and repeats up to an iteration limit.",
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0162",
-            "khoj-ai/khoj@df727c9994da#EV-0168",
+            "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0169",
             "khoj-ai/khoj@df727c9994da#EV-0144"
           ],
           "counter_notes": [
@@ -4486,8 +4473,8 @@
           "status": "SUPPORTED",
           "claim": "A FastAPI server exposes chat, content and agent endpoints to separate clients.",
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0151",
-            "khoj-ai/khoj@df727c9994da#EV-0162"
+            "khoj-ai/khoj@df727c9994da#EV-0152",
+            "khoj-ai/khoj@df727c9994da#EV-0163"
           ],
           "counter_notes": [
             "searched for a mode that answers without the server: none found in main.py"
@@ -4499,7 +4486,7 @@
           "claim": "A FastAPI server exposes chat, ingest and tool endpoints to separate clients.",
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0173",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0158",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0159",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0122"
           ],
           "counter_notes": [
@@ -4634,10 +4621,10 @@
           "status": "SUPPORTED",
           "claim": "Notes and files are embedded, retrieved with pgvector distance search and passed to a chat model as references.",
           "evidence": [
-            "khoj-ai/khoj@df727c9994da#EV-0147",
+            "khoj-ai/khoj@df727c9994da#EV-0148",
             "khoj-ai/khoj@df727c9994da#EV-0139",
-            "khoj-ai/khoj@df727c9994da#EV-0173",
-            "khoj-ai/khoj@df727c9994da#EV-0166"
+            "khoj-ai/khoj@df727c9994da#EV-0174",
+            "khoj-ai/khoj@df727c9994da#EV-0167"
           ],
           "counter_notes": [
             "retrieval is one tool among several in research mode, so not every answer uses it"
@@ -4648,8 +4635,8 @@
           "status": "INFERRED",
           "claim": "Retrieval-augmented generation is implemented as a semantic-search tool over a Qdrant vector store, invoked by the agent loop.",
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0144",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0145",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0177"
           ],
           "counter_notes": [
@@ -4671,7 +4658,7 @@
           "status": "SUPPORTED",
           "claim": "Answers use entities and relations that a model extracted into a graph, found by vector search and optionally combined with text chunks.",
           "evidence": [
-            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0232",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
             "HKUDS/LightRAG@b0ca8a0e2af9#EV-0262"
           ],
@@ -4831,6 +4818,6 @@
       "status": "INFERRED"
     }
   ],
-  "facts": 1082,
+  "facts": 1081,
   "rule": "A cross-repository statement takes the weakest status of its inputs."
 }

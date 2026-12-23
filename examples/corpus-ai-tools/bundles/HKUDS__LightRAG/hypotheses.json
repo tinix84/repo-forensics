@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "commit_sha": "b0ca8a0e2af907561d347cca3b789fed0900b97f",
-  "evidence_digest": "sha256:e2adf146bf9791d09fe52425e2123587",
+  "evidence_digest": "sha256:9cc288284e159891c9f8cf9f6b94926c",
   "components": [
     {
       "name": "lightrag (root modules)",
@@ -15,8 +15,8 @@
       "confidence": 0.85,
       "evidence_ids": [
         "EV-0263",
-        "EV-0232",
-        "EV-0228"
+        "EV-0233",
+        "EV-0229"
       ],
       "files_read": [
         "lightrag/operate.py",
@@ -49,12 +49,12 @@
       "confidence": 0.9,
       "evidence_ids": [
         "EV-0262",
-        "EV-0232",
-        "EV-0230",
-        "EV-0242",
-        "EV-0238",
+        "EV-0233",
+        "EV-0231",
+        "EV-0243",
         "EV-0239",
-        "EV-0240"
+        "EV-0240",
+        "EV-0241"
       ],
       "files_read": [
         "lightrag/kg/factory.py",
@@ -75,7 +75,8 @@
         "EV-0218",
         "EV-0219",
         "EV-0220",
-        "EV-0221"
+        "EV-0221",
+        "EV-0222"
       ],
       "files_read": [
         "lightrag/llm/openai.py",
@@ -142,7 +143,7 @@
       "confidence": 0.75,
       "evidence_ids": [
         "EV-0271",
-        "EV-0229"
+        "EV-0230"
       ],
       "files_read": [
         "lightrag-cli/lightrag_cli/mcp_server.py"
@@ -158,7 +159,7 @@
       "status": "SUPPORTED",
       "confidence": 0.93,
       "evidence_ids": [
-        "EV-0232",
+        "EV-0233",
         "EV-0263",
         "EV-0262"
       ],
@@ -229,7 +230,7 @@
       "signature": "networkx",
       "role": "SUPPORTING",
       "evidence_ids": [
-        "EV-0232"
+        "EV-0233"
       ],
       "rationale": "Default graph storage: it holds and persists the graph; no graph algorithm such as clustering or ranking was found."
     },
@@ -245,7 +246,7 @@
       "signature": "tiktoken",
       "role": "SUPPORTING",
       "evidence_ids": [
-        "EV-0228"
+        "EV-0229"
       ],
       "rationale": "Token budgets for chunks and context."
     },
@@ -253,7 +254,7 @@
       "signature": "postgres",
       "role": "UNKNOWN",
       "evidence_ids": [
-        "EV-0238"
+        "EV-0239"
       ],
       "rationale": "Optional storage backend chosen by configuration."
     },
@@ -261,23 +262,23 @@
       "signature": "faiss",
       "role": "UNKNOWN",
       "evidence_ids": [
-        "EV-0230"
+        "EV-0231"
       ],
       "rationale": "Optional vector backend; the default is NanoVectorDB, which the signatures do not cover."
     },
     {
-      "signature": "s3",
-      "role": "INCIDENTAL",
+      "signature": "aws-model-inference",
+      "role": "UNKNOWN",
       "evidence_ids": [
-        "EV-0245"
+        "EV-0221"
       ],
-      "rationale": "aioboto3 is used only as a Bedrock runtime client for model calls; no object storage is accessed, so the object-store primitive is a false match here."
+      "rationale": "One of several model backends, chosen by configuration or by the caller."
     },
     {
       "signature": "llama-index",
       "role": "INCIDENTAL",
       "evidence_ids": [
-        "EV-0227"
+        "EV-0228"
       ],
       "rationale": "An optional model binding, not the retrieval path."
     },
@@ -285,7 +286,7 @@
       "signature": "langchain",
       "role": "INCIDENTAL",
       "evidence_ids": [
-        "EV-0226"
+        "EV-0227"
       ],
       "rationale": "The matched calls are in the evaluation module; separately, one chunking strategy uses langchain-text-splitters, which the signature does not cover."
     }

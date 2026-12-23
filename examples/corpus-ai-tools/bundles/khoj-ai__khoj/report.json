@@ -13,11 +13,11 @@
     "requested_ref": "df727c9994dabfe12139b5bbcb55bf05280306e9",
     "default_branch": null,
     "dirty": false,
-    "analyzed_at": "2026-12-23T10:39:54+00:00",
+    "analyzed_at": "2026-12-23T11:28:41+00:00",
     "license": "AGPL-3.0",
     "license_file": "LICENSE",
     "pinned": true,
-    "clone_path": "/tmp/w2/khoj/repo"
+    "clone_path": "/tmp/wn/khoj-ai__khoj/repo"
   },
   "fingerprint": {
     "languages": {
@@ -515,7 +515,7 @@
       "library (importable package)"
     ],
     "status": "INFERRED",
-    "evidence_id": "EV-0177"
+    "evidence_id": "EV-0178"
   },
   "dependencies": {
     "declared": [
@@ -2155,7 +2155,7 @@
         "imported_by_tests": 11,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0162"
+        "evidence_id": "EV-0163"
       },
       {
         "name": "khoj.processor.conversation",
@@ -2205,7 +2205,7 @@
         "imported_by_tests": 7,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0163"
+        "evidence_id": "EV-0164"
       },
       {
         "name": "khoj.processor.operator",
@@ -2243,7 +2243,7 @@
         "imported_by_tests": 2,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0164"
+        "evidence_id": "EV-0165"
       },
       {
         "name": "khoj.database",
@@ -2289,6 +2289,7 @@
           "fastapi": 1
         },
         "signals": [
+          "django-orm",
           "http-server",
           "pgvector",
           "torch"
@@ -2297,7 +2298,7 @@
         "imported_by_tests": 17,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0165"
+        "evidence_id": "EV-0166"
       },
       {
         "name": "khoj.processor.content",
@@ -2344,7 +2345,7 @@
         "imported_by_tests": 11,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0166"
+        "evidence_id": "EV-0167"
       },
       {
         "name": "khoj.utils",
@@ -2402,7 +2403,7 @@
         "imported_by_tests": 14,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0167"
+        "evidence_id": "EV-0168"
       },
       {
         "name": "khoj.processor.tools",
@@ -2440,7 +2441,7 @@
         "imported_by_tests": 2,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0168"
+        "evidence_id": "EV-0169"
       },
       {
         "name": "khoj (root modules)",
@@ -2472,6 +2473,7 @@
           "apscheduler": 1
         },
         "signals": [
+          "django-orm",
           "http-client",
           "http-server",
           "openai"
@@ -2486,7 +2488,7 @@
         "imported_by_tests": 3,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0169"
+        "evidence_id": "EV-0170"
       },
       {
         "name": "khoj.processor.image",
@@ -2517,7 +2519,7 @@
         "imported_by_tests": 0,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0170"
+        "evidence_id": "EV-0171"
       },
       {
         "name": "khoj.app",
@@ -2547,7 +2549,7 @@
         "imported_by_tests": 0,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0171"
+        "evidence_id": "EV-0172"
       },
       {
         "name": "khoj.search_filter",
@@ -2576,7 +2578,7 @@
         "imported_by_tests": 3,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0172"
+        "evidence_id": "EV-0173"
       },
       {
         "name": "khoj.search_type",
@@ -2610,7 +2612,7 @@
         "imported_by_tests": 4,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0173"
+        "evidence_id": "EV-0174"
       },
       {
         "name": "khoj.processor (other)",
@@ -2651,7 +2653,7 @@
         "imported_by_tests": 2,
         "in_component_cycle": true,
         "responsibility": null,
-        "evidence_id": "EV-0174"
+        "evidence_id": "EV-0175"
       },
       {
         "name": "telemetry",
@@ -2682,7 +2684,7 @@
         "imported_by_tests": 0,
         "in_component_cycle": false,
         "responsibility": null,
-        "evidence_id": "EV-0175"
+        "evidence_id": "EV-0176"
       },
       {
         "name": "(top-level scripts)",
@@ -2701,7 +2703,7 @@
         "imported_by_tests": 0,
         "in_component_cycle": false,
         "responsibility": null,
-        "evidence_id": "EV-0176"
+        "evidence_id": "EV-0177"
       }
     ],
     "cycles": [
@@ -2748,12 +2750,11 @@
       "primitive": "hosted-llm-inference",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 5,
+      "production_import_sites": 3,
       "production_call_sites": 7,
       "test_sites": 3,
       "production_modules": [
         "khoj.processor.conversation.anthropic.utils",
-        "khoj.processor.conversation.utils",
         "khoj.processor.operator.operator_agent_anthropic",
         "khoj.utils.helpers"
       ],
@@ -2956,7 +2957,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0156"
+      "evidence_id": "EV-0157"
     },
     {
       "signature": "dynamic-import",
@@ -2974,7 +2975,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0154"
+      "evidence_id": "EV-0155"
     },
     {
       "signature": "filesystem",
@@ -2999,7 +3000,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0155"
+      "evidence_id": "EV-0156"
     },
     {
       "signature": "http-client",
@@ -3009,7 +3010,7 @@
       "primitive": "outbound-http",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 14,
+      "production_import_sites": 13,
       "production_call_sites": 33,
       "test_sites": 6,
       "production_modules": [
@@ -3031,7 +3032,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0150"
+      "evidence_id": "EV-0151"
     },
     {
       "signature": "http-server",
@@ -3041,7 +3042,7 @@
       "primitive": "inbound-http",
       "usage_level": "CALLED",
       "declared": true,
-      "production_import_sites": 106,
+      "production_import_sites": 101,
       "production_call_sites": 624,
       "test_sites": 28,
       "production_modules": [
@@ -3078,7 +3079,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0151"
+      "evidence_id": "EV-0152"
     },
     {
       "signature": "subprocess",
@@ -3096,7 +3097,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0153"
+      "evidence_id": "EV-0154"
     },
     {
       "signature": "websocket",
@@ -3112,7 +3113,30 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0152"
+      "evidence_id": "EV-0153"
+    },
+    {
+      "signature": "django-orm",
+      "library": "django (ORM)",
+      "category": "storage",
+      "subcategory": "orm",
+      "primitive": "relational-store",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 10,
+      "production_call_sites": 217,
+      "test_sites": 0,
+      "production_modules": [
+        "khoj.configure",
+        "khoj.database.adapters",
+        "khoj.database.management.commands.change_default_model",
+        "khoj.database.management.commands.delete_orphaned_fileobjects",
+        "khoj.database.management.commands.manage_memories",
+        "khoj.database.models"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0146"
     },
     {
       "signature": "pgvector",
@@ -3131,7 +3155,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0147"
+      "evidence_id": "EV-0148"
     },
     {
       "signature": "s3",
@@ -3140,8 +3164,8 @@
       "subcategory": "object-store",
       "primitive": "object-store",
       "usage_level": "CALLED",
-      "declared": true,
-      "production_import_sites": 1,
+      "declared": false,
+      "production_import_sites": 0,
       "production_call_sites": 1,
       "test_sites": 0,
       "production_modules": [
@@ -3149,7 +3173,7 @@
       ],
       "reachable_from_entrypoint": true,
       "refined_primitives": {},
-      "evidence_id": "EV-0149"
+      "evidence_id": "EV-0150"
     },
     {
       "signature": "sqlite3",
@@ -3183,7 +3207,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0148"
+      "evidence_id": "EV-0149"
     },
     {
       "signature": "postgres",
@@ -3199,7 +3223,7 @@
       "production_modules": [],
       "reachable_from_entrypoint": false,
       "refined_primitives": {},
-      "evidence_id": "EV-0146"
+      "evidence_id": "EV-0147"
     }
   ],
   "ai": {
@@ -3290,7 +3314,7 @@
         "subcategory": "vector-store",
         "primitive": "approximate-nearest-neighbor",
         "usage_level": "CALLED",
-        "evidence_id": "EV-0147"
+        "evidence_id": "EV-0148"
       }
     ],
     "note": "Signature database is finite: NO_AI_SIGNATURE_FOUND is not proof of absence."
@@ -3751,7 +3775,7 @@
       ],
       "status": "ok",
       "exit_code": 3,
-      "duration_s": 0.45,
+      "duration_s": 0.6,
       "note": null,
       "findings": 418
     },
@@ -3879,7 +3903,7 @@
       ],
       "status": "ok",
       "exit_code": 1,
-      "duration_s": 1.51,
+      "duration_s": 2.46,
       "note": null,
       "findings": 41
     }
@@ -3916,7 +3940,7 @@
             "severity": "high",
             "count": 4,
             "status": "SUPPORTED",
-            "evidence_id": "EV-0230"
+            "evidence_id": "EV-0231"
           },
           {
             "rule": "B701",
@@ -3924,7 +3948,7 @@
             "severity": "high",
             "count": 1,
             "status": "SUPPORTED",
-            "evidence_id": "EV-0231"
+            "evidence_id": "EV-0232"
           },
           {
             "rule": "B501",
@@ -3932,7 +3956,7 @@
             "severity": "high",
             "count": 1,
             "status": "SUPPORTED",
-            "evidence_id": "EV-0232"
+            "evidence_id": "EV-0233"
           },
           {
             "rule": "B113",
@@ -3940,7 +3964,7 @@
             "severity": "medium",
             "count": 13,
             "status": "INFERRED",
-            "evidence_id": "EV-0233"
+            "evidence_id": "EV-0234"
           },
           {
             "rule": "B614",
@@ -3948,7 +3972,7 @@
             "severity": "medium",
             "count": 2,
             "status": "INFERRED",
-            "evidence_id": "EV-0234"
+            "evidence_id": "EV-0235"
           },
           {
             "rule": "B608",
@@ -3956,7 +3980,7 @@
             "severity": "medium",
             "count": 1,
             "status": "INFERRED",
-            "evidence_id": "EV-0235"
+            "evidence_id": "EV-0236"
           },
           {
             "rule": "B604",
@@ -3964,7 +3988,7 @@
             "severity": "medium",
             "count": 1,
             "status": "INFERRED",
-            "evidence_id": "EV-0236"
+            "evidence_id": "EV-0237"
           },
           {
             "rule": "B104",
@@ -3972,7 +3996,7 @@
             "severity": "medium",
             "count": 1,
             "status": "INFERRED",
-            "evidence_id": "EV-0237"
+            "evidence_id": "EV-0238"
           },
           {
             "rule": "B615",
@@ -3980,7 +4004,7 @@
             "severity": "medium",
             "count": 1,
             "status": "INFERRED",
-            "evidence_id": "EV-0238"
+            "evidence_id": "EV-0239"
           },
           {
             "rule": "B311",
@@ -3988,7 +4012,7 @@
             "severity": "low",
             "count": 9,
             "status": "INFERRED",
-            "evidence_id": "EV-0239"
+            "evidence_id": "EV-0240"
           },
           {
             "rule": "B101",
@@ -3996,7 +4020,7 @@
             "severity": "low",
             "count": 4,
             "status": "INFERRED",
-            "evidence_id": "EV-0240"
+            "evidence_id": "EV-0241"
           },
           {
             "rule": "B106",
@@ -4004,7 +4028,7 @@
             "severity": "low",
             "count": 1,
             "status": "INFERRED",
-            "evidence_id": "EV-0241"
+            "evidence_id": "EV-0242"
           },
           {
             "rule": "B404",
@@ -4012,7 +4036,7 @@
             "severity": "low",
             "count": 1,
             "status": "INFERRED",
-            "evidence_id": "EV-0242"
+            "evidence_id": "EV-0243"
           },
           {
             "rule": "B105",
@@ -4020,7 +4044,7 @@
             "severity": "low",
             "count": 1,
             "status": "INFERRED",
-            "evidence_id": "EV-0243"
+            "evidence_id": "EV-0244"
           }
         ]
       },
@@ -4034,19 +4058,12 @@
         "verdict": "unverified",
         "claim": "dispatch: unused by name (vulture only; no run data)",
         "status": "INFERRED",
-        "evidence_id": "EV-0205"
-      },
-      {
-        "rule": "dead_code",
-        "verdict": "unverified",
-        "claim": "authenticate: unused by name (vulture only; no run data)",
-        "status": "INFERRED",
         "evidence_id": "EV-0206"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "dispatch: unused by name (vulture only; no run data)",
+        "claim": "authenticate: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0207"
       },
@@ -4060,149 +4077,156 @@
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "update_content_index_regularly: unused by name (vulture only; no run data)",
+        "claim": "dispatch: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0209"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "upload_telemetry: unused by name (vulture only; no run data)",
+        "claim": "update_content_index_regularly: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0210"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "delete_old_user_requests: unused by name (vulture only; no run data)",
+        "claim": "upload_telemetry: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0211"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "wakeup_scheduler: unused by name (vulture only; no run data)",
+        "claim": "delete_old_user_requests: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0212"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "aget_user_by_email: unused by name (vulture only; no run data)",
+        "claim": "wakeup_scheduler: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0213"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "get_user_by_email: unused by name (vulture only; no run data)",
+        "claim": "aget_user_by_email: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0214"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "aget_user_by_uuid: unused by name (vulture only; no run data)",
+        "claim": "get_user_by_email: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0215"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "retrieve_user: unused by name (vulture only; no run data)",
+        "claim": "aget_user_by_uuid: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0216"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "aget_agent_by_name: unused by name (vulture only; no run data)",
+        "claim": "retrieve_user: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0217"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "get_agent_by_slug: unused by name (vulture only; no run data)",
+        "claim": "aget_agent_by_name: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0218"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "has_any_chat_model: unused by name (vulture only; no run data)",
+        "claim": "get_agent_by_slug: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0219"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "get_all_chat_models: unused by name (vulture only; no run data)",
+        "claim": "has_any_chat_model: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0220"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "set_user_chat_model: unused by name (vulture only; no run data)",
+        "claim": "get_all_chat_models: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0221"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "delete_all_file_objects: unused by name (vulture only; no run data)",
+        "claim": "set_user_chat_model: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0222"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "aupdate_raw_text: unused by name (vulture only; no run data)",
+        "claim": "delete_all_file_objects: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0223"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "acreate_file_object: unused by name (vulture only; no run data)",
+        "claim": "aupdate_raw_text: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0224"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "aget_file_objects_by_names: unused by name (vulture only; no run data)",
+        "claim": "acreate_file_object: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0225"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "adelete_all_file_objects: unused by name (vulture only; no run data)",
+        "claim": "aget_file_objects_by_names: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0226"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "does_entry_exist: unused by name (vulture only; no run data)",
+        "claim": "adelete_all_file_objects: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0227"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "get_entries_by_date_filter: unused by name (vulture only; no run data)",
+        "claim": "does_entry_exist: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0228"
       },
       {
         "rule": "dead_code",
         "verdict": "unverified",
-        "claim": "aget_automation: unused by name (vulture only; no run data)",
+        "claim": "get_entries_by_date_filter: unused by name (vulture only; no run data)",
         "status": "INFERRED",
         "evidence_id": "EV-0229"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "aget_automation: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0230"
       }
     ],
     "principles": "1. A tool finding is a fact about the tool's output, not about the code.\n2. Agreement only counts when methods are independent. ruff F401 and vulture's unused-import\n   check are both name-binding analyses: their agreement is one method, not two.\n3. Static analysis says what MAY happen; a run says what DID happen. One observed execution\n   refutes \"never used\"; absence of execution in one run is only weak support for it.\n4. Every dynamic claim names its run; a failed or partial run is never read as \"nothing ran\"."
@@ -4440,147 +4464,147 @@
       "target": "khoj (root modules), khoj.app, khoj.database, khoj.processor (other)…",
       "detail": "13-component cycle at import time (involves a merged bucket)",
       "severity": "info",
-      "evidence_id": "EV-0160"
+      "evidence_id": "EV-0161"
     },
     {
       "rule": "component_without_direct_tests",
       "target": "khoj.processor.image",
       "detail": "no test module imports any of its modules",
       "severity": "info",
-      "evidence_id": "EV-0170"
+      "evidence_id": "EV-0171"
     },
     {
       "rule": "component_without_direct_tests",
       "target": "khoj.app",
       "detail": "no test module imports any of its modules",
       "severity": "info",
-      "evidence_id": "EV-0171"
+      "evidence_id": "EV-0172"
     },
     {
       "rule": "component_without_direct_tests",
       "target": "telemetry",
       "detail": "no test module imports any of its modules",
       "severity": "info",
-      "evidence_id": "EV-0175"
+      "evidence_id": "EV-0176"
     },
     {
       "rule": "component_without_direct_tests",
       "target": "(top-level scripts)",
       "detail": "no test module imports any of its modules",
       "severity": "info",
-      "evidence_id": "EV-0176"
+      "evidence_id": "EV-0177"
     },
     {
       "rule": "high_complexity",
       "target": "48 more functions",
       "detail": "CC 16–39",
       "severity": "info",
-      "evidence_id": "EV-0179"
+      "evidence_id": "EV-0180"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.routers.api_chat::event_generator",
       "detail": "CC 152, 548 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0180"
+      "evidence_id": "EV-0181"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.operator.operator_environment_computer::step",
       "detail": "CC 82, 266 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0181"
+      "evidence_id": "EV-0182"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.routers.research::execute_tool",
       "detail": "CC 65, 181 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0182"
+      "evidence_id": "EV-0183"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.content.org_mode.orgnode::makelist",
       "detail": "CC 58, 168 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0183"
+      "evidence_id": "EV-0184"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.conversation.openai.utils::completion_with_backoff",
       "detail": "CC 58, 126 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0184"
+      "evidence_id": "EV-0185"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.operator.operator_agent_anthropic::act",
       "detail": "CC 57, 156 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0185"
+      "evidence_id": "EV-0186"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.conversation.openai.utils::responses_chat_completion_with_backoff",
       "detail": "CC 54, 120 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0186"
+      "evidence_id": "EV-0187"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.routers.research::research",
       "detail": "CC 53, 194 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0187"
+      "evidence_id": "EV-0188"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.operator.grounding_agent_uitars::parsing_response_to_pyautogui_code",
       "detail": "CC 52, 137 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0188"
+      "evidence_id": "EV-0189"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.operator.operator_environment_browser::step",
       "detail": "CC 52, 182 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0189"
+      "evidence_id": "EV-0190"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.operator::operate_environment",
       "detail": "CC 48, 159 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0190"
+      "evidence_id": "EV-0191"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.routers.helpers::configure_content",
       "detail": "CC 46, 140 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0191"
+      "evidence_id": "EV-0192"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.routers.research::apick_next_tool",
       "detail": "CC 45, 163 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0192"
+      "evidence_id": "EV-0193"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.operator.grounding_agent_uitars::parsing_response_to_action",
       "detail": "CC 44, 121 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0193"
+      "evidence_id": "EV-0194"
     },
     {
       "rule": "high_complexity",
       "target": "khoj.processor.conversation.openai.utils::format_message_for_api",
       "detail": "CC 42, 103 NLOC",
       "severity": "warn",
-      "evidence_id": "EV-0194"
+      "evidence_id": "EV-0195"
     }
   ],
   "architecture_hypotheses": [],
@@ -4593,22 +4617,22 @@
     {
       "question": "Which modules are loaded dynamically at runtime?",
       "reason": "importlib/`__import__` calls exist; the static import graph may be missing edges.",
-      "evidence_id": "EV-0157"
+      "evidence_id": "EV-0158"
     },
     {
       "question": "Which concrete models/backends/endpoints are used when deployed?",
       "reason": "Behavior is selected at runtime via environment variables: EMAIL_HOST, EMAIL_HOST_PASSWORD, EMAIL_HOST_USER, EXA_API_URL, FIRECRAWL_API_URL, GENERIC_OAUTH_PROVIDER_NAME, GOOGLE_SEARCH_ENGINE_ID, KHOJ_CDP_URL, KHOJ_CLOUD_SUBSCRIPTION_URL, KHOJ_DEFAULT_CHAT_MODEL.",
-      "evidence_id": "EV-0159"
+      "evidence_id": "EV-0160"
     },
     {
       "question": "Do the tests pass, and what do they cover?",
       "reason": "Tier 0/1 never executes repository code; coverage requires a sandboxed Tier 2 run.",
-      "evidence_id": "EV-0196"
+      "evidence_id": "EV-0197"
     },
     {
       "question": "How much code is duplicated?",
       "reason": "Duplication analysis is not implemented in v0.1.",
-      "evidence_id": "EV-0197"
+      "evidence_id": "EV-0198"
     }
   ],
   "checklist": [
@@ -4739,10 +4763,10 @@
     }
   ],
   "evidence_summary": {
-    "CONFIRMED": 189,
+    "CONFIRMED": 190,
     "SUPPORTED": 11,
     "INFERRED": 38,
     "UNKNOWN": 5
   },
-  "evidence_digest": "sha256:31ccab512458f82107256b450b9107fa"
+  "evidence_digest": "sha256:0ba10f1ce9157a5aa884eed6f606fcaf"
 }

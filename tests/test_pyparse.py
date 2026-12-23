@@ -64,3 +64,17 @@ def test_syntax_error_is_recorded():
 def test_init_package_relative_import():
     f = parse_file("pkg/__init__.py", b"from .core import x\n", "pkg", True)
     assert f.imports[0].module == "pkg.core"
+
+
+def test_exception_only_imports_are_flagged():
+    src = (b"import sqlite3\nimport redis\nfrom openai import APIError\nfrom litellm import completion, Timeout\n"
+           b"ERRORS = (sqlite3.OperationalError, sqlite3.DatabaseError)\n"
+           b"def f():\n    try:\n        redis.Redis()\n    except redis.RedisError:\n        pass\n")
+    flags = {i.module: i.exceptions_only for i in parse_file("m.py", src, "m", False).imports}
+    assert flags == {"sqlite3": True, "redis": False, "openai": True, "litellm": False}
+
+
+def test_service_clients_are_named():
+    src = (b"import aioboto3\nfrom boto3 import client\n"
+           b"client('s3')\naioboto3.Session().client(service_name='bedrock-runtime')\nclient(name)\n")
+    assert parse_file("m.py", src, "m", False).service_clients == [("s3", 3), ("bedrock-runtime", 4)]

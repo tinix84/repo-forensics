@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "commit_sha": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
-  "evidence_digest": "sha256:5a3ef178316140783c1728f117ea2885",
+  "evidence_digest": "sha256:cdc63427375bc63b2481d00d8ecf966e",
   "components": [
     {
       "name": "aider.main",

@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "commit_sha": "239098158f1d427bb817b5cf3aad318733cc54e2",
-  "evidence_digest": "sha256:73d80dfe7909b4397dff95676bf4bbe1",
+  "evidence_digest": "sha256:22bd1c1b2673fedefd3d18ada9a34f85",
   "components": [
     {
       "name": "haystack.core",

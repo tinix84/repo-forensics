@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "commit_sha": "df727c9994dabfe12139b5bbcb55bf05280306e9",
-  "evidence_digest": "sha256:31ccab512458f82107256b450b9107fa",
+  "evidence_digest": "sha256:0ba10f1ce9157a5aa884eed6f606fcaf",
   "components": [
     {
       "name": "khoj.routers",
@@ -14,8 +14,8 @@
       "status": "INFERRED",
       "confidence": 0.85,
       "evidence_ids": [
-        "EV-0162",
-        "EV-0151"
+        "EV-0163",
+        "EV-0152"
       ],
       "files_read": [
         "src/khoj/routers/research.py",
@@ -33,7 +33,7 @@
       "status": "INFERRED",
       "confidence": 0.85,
       "evidence_ids": [
-        "EV-0163",
+        "EV-0164",
         "EV-0134",
         "EV-0135",
         "EV-0136"
@@ -54,8 +54,8 @@
       "status": "INFERRED",
       "confidence": 0.8,
       "evidence_ids": [
-        "EV-0164",
-        "EV-0156"
+        "EV-0165",
+        "EV-0157"
       ],
       "files_read": [
         "src/khoj/processor/operator/__init__.py"
@@ -71,8 +71,9 @@
       "status": "INFERRED",
       "confidence": 0.85,
       "evidence_ids": [
-        "EV-0165",
-        "EV-0147"
+        "EV-0166",
+        "EV-0148",
+        "EV-0146"
       ],
       "files_read": [
         "src/khoj/database/models/__init__.py",
@@ -89,7 +90,7 @@
       "status": "INFERRED",
       "confidence": 0.8,
       "evidence_ids": [
-        "EV-0166"
+        "EV-0167"
       ],
       "files_read": [
         "src/khoj/processor/content/text_to_entries.py"
@@ -104,7 +105,7 @@
       "status": "INFERRED",
       "confidence": 0.85,
       "evidence_ids": [
-        "EV-0168",
+        "EV-0169",
         "EV-0144"
       ],
       "files_read": [
@@ -122,7 +123,7 @@
       "status": "INFERRED",
       "confidence": 0.85,
       "evidence_ids": [
-        "EV-0173",
+        "EV-0174",
         "EV-0139"
       ],
       "files_read": [
@@ -139,7 +140,7 @@
       "status": "INFERRED",
       "confidence": 0.8,
       "evidence_ids": [
-        "EV-0174",
+        "EV-0175",
         "EV-0139"
       ],
       "files_read": [
@@ -156,7 +157,7 @@
       "status": "INFERRED",
       "confidence": 0.8,
       "evidence_ids": [
-        "EV-0169"
+        "EV-0170"
       ],
       "files_read": [
         "src/khoj/main.py",
@@ -173,10 +174,10 @@
       "status": "SUPPORTED",
       "confidence": 0.9,
       "evidence_ids": [
-        "EV-0147",
+        "EV-0148",
         "EV-0139",
-        "EV-0173",
-        "EV-0166"
+        "EV-0174",
+        "EV-0167"
       ],
       "counter_evidence_ids": [],
       "counter_evidence_notes": [
@@ -192,8 +193,8 @@
       "status": "SUPPORTED",
       "confidence": 0.88,
       "evidence_ids": [
-        "EV-0162",
-        "EV-0168",
+        "EV-0163",
+        "EV-0169",
         "EV-0144"
       ],
       "counter_evidence_ids": [],
@@ -210,8 +211,8 @@
       "status": "SUPPORTED",
       "confidence": 0.9,
       "evidence_ids": [
-        "EV-0151",
-        "EV-0162"
+        "EV-0152",
+        "EV-0163"
       ],
       "counter_evidence_ids": [],
       "counter_evidence_notes": [
@@ -225,7 +226,7 @@
       "signature": "pgvector",
       "role": "CENTRAL",
       "evidence_ids": [
-        "EV-0147"
+        "EV-0148"
       ],
       "rationale": "Distance search over entries and memories supplies the references for answers."
     },
@@ -283,13 +284,21 @@
       "evidence_ids": [
         "EV-0145"
       ],
-      "rationale": "Only in the separate telemetry server; the product's database is reached through Django and is not detected by the signatures."
+      "rationale": "Only in the separate telemetry server."
+    },
+    {
+      "signature": "django-orm",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0146"
+      ],
+      "rationale": "Stores users, chats, agents, entries and memories."
     },
     {
       "signature": "s3",
       "role": "SUPPORTING",
       "evidence_ids": [
-        "EV-0149"
+        "EV-0150"
       ],
       "rationale": "Optional upload of generated and user images."
     }
@@ -306,7 +315,7 @@
       "EV-0134",
       "EV-0135",
       "EV-0136",
-      "EV-0147"
+      "EV-0148"
     ],
     "rationale": "Answers come from a chat model over retrieved entries."
   },
