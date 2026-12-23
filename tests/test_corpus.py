@@ -6,7 +6,7 @@ import shutil
 import pytest
 
 from repo_forensics.analyze import run
-from repo_forensics.corpus import CorpusError, add, compare, weakest
+from repo_forensics.corpus import CorpusError, add, compare, compare_implementations, weakest
 
 from .conftest import FILES, write_repo
 
@@ -81,6 +81,71 @@ def test_role_implementation_is_filtered_by_vocabulary(corpus):
     assert any("hnswlib" in i for i in other)
     assert not any("boto3" in i or "openai" in i for i in other)    # S3/LLM clients do not implement retrieval
     assert retrieval["status"] == "INFERRED" and retrieval["differs"]
+
+
+def build_corpus(tmp_path, repos):
+    """repos: name -> (source of <name>/work.py, dependencies, roles of that component)."""
+    c = tmp_path / "corpus"
+    for name, (source, deps, roles) in repos.items():
+        repo = write_repo(tmp_path / f"src-{name}", {
+            "pyproject.toml": f'[project]\nname = "{name}"\nversion = "0"\ndependencies = {json.dumps(deps)}\n',
+            f"{name}/__init__.py": "", f"{name}/work.py": source})
+        out = tmp_path / name
+        rep = run(str(repo), out)
+        comp = rep["components"]["items"][0]["name"]
+        hyp = hypotheses(rep, comp, roles, "rag")
+        if rep["ai"]["status"] == "NO_AI_SIGNATURE_FOUND":
+            hyp["ai_assessment"]["classification"] = "NO_AI_FOUND"
+        (out / "hypotheses.json").write_text(json.dumps(hyp))
+        assert add(out, c)["inference"]
+    return c, compare(c)
+
+
+OPENAI = "from openai import OpenAI\n\ndef f():\n    return OpenAI()\n"
+ANTHROPIC = "import anthropic\n\ndef f():\n    return anthropic.Anthropic()\n"
+OWN_CODE = "def f():\n    return 1\n"
+READS_FILE = "def f():\n    return open('x').read()\n"
+
+
+@pytest.mark.parametrize("impls, state, undetected", [
+    ({"a": ["x"], "b": []}, "UNDETERMINED", ["b"]),
+    ({"a": [], "b": []}, "UNDETERMINED", ["a", "b"]),
+    ({"a": ["x"], "b": ["x"], "c": []}, "SAME", ["c"]),
+    ({"a": ["x"], "b": ["y"], "c": []}, "DIFFERENT", ["c"]),
+    ({"a": []}, "SINGLE_REPOSITORY", ["a"]),
+])
+def test_undetected_implementations_are_not_compared(impls, state, undetected):
+    got = compare_implementations(impls)
+    assert (got["comparison"], got["undetected_in"], got["differs"]) == (state, undetected, state == "DIFFERENT")
+
+
+def test_undetected_implementation_is_not_a_difference(tmp_path):
+    c, res = build_corpus(tmp_path, {"withlib": (OPENAI, ["openai"], ["generation"]),
+                                     "owncode": (OWN_CODE, [], ["generation"])})
+    role = next(r for r in res["roles"] if r["role"] == "generation")
+    assert role["comparison"] == "UNDETERMINED" and not role["differs"]
+    assert role["undetected_in"] == ["owncode"] and "no implementation detected in owncode" in role["claim"]
+    page = (c / "compare.html").read_text()
+    assert "implementations differ" not in page and "Built with: no implementation detected" in page
+
+
+def test_detected_difference_survives_an_undetected_repository(tmp_path):
+    c, res = build_corpus(tmp_path, {"one": (OPENAI, ["openai"], ["generation"]),
+                                     "two": (ANTHROPIC, ["anthropic"], ["generation"]),
+                                     "three": (OWN_CODE, [], ["generation"])})
+    role = next(r for r in res["roles"] if r["role"] == "generation")
+    assert role["differs"] and role["detected_in"] == ["one", "two"] and role["undetected_in"] == ["three"]
+    assert "detected implementations differ" in (c / "compare.html").read_text()
+
+
+def test_shared_system_level_technique_is_reported(tmp_path):
+    c, res = build_corpus(tmp_path, {n: (READS_FILE, [], ["utilities"]) for n in ("one", "two", "three")})
+    row = next(r for r in res["primitives"] if r["primitive"] == "filesystem-io")
+    assert row["shared"] and row["used_by"] == 3 and row["category"] == "boundary"
+    assert all(s["shared_system"] == ["filesystem-io"] for s in res["similarity"])
+    assert all(s["jaccard"] is None and s["shared"] == [] for s in res["similarity"])    # listed, not scored
+    page = (c / "compare.html").read_text()
+    assert "<li>3 of 3 repositories import or call filesystem-io.</li>" in page and "system-level; used by 3" in page
 
 
 def test_pattern_family_takes_weakest_status(corpus):
