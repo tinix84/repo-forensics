@@ -105,6 +105,7 @@ repo-forensics corpus compare --corpus corpus     # facts.jsonl, compare.json, c
 Facts are triples with global evidence references (`owner/repo@sha12#EV-0042`); a statement that
 spans repositories takes the weakest status of its inputs. Worked example:
 [`examples/corpus-ai-tools/`](examples/corpus-ai-tools/) (simonw/llm, microsoft/graphrag, zylon-ai/private-gpt).
+Its bundles are committed, so `repo-forensics corpus compare --corpus examples/corpus-ai-tools` rebuilds the same files.
 
 ## Output bundle
 

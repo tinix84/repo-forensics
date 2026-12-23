@@ -1,0 +1,268 @@
+{
+  "schema_version": "0.2.0",
+  "commit_sha": "5faaaf4f5685fa2056fa8c3bf9342cb089f2942f",
+  "evidence_digest": "sha256:9d55352a58ece8f1afcc8246803f6063",
+  "components": [
+    {
+      "name": "graphrag.index",
+      "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM (or NLP in the fast method), cluster it into communities, write community reports and embed text.",
+      "roles": [
+        "orchestration",
+        "knowledge-graph",
+        "chunking-indexing"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0129",
+        "EV-0111"
+      ],
+      "files_read": [
+        "packages/graphrag/graphrag/index/workflows/factory.py",
+        "packages/graphrag/graphrag/index/workflows/__init__.py",
+        "packages/graphrag/graphrag/index/run/run_pipeline.py",
+        "packages/graphrag/graphrag/index/workflows/extract_graph.py",
+        "packages/graphrag/graphrag/index/workflows/create_communities.py",
+        "packages/graphrag/graphrag/index/workflows/create_community_reports.py",
+        "packages/graphrag/graphrag/index/operations/cluster_graph.py"
+      ]
+    },
+    {
+      "name": "graphrag.graphs",
+      "responsibility": "Graph algorithms: hierarchical Leiden clustering via graspologic_native, modularity, largest connected component.",
+      "roles": [
+        "knowledge-graph"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0143",
+        "EV-0111"
+      ],
+      "files_read": [
+        "packages/graphrag/graphrag/graphs/hierarchical_leiden.py",
+        "packages/graphrag/graphrag/graphs/modularity.py"
+      ]
+    },
+    {
+      "name": "graphrag.query",
+      "responsibility": "Query engines (basic, local, global, DRIFT) that build context from the graph, reports and vectors and generate answers.",
+      "roles": [
+        "retrieval",
+        "generation"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0131"
+      ],
+      "files_read": [
+        "packages/graphrag/graphrag/query/factory.py",
+        "packages/graphrag/graphrag/query/structured_search/global_search/search.py",
+        "packages/graphrag/graphrag/query/structured_search/global_search/community_context.py",
+        "packages/graphrag/graphrag/query/structured_search/basic_search/basic_context.py",
+        "packages/graphrag/graphrag/query/structured_search/drift_search/state.py"
+      ]
+    },
+    {
+      "name": "graphrag_llm",
+      "responsibility": "Model access layer over litellm with caching, retries, rate limiting, tokenization and metrics applied as middleware.",
+      "roles": [
+        "llm-provider-adapter"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0130",
+        "EV-0107",
+        "EV-0106"
+      ],
+      "files_read": [
+        "packages/graphrag-llm/graphrag_llm/completion/completion_factory.py",
+        "packages/graphrag-llm/graphrag_llm/completion/lite_llm_completion.py"
+      ]
+    },
+    {
+      "name": "graphrag_vectors",
+      "responsibility": "Vector store adapters: LanceDB, Azure AI Search, Cosmos DB behind one factory.",
+      "roles": [
+        "retrieval",
+        "persistence"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0133",
+        "EV-0115",
+        "EV-0120"
+      ],
+      "files_read": [
+        "packages/graphrag-vectors/graphrag_vectors/vector_store_factory.py",
+        "packages/graphrag-vectors/graphrag_vectors/lancedb.py",
+        "packages/graphrag-vectors/graphrag_vectors/cosmosdb.py"
+      ]
+    },
+    {
+      "name": "graphrag_storage",
+      "responsibility": "Table and blob storage for pipeline artifacts (files, memory, Azure Blob, Cosmos).",
+      "roles": [
+        "persistence"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0132"
+      ],
+      "files_read": [
+        "packages/graphrag-storage/graphrag_storage/storage_factory.py",
+        "packages/graphrag-storage/graphrag_storage/tables/table_provider_factory.py"
+      ]
+    },
+    {
+      "name": "graphrag.cli",
+      "responsibility": "Typer CLI for init, index, update, prompt-tune and query.",
+      "roles": [
+        "interface-cli"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0137"
+      ],
+      "files_read": [
+        "packages/graphrag/graphrag/cli/main.py",
+        "packages/graphrag/graphrag/cli/query.py"
+      ]
+    },
+    {
+      "name": "app",
+      "responsibility": "Streamlit demo for comparing search methods side by side; its README calls it experimental and unsupported.",
+      "roles": [
+        "interface-ui"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0134"
+      ],
+      "files_read": [
+        "unified-search-app/app/home_page.py",
+        "unified-search-app/README.md"
+      ]
+    }
+  ],
+  "architecture_hypotheses": [
+    {
+      "id": "HY-01",
+      "pattern_id": "graph-rag",
+      "pattern": "graph RAG",
+      "claim": "Answers are generated over an LLM-extracted knowledge graph clustered into hierarchical Leiden communities with pre-computed community reports, rather than over raw text chunks alone.",
+      "status": "SUPPORTED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0111",
+        "EV-0129",
+        "EV-0131",
+        "EV-0115"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "searched for a plain chunk-only path: basic search builds its context from vector-matched text units only, so graph use is chosen per query, not universal"
+      ],
+      "how_to_falsify": "Show that global search builds its context without community reports, or that indexing completes without create_communities in the standard workflow list."
+    },
+    {
+      "id": "HY-02",
+      "pattern_id": "pipeline",
+      "pattern": "staged pipeline",
+      "claim": "Indexing is a staged pipeline of named workflows (load -> extract graph -> communities -> reports -> embeddings) whose outputs are tables.",
+      "status": "SUPPORTED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0129",
+        "EV-0117",
+        "EV-0116"
+      ],
+      "counter_evidence_ids": [
+        "EV-0127"
+      ],
+      "counter_evidence_notes": [
+        "workflows share a run context and storage, so stages are coupled through tables rather than strictly isolated",
+        "graphrag.index is one of 8 components in a dependency cycle (EV-0127): the pipeline is sequential at run time, not a one-way chain of components"
+      ],
+      "how_to_falsify": "Find a workflow in PipelineFactory that calls another workflow directly instead of reading its output table."
+    },
+    {
+      "id": "HY-03",
+      "pattern_id": "plugin",
+      "pattern": "factory-registered extensions",
+      "claim": "Storage, vector stores and model providers are swappable through factories and config, not compile-time choices.",
+      "status": "INFERRED",
+      "confidence": 0.6,
+      "evidence_ids": [
+        "EV-0133",
+        "EV-0130"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "searched the packages for importlib and entry_points use: none, so extensibility is via factories registered in code, a weaker form of plugin"
+      ],
+      "how_to_falsify": "Find a caller that constructs LanceDBVectorStore or LiteLLMCompletion directly, bypassing the factories."
+    }
+  ],
+  "primitive_roles": [
+    {
+      "signature": "community-detection",
+      "role": "CENTRAL",
+      "evidence_ids": [
+        "EV-0111"
+      ],
+      "rationale": "Hierarchical Leiden builds the community hierarchy that global search and community reports depend on. The static graph does not mark it reachable; read by hand: create_communities -> cluster_graph -> hierarchical_leiden."
+    },
+    {
+      "signature": "litellm",
+      "role": "CENTRAL",
+      "evidence_ids": [
+        "EV-0107",
+        "EV-0106"
+      ],
+      "rationale": "Every built-in non-mock completion goes through litellm; it extracts entities, writes community reports and answers queries. The openai package supplies message types."
+    },
+    {
+      "signature": "lancedb",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0115"
+      ],
+      "rationale": "Default vector store for text-unit and entity embeddings; replaceable via factory."
+    },
+    {
+      "signature": "networkx",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0109"
+      ],
+      "rationale": "Holds the DRIFT search action graph and writes GraphML snapshots; the clustering step does not use it."
+    }
+  ],
+  "ai_assessment": {
+    "classification": "AI_CORE",
+    "deterministic_core": [
+      "hierarchical Leiden community detection",
+      "graph pruning and largest connected component",
+      "context building and token budgeting",
+      "vector search"
+    ],
+    "evidence_ids": [
+      "EV-0111",
+      "EV-0107"
+    ],
+    "rationale": "Community reports and answers are model output; the fast method extracts entities with NLP but still writes reports with a model."
+  },
+  "unknowns": [
+    {
+      "question": "How often is the graph actually used at query time?",
+      "reason": "Basic, local, global and DRIFT search are chosen per query by the caller."
+    }
+  ]
+}

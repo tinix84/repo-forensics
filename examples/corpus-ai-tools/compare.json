@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2.0",
-  "generated_at": "2026-10-09T07:38:44+00:00",
+  "generated_at": "2026-12-23T10:37:58+00:00",
   "repos": [
     {
       "repo": "microsoft/graphrag",
@@ -56,7 +56,7 @@
         "library-api"
       ],
       "inference": true,
-      "unknowns": 4
+      "unknowns": 3
     },
     {
       "repo": "zylon-ai/private-gpt",
@@ -920,7 +920,7 @@
           "components": [
             {
               "name": "private_gpt.components.engines",
-              "responsibility": "Chat engine running an iterative tool-calling loop (max_iterations, parallel tool calls, checkpoints, interceptors).",
+              "responsibility": "Chat engine running an iterative tool-calling loop (optional max_iterations, checkpoints, interceptors).",
               "confidence": 0.85
             }
           ],
@@ -946,7 +946,7 @@
           "components": [
             {
               "name": "graphrag_llm",
-              "responsibility": "Model access layer over litellm/OpenAI with caching, retries, rate limiting, tokenization and cost metrics.",
+              "responsibility": "Model access layer over litellm with caching, retries, rate limiting, tokenization and metrics applied as middleware.",
               "confidence": 0.85
             }
           ],
@@ -983,7 +983,7 @@
             {
               "name": "private_gpt.components.llm",
               "responsibility": "LLM registry: discovers and initializes configured models and returns them by id or alias.",
-              "confidence": 0.8
+              "confidence": 0.85
             }
           ],
           "implementations": [
@@ -1016,7 +1016,7 @@
             },
             {
               "name": "graphrag_storage",
-              "responsibility": "Table and blob storage for pipeline artifacts (files, Azure Blob, Cosmos).",
+              "responsibility": "Table and blob storage for pipeline artifacts (files, memory, Azure Blob, Cosmos).",
               "confidence": 0.75
             }
           ],
@@ -1085,7 +1085,7 @@
           "components": [
             {
               "name": "graphrag.index",
-              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM, cluster it into communities, write community reports and embed text.",
+              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM (or NLP in the fast method), cluster it into communities, write community reports and embed text.",
               "confidence": 0.85
             }
           ],
@@ -1102,8 +1102,8 @@
           "components": [
             {
               "name": "private_gpt.components.ingest",
-              "responsibility": "Document ingestion: parsing, page splitting, transformations and progress tracking into the index.",
-              "confidence": 0.8
+              "responsibility": "Document ingestion: validation, parsing into nodes, reuse of already ingested files and progress tracking.",
+              "confidence": 0.75
             }
           ],
           "implementations": [
@@ -1144,7 +1144,7 @@
           "components": [
             {
               "name": "private_gpt.settings",
-              "responsibility": "Pydantic settings models (CORS, auth, UI, proxy, SSL, model and store selection).",
+              "responsibility": "Pydantic settings models (CORS, auth, UI, proxy, SSL, schedulers, model and store selection).",
               "confidence": 0.8
             }
           ],
@@ -1207,7 +1207,7 @@
           "components": [
             {
               "name": "graphrag.index",
-              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM, cluster it into communities, write community reports and embed text.",
+              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM (or NLP in the fast method), cluster it into communities, write community reports and embed text.",
               "confidence": 0.85
             }
           ],
@@ -1222,7 +1222,7 @@
           "components": [
             {
               "name": "private_gpt.components.engines",
-              "responsibility": "Chat engine running an iterative tool-calling loop (max_iterations, parallel tool calls, checkpoints, interceptors).",
+              "responsibility": "Chat engine running an iterative tool-calling loop (optional max_iterations, checkpoints, interceptors).",
               "confidence": 0.85
             }
           ],
@@ -1273,7 +1273,7 @@
           "components": [
             {
               "name": "private_gpt.components.tools",
-              "responsibility": "Tool pipeline, scheduler and processors (including semantic search) executed on behalf of the model.",
+              "responsibility": "Tool builders, processors (including semantic search) and schedulers that run tool calls in-process or on a Celery worker.",
               "confidence": 0.8
             },
             {
@@ -1307,13 +1307,13 @@
           "components": [
             {
               "name": "private_gpt.celery",
-              "responsibility": "Celery workers and health endpoint for background jobs.",
-              "confidence": 0.75
+              "responsibility": "Celery app, dispatch and tasks for ingestion and tool calls.",
+              "confidence": 0.8
             },
             {
               "name": "private_gpt.arq",
-              "responsibility": "arq-based workers on Redis for background jobs.",
-              "confidence": 0.7
+              "responsibility": "arq jobs on Redis that run chat turns outside the API process.",
+              "confidence": 0.8
             }
           ],
           "implementations": [
@@ -1366,12 +1366,12 @@
           "components": [
             {
               "name": "private_gpt.components.ingest",
-              "responsibility": "Document ingestion: parsing, page splitting, transformations and progress tracking into the index.",
-              "confidence": 0.8
+              "responsibility": "Document ingestion: validation, parsing into nodes, reuse of already ingested files and progress tracking.",
+              "confidence": 0.75
             },
             {
               "name": "private_gpt.components.readers",
-              "responsibility": "Format readers (docling, markitdown, PDF inspection, pptx, vision) producing nodes for ingestion.",
+              "responsibility": "Format readers (docling, markitdown, PDF inspection, pptx, vision) chosen by file extension with fallback, producing nodes for ingestion.",
               "confidence": 0.8
             }
           ],
@@ -1427,7 +1427,7 @@
           "components": [
             {
               "name": "app",
-              "responsibility": "Experimental Streamlit demo for comparing search methods side by side; documented as unsupported.",
+              "responsibility": "Streamlit demo for comparing search methods side by side; its README calls it experimental and unsupported.",
               "confidence": 0.75
             }
           ],
@@ -1451,7 +1451,7 @@
           "components": [
             {
               "name": "graphrag.index",
-              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM, cluster it into communities, write community reports and embed text.",
+              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM (or NLP in the fast method), cluster it into communities, write community reports and embed text.",
               "confidence": 0.85
             },
             {
@@ -1515,7 +1515,7 @@
           "components": [
             {
               "name": "private_gpt.components.tools",
-              "responsibility": "Tool pipeline, scheduler and processors (including semantic search) executed on behalf of the model.",
+              "responsibility": "Tool builders, processors (including semantic search) and schedulers that run tool calls in-process or on a Celery worker.",
               "confidence": 0.8
             }
           ],
@@ -1546,21 +1546,26 @@
             "microsoft/graphrag@5faaaf4f5685#EV-0130"
           ],
           "counter_notes": [
-            "no entry-point plugin loading was observed; extensibility is via factories registered in code, a weaker form of plugin"
+            "searched the packages for importlib and entry_points use: none, so extensibility is via factories registered in code, a weaker form of plugin"
           ]
         },
         "simonw/llm": {
-          "confidence": 0.85,
+          "confidence": 0.92,
           "status": "SUPPORTED",
-          "claim": "Model providers are plugins: the core defines pluggy hook specs and loads providers dynamically; OpenAI support is itself a default plugin.",
+          "claim": "Model providers are plugins: the core defines pluggy hook specs and loads providers dynamically; OpenAI support is itself a default plugin, observed loaded at runtime with no static importer.",
           "evidence": [
             "simonw/llm@fe283cb9b4d9#EV-0036",
             "simonw/llm@fe283cb9b4d9#EV-0034",
             "simonw/llm@fe283cb9b4d9#EV-0030",
-            "simonw/llm@fe283cb9b4d9#EV-0043"
+            "simonw/llm@fe283cb9b4d9#EV-0043",
+            "simonw/llm@fe283cb9b4d9#EV-0113",
+            "simonw/llm@fe283cb9b4d9#EV-0114",
+            "simonw/llm@fe283cb9b4d9#EV-0115",
+            "simonw/llm@fe283cb9b4d9#EV-0118"
           ],
           "counter_notes": [
-            "searched core components (llm.cli, llm.models, llm.logs) for direct openai imports: none; the openai signal is confined to llm.default_plugins and is not statically reachable from any entry point"
+            "searched core components (llm.cli, llm.models, llm.logs) for direct openai imports: none",
+            "the runtime observation covers one entry probe (llm --help) and the test suite, not all invocations"
           ]
         }
       },
@@ -1575,14 +1580,14 @@
         "zylon-ai/private-gpt": {
           "confidence": 0.8,
           "status": "SUPPORTED",
-          "claim": "The chat engine iterates model -> tool calls -> results until stopped or max_iterations, with tools (including semantic search) scheduled in parallel.",
+          "claim": "The chat engine iterates model -> tool calls -> results until a turn completes or max_iterations is reached; semantic search is one of the tools.",
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0175",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0146"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177"
           ],
           "counter_notes": [
-            "searched for a single-shot retrieve-then-generate path in engines: none found; retrieval appears as a tool processor"
+            "max_iterations defaults to None, so the loop bound is configuration",
+            "searched the two chat engines for a fixed retrieve-then-generate step: none found; retrieval appears as a tool"
           ]
         }
       },
@@ -1595,16 +1600,16 @@
       "pattern": "client-server",
       "repos": {
         "zylon-ai/private-gpt": {
-          "confidence": 0.85,
+          "confidence": 0.8,
           "status": "SUPPORTED",
           "claim": "A FastAPI server exposes chat, ingest and tool endpoints to separate clients.",
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0173",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0158",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0111"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0122"
           ],
           "counter_notes": [
-            "searched for a bundled UI: none in production code"
+            "searched for a bundled UI: launcher.py mounts the static page in ui/, on by default in settings.yaml; it is a browser client of the same API, not server-rendered"
           ]
         }
       },
@@ -1627,7 +1632,7 @@
             "microsoft/graphrag@5faaaf4f5685#EV-0115"
           ],
           "counter_notes": [
-            "searched for a plain chunk-only path: a 'basic' search exists alongside local/global/DRIFT, so graph use is optional per query, not universal"
+            "searched for a plain chunk-only path: basic search builds its context from vector-matched text units only, so graph use is chosen per query, not universal"
           ]
         }
       },
@@ -1671,7 +1676,8 @@
             "microsoft/graphrag@5faaaf4f5685#EV-0116"
           ],
           "counter_notes": [
-            "workflows share a run context and storage, so stages are coupled through tables rather than strictly isolated"
+            "workflows share a run context and storage, so stages are coupled through tables rather than strictly isolated",
+            "graphrag.index is one of 8 components in a dependency cycle (EV-0127): the pipeline is sequential at run time, not a one-way chain of components"
           ]
         }
       },
@@ -1693,7 +1699,8 @@
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0177"
           ],
           "counter_notes": [
-            "vector store lives in a merged bucket, so the exact component boundary is uncertain"
+            "vector store lives in a merged bucket, so the exact component boundary is uncertain",
+            "retrieval only happens when the request carries the tool with an ingested artifact: a chat can run without it"
           ]
         }
       },
@@ -1708,14 +1715,16 @@
         "zylon-ai/private-gpt": {
           "confidence": 0.75,
           "status": "SUPPORTED",
-          "claim": "Long-running work (ingestion, tools) is offloaded to Celery and arq workers.",
+          "claim": "Long-running work can be offloaded to workers: ingestion and tool calls to Celery, chat turns to arq.",
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0185",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0188",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0165"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0165",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0116"
           ],
           "counter_notes": [
-            "two queue systems coexist; which one is used in a given deployment is configuration"
+            "the shipped settings default all three schedulers to 'local' (in-process); the queues are opt-in",
+            "arq, Celery and the chat code sit in one 40-module import cycle (EV-0010)"
           ]
         }
       },
