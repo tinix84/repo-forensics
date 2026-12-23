@@ -10,6 +10,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 - Corpus comparison includes system-level techniques (file I/O, subprocesses, network, dynamic code) in the shared
   primitives, and per pair as `shared_system`. The Jaccard index still covers only AI, algorithm and storage primitives.
 - Corpus roles carry `comparison` (`DIFFERENT`, `SAME`, `UNDETERMINED`, `SINGLE_REPOSITORY`), `detected_in` and `undetected_in`.
+- `compare.html`: search, filters (tool, primitive category, role, pattern, what the tools have in common), and
+  links from each tool, component and evidence item to the tool's own `report.html`. A missing report is
+  labelled instead of linked.
 
 ### Fixed
 - Any `boto3` import counted as object storage, although boto3 covers every AWS service. Signatures can now name the
