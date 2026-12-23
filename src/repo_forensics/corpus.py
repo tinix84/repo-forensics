@@ -309,7 +309,10 @@ def compare(corpus: Path) -> dict:
             "inference": b["hyp"] is not None, "unknowns": len(rep["unknowns"]) + len(hyp.get("unknowns", [])),
         })
 
-    result = {"schema_version": "0.2.0", "generated_at": datetime.now(UTC).replace(microsecond=0).isoformat(),
+    # Date of the inputs, not of this run: comparing an unchanged corpus must reproduce the same files.
+    generated_at = max((r["added_at"] for r in load_index(corpus)["repos"]), default=None) or \
+        datetime.now(UTC).replace(microsecond=0).isoformat()
+    result = {"schema_version": "0.2.0", "generated_at": generated_at,
               "repos": profiles, "primitives": rows, "similarity": sim, "roles": role_rows,
               "patterns": pattern_rows, "pattern_families": family_rows, "facts": len(facts),
               "rule": "A cross-repository statement takes the weakest status of its inputs."}

@@ -323,7 +323,7 @@ class Analyzer:
                 self.smell("oversized_module", m, f"{lc[m]} code lines", eid, "info")
         p_hub = percentile(self.fi_vals, hm["percentile"]) or 0
         self.hubs = sorted((m for m in prod if fi[m] > p_hub and fi[m] >= hm["min_fan_in"]),
-                           key=lambda m: -fi[m])[: th["max_hotspots"]]
+                           key=lambda m: (-fi[m], m))[: th["max_hotspots"]]
         for m in self.hubs:
             importers = sorted(s for s, ds in self.prod_adj.items() if m in ds)
             self.ev.add("measure", "module.hub", f"{m} is imported by {fi[m]} production modules", "CONFIRMED",
@@ -592,7 +592,7 @@ class Analyzer:
     # ---------------------------------------------------- configuration and AI
     def phase_config_and_ai(self) -> None:
         env = defaultdict(list)
-        for m in self.prod:
+        for m in sorted(self.prod):
             for name, line in self.fact_of[m].env_vars:
                 env[name].append((m, line))
         self.env_vars = sorted(env)
@@ -674,7 +674,7 @@ class Analyzer:
                     tp[self.mapping[s[0]]][top] += 1
         out = []
         synthetic = set(self.method["synthetic_buckets"])
-        for c in sorted(members, key=lambda c: -sum(self.loc_of[m] for m in members[c])):
+        for c in sorted(members, key=lambda c: (-sum(self.loc_of[m] for m in members[c]), c)):
             ms = sorted(members[c])
             dirs = sorted({str(PurePosixPath(self.path_of[m]).parent) for m in ms})
             files = sorted(self.path_of[m] for m in ms)
@@ -849,7 +849,7 @@ class Analyzer:
                 "cycles": self.rt_cycles, "import_time_cycles": self.it_cycles,
                 "hubs": [{"module": m, "fan_in": self.fan_in[m]} for m in self.hubs],
                 "top_fan_out": [{"module": m, "fan_out": self.fan_out[m]}
-                                for m in sorted(mg_prod, key=lambda m: -self.fan_out[m])[: self.th["max_hotspots"]]],
+                                for m in sorted(mg_prod, key=lambda m: (-self.fan_out[m], m))[: self.th["max_hotspots"]]],
                 "orphans": self.orphans,
                 "reachable_from_entrypoints": len(self.reach) if self.entry_modules else None,
             },
