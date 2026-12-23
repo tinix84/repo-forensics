@@ -1,0 +1,169 @@
+{
+  "schema_version": "0.2.0",
+  "commit_sha": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+  "evidence_digest": "sha256:cdc63427375bc63b2481d00d8ecf966e",
+  "components": [
+    {
+      "name": "aider.main",
+      "responsibility": "Command-line entry: parses arguments and config files, selects the model, builds a Coder and runs it once or interactively.",
+      "roles": [
+        "interface-cli",
+        "configuration"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0289"
+      ],
+      "files_read": [
+        "aider/main.py"
+      ]
+    },
+    {
+      "name": "aider.coders",
+      "responsibility": "Coder classes that send the chat to a model, parse edits from the reply, apply them, and re-prompt with lint, test or edit errors up to three times.",
+      "roles": [
+        "orchestration",
+        "generation"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0284"
+      ],
+      "files_read": [
+        "aider/coders/base_coder.py",
+        "aider/coders/architect_coder.py"
+      ]
+    },
+    {
+      "name": "aider.models",
+      "responsibility": "Model settings and metadata, and the call that sends every completion through litellm.",
+      "roles": [
+        "llm-provider-adapter",
+        "configuration"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0288"
+      ],
+      "files_read": [
+        "aider/models.py"
+      ]
+    },
+    {
+      "name": "aider (root modules)",
+      "responsibility": "Mixed bucket: the repository map that ranks code symbols with PageRank, the lazy litellm loader, and a llama-index search over Aider's own help pages.",
+      "roles": [
+        "retrieval",
+        "llm-provider-adapter",
+        "knowledge-graph"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.65,
+      "evidence_ids": [
+        "EV-0283",
+        "EV-0261",
+        "EV-0259",
+        "EV-0255"
+      ],
+      "files_read": [
+        "aider/repomap.py",
+        "aider/llm.py",
+        "aider/help.py"
+      ]
+    }
+  ],
+  "architecture_hypotheses": [
+    {
+      "id": "HY-01",
+      "pattern_id": "layered",
+      "pattern": "layered",
+      "claim": "The CLI builds coders, which use models and the repository map.",
+      "status": "INFERRED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "EV-0289",
+        "EV-0284",
+        "EV-0288"
+      ],
+      "counter_evidence_ids": [
+        "EV-0283"
+      ],
+      "counter_evidence_notes": [
+        "all five main components form one import-time cycle, so layers are not strictly ordered"
+      ],
+      "how_to_falsify": "Split the root bucket and check whether aider.models still imports aider.coders."
+    },
+    {
+      "id": "HY-02",
+      "pattern_id": "agent-loop",
+      "pattern": "agent-loop",
+      "claim": "After each reply the coder feeds edit, lint and test failures back to the model until none remain or three reflections are used.",
+      "status": "INFERRED",
+      "confidence": 0.55,
+      "evidence_ids": [
+        "EV-0284"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "the model does not choose among tools; it returns edits, and fixed code decides whether to re-prompt, so this is a bounded repair loop and a weak form of the pattern"
+      ],
+      "how_to_falsify": "Show that run_one in aider/coders/base_coder.py sends one message and never uses reflected_message."
+    }
+  ],
+  "primitive_roles": [
+    {
+      "signature": "networkx",
+      "role": "CENTRAL",
+      "evidence_ids": [
+        "EV-0261"
+      ],
+      "rationale": "PageRank over the file reference graph chooses the repository context placed in the prompt."
+    },
+    {
+      "signature": "llama-index",
+      "role": "INCIDENTAL",
+      "evidence_ids": [
+        "EV-0259"
+      ],
+      "rationale": "Used only to answer /help questions from Aider's own documentation, not to search the user's code."
+    },
+    {
+      "signature": "litellm",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0255"
+      ],
+      "rationale": "Reading models.py shows every completion goes through litellm, but it is loaded lazily, so the scan records IMPORTED and CENTRAL is not allowed."
+    },
+    {
+      "signature": "sqlite3",
+      "role": "INCIDENTAL",
+      "evidence_ids": [
+        "EV-0264"
+      ],
+      "rationale": "Imported in repomap.py only for its exception classes; no database is opened directly."
+    }
+  ],
+  "ai_assessment": {
+    "classification": "AI_CORE",
+    "deterministic_core": [
+      "repository map: symbol extraction and PageRank",
+      "edit parsing and application",
+      "lint and test feedback"
+    ],
+    "evidence_ids": [
+      "EV-0255",
+      "EV-0284"
+    ],
+    "rationale": "The product's output is code edits written by a model; the deterministic parts choose context and apply edits."
+  },
+  "unknowns": [
+    {
+      "question": "Does reference-graph ranking improve edits over simpler context selection?",
+      "reason": "Not measurable from static analysis."
+    }
+  ]
+}

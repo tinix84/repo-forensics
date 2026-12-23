@@ -1,0 +1,328 @@
+{
+  "schema_version": "0.2.0",
+  "commit_sha": "df727c9994dabfe12139b5bbcb55bf05280306e9",
+  "evidence_digest": "sha256:0ba10f1ce9157a5aa884eed6f606fcaf",
+  "components": [
+    {
+      "name": "khoj.routers",
+      "responsibility": "FastAPI routes for chat, content, agents and automations, plus the research loop that lets the model pick tools.",
+      "roles": [
+        "interface-http-api",
+        "orchestration",
+        "generation"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0163",
+        "EV-0152"
+      ],
+      "files_read": [
+        "src/khoj/routers/research.py",
+        "src/khoj/routers/helpers.py",
+        "src/khoj/routers/storage.py"
+      ]
+    },
+    {
+      "name": "khoj.processor.conversation",
+      "responsibility": "Builds chat messages and calls OpenAI, Anthropic and Google models behind similar functions.",
+      "roles": [
+        "llm-provider-adapter",
+        "generation"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0164",
+        "EV-0134",
+        "EV-0135",
+        "EV-0136"
+      ],
+      "files_read": [
+        "src/khoj/processor/conversation/utils.py",
+        "src/khoj/processor/conversation/openai/gpt.py",
+        "src/khoj/processor/conversation/anthropic/anthropic_chat.py"
+      ]
+    },
+    {
+      "name": "khoj.processor.operator",
+      "responsibility": "Computer and browser operator: a vision model proposes actions, the environment executes them, and the loop repeats.",
+      "roles": [
+        "orchestration",
+        "tool-execution"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0165",
+        "EV-0157"
+      ],
+      "files_read": [
+        "src/khoj/processor/operator/__init__.py"
+      ]
+    },
+    {
+      "name": "khoj.database",
+      "responsibility": "Django models and adapters for users, chats, agents, entries and memories, including pgvector distance search.",
+      "roles": [
+        "persistence",
+        "retrieval"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0166",
+        "EV-0148",
+        "EV-0146"
+      ],
+      "files_read": [
+        "src/khoj/database/models/__init__.py",
+        "src/khoj/database/adapters/__init__.py"
+      ]
+    },
+    {
+      "name": "khoj.processor.content",
+      "responsibility": "Turns user files into entries and splits them into chunks for embedding.",
+      "roles": [
+        "ingestion",
+        "chunking-indexing"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0167"
+      ],
+      "files_read": [
+        "src/khoj/processor/content/text_to_entries.py"
+      ]
+    },
+    {
+      "name": "khoj.processor.tools",
+      "responsibility": "Web search, page reading, sandboxed code execution and MCP clients used by the research loop.",
+      "roles": [
+        "tool-execution"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0169",
+        "EV-0144"
+      ],
+      "files_read": [
+        "src/khoj/processor/tools/mcp.py",
+        "src/khoj/processor/tools/online_search.py",
+        "src/khoj/processor/tools/run_code.py"
+      ]
+    },
+    {
+      "name": "khoj.search_type",
+      "responsibility": "Embeds a query, finds the nearest entries and reranks them with a cross-encoder.",
+      "roles": [
+        "retrieval"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0174",
+        "EV-0139"
+      ],
+      "files_read": [
+        "src/khoj/search_type/text_search.py"
+      ]
+    },
+    {
+      "name": "khoj.processor (other)",
+      "responsibility": "Embedding and cross-encoder model wrappers, local or behind an inference endpoint.",
+      "roles": [
+        "chunking-indexing",
+        "model-runtime"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0175",
+        "EV-0139"
+      ],
+      "files_read": [
+        "src/khoj/processor/embeddings.py"
+      ]
+    },
+    {
+      "name": "khoj (root modules)",
+      "responsibility": "Server start-up: configures models, routes, middleware and the background scheduler.",
+      "roles": [
+        "configuration",
+        "background-jobs"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0170"
+      ],
+      "files_read": [
+        "src/khoj/main.py",
+        "src/khoj/configure.py"
+      ]
+    }
+  ],
+  "architecture_hypotheses": [
+    {
+      "id": "HY-01",
+      "pattern_id": "rag",
+      "pattern": "rag",
+      "claim": "Notes and files are embedded, retrieved with pgvector distance search and passed to a chat model as references.",
+      "status": "SUPPORTED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0148",
+        "EV-0139",
+        "EV-0174",
+        "EV-0167"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "retrieval is one tool among several in research mode, so not every answer uses it"
+      ],
+      "how_to_falsify": "Show that chat answers never receive entries from EntryAdapters.search_with_embeddings."
+    },
+    {
+      "id": "HY-02",
+      "pattern_id": "agent-loop",
+      "pattern": "agent-loop",
+      "claim": "In research mode the model picks tools (document search, web, code, operator, MCP), sees the results and repeats up to an iteration limit.",
+      "status": "SUPPORTED",
+      "confidence": 0.88,
+      "evidence_ids": [
+        "EV-0163",
+        "EV-0169",
+        "EV-0144"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "the loop applies to research mode; ordinary chat takes a shorter path"
+      ],
+      "how_to_falsify": "Show that research() in routers/research.py calls the model at most once."
+    },
+    {
+      "id": "HY-03",
+      "pattern_id": "client-server",
+      "pattern": "client-server",
+      "claim": "A FastAPI server exposes chat, content and agent endpoints to separate clients.",
+      "status": "SUPPORTED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0152",
+        "EV-0163"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "searched for a mode that answers without the server: none found in main.py"
+      ],
+      "how_to_falsify": "Find an entry point that answers queries without starting the HTTP server."
+    }
+  ],
+  "primitive_roles": [
+    {
+      "signature": "pgvector",
+      "role": "CENTRAL",
+      "evidence_ids": [
+        "EV-0148"
+      ],
+      "rationale": "Distance search over entries and memories supplies the references for answers."
+    },
+    {
+      "signature": "sentence-transformers",
+      "role": "CENTRAL",
+      "evidence_ids": [
+        "EV-0139"
+      ],
+      "rationale": "Embeds entries and queries by default and reranks hits."
+    },
+    {
+      "signature": "openai",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0134"
+      ],
+      "rationale": "One of three hosted providers, chosen in server settings."
+    },
+    {
+      "signature": "anthropic",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0135"
+      ],
+      "rationale": "One of three hosted providers, chosen in server settings."
+    },
+    {
+      "signature": "google-genai",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0136"
+      ],
+      "rationale": "One of three hosted providers, chosen in server settings."
+    },
+    {
+      "signature": "mcp",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0144"
+      ],
+      "rationale": "Adds external tools to the research loop."
+    },
+    {
+      "signature": "langchain",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0142"
+      ],
+      "rationale": "Used for message types, prompt templates, text splitting and document loaders, not for orchestration."
+    },
+    {
+      "signature": "sqlite3",
+      "role": "INCIDENTAL",
+      "evidence_ids": [
+        "EV-0145"
+      ],
+      "rationale": "Only in the separate telemetry server."
+    },
+    {
+      "signature": "django-orm",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0146"
+      ],
+      "rationale": "Stores users, chats, agents, entries and memories."
+    },
+    {
+      "signature": "s3",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0150"
+      ],
+      "rationale": "Optional upload of generated and user images."
+    }
+  ],
+  "ai_assessment": {
+    "classification": "AI_CORE",
+    "deterministic_core": [
+      "document parsing and chunking",
+      "vector distance search",
+      "scheduling",
+      "HTTP API"
+    ],
+    "evidence_ids": [
+      "EV-0134",
+      "EV-0135",
+      "EV-0136",
+      "EV-0148"
+    ],
+    "rationale": "Answers come from a chat model over retrieved entries."
+  },
+  "unknowns": [
+    {
+      "question": "Which chat provider and embedding endpoint does a deployment use?",
+      "reason": "Stored in the server's database settings."
+    }
+  ]
+}

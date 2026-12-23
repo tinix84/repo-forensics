@@ -1,6 +1,7 @@
 """End-to-end: analyze the synthetic repo and check each class of claim against what we planted."""
 
 import json
+import os
 import subprocess
 import sys
 
@@ -106,3 +107,15 @@ def test_cli_roundtrip(demo_repo, tmp_path):
     assert rep["tool"]["tier"] == 0 and rep["complexity"]["status"] == "not_measured"
     v = subprocess.run([sys.executable, "-m", "repo_forensics", "validate", str(out)], capture_output=True, text=True)
     assert v.returncode == 0 and "VALID" in v.stdout
+
+
+def test_evidence_does_not_depend_on_hash_order(demo_repo, tmp_path):
+    """Same commit, same evidence digest: otherwise nobody can re-derive a bundle others cite."""
+    bundles = []
+    for seed in ("1", "2", "3"):
+        out = tmp_path / seed
+        subprocess.run([sys.executable, "-c", "from repo_forensics.cli import main; raise SystemExit(main())",
+                        "analyze", str(demo_repo), "--out", str(out), "--quiet"], check=True,
+                       env={**os.environ, "PYTHONHASHSEED": seed})
+        bundles.append(((out / "evidence.jsonl").read_bytes(), (out / "dependency-graph.json").read_bytes()))
+    assert bundles[0] == bundles[1] == bundles[2]

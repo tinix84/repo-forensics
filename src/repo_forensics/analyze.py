@@ -323,7 +323,7 @@ class Analyzer:
                 self.smell("oversized_module", m, f"{lc[m]} code lines", eid, "info")
         p_hub = percentile(self.fi_vals, hm["percentile"]) or 0
         self.hubs = sorted((m for m in prod if fi[m] > p_hub and fi[m] >= hm["min_fan_in"]),
-                           key=lambda m: -fi[m])[: th["max_hotspots"]]
+                           key=lambda m: (-fi[m], m))[: th["max_hotspots"]]
         for m in self.hubs:
             importers = sorted(s for s, ds in self.prod_adj.items() if m in ds)
             self.ev.add("measure", "module.hub", f"{m} is imported by {fi[m]} production modules", "CONFIRMED",
@@ -507,8 +507,13 @@ class Analyzer:
         imp_sites, call_sites, refined = [], [], defaultdict(list)
         internal = self.internal_tops
         for f in self.facts:
+            if s.services:  # one SDK, many services: importing it does not say which one is used
+                if any(_prefix_match(i.module, p) for i in f.imports if not i.relative
+                       and i.module.split(".")[0] not in internal for p in s.modules):
+                    call_sites += [(f.module, ln, f"client:{svc}") for svc, ln in f.service_clients if svc in s.services]
+                continue
             for i in f.imports:
-                if i.module.split(".")[0] in internal or i.relative:
+                if i.module.split(".")[0] in internal or i.relative or i.exceptions_only:
                     continue
                 names = [f"{i.module}.{n}" for n in i.names if n != "*"]
                 if any(_prefix_match(x, p) for p in s.modules for x in [i.module, *names]):
@@ -547,8 +552,8 @@ class Analyzer:
 
     def _signal(self, s: Signature) -> dict | None:
         imp_sites, call_sites, refined = self._sites(s)
-        # A declared distribution says nothing about which submodule (e.g. numpy.fft) is used.
-        library_level = any("." not in p for p in s.modules)
+        # A declared distribution says nothing about which submodule (e.g. numpy.fft) or service (boto3) is used.
+        library_level = not s.services and any("." not in p for p in s.modules)
         is_declared = library_level and bool(set(s.distributions) & self.declared_set)
         if not (imp_sites or call_sites or is_declared):
             return None
@@ -567,7 +572,11 @@ class Analyzer:
             "refined_primitives": {k: n for k, vs in refined.items() if (n := len([v for v in vs if v[0] in prod]))},
         }
         if level == "DECLARED":
-            claim = f"{s.library} ({s.primitive}) is declared as a dependency but not imported by production code"
+            only_errors = any(i.exceptions_only and not i.relative and any(_prefix_match(i.module, p) for p in s.modules)
+                              for m in prod for i in self.fact_of[m].imports)
+            claim = (f"{s.library} ({s.primitive}) is declared as a dependency but "
+                     + ("imported by production code only for its exception classes" if only_errors
+                        else "not imported by production code"))
             locs = [loc(file=d.manifest, line=d.line, symbol=d.raw) for d in self.declared
                     if d.name in s.distributions and d.scope != "non-production"]
         elif level == "NON_PRODUCTION_ONLY":
@@ -592,7 +601,7 @@ class Analyzer:
     # ---------------------------------------------------- configuration and AI
     def phase_config_and_ai(self) -> None:
         env = defaultdict(list)
-        for m in self.prod:
+        for m in sorted(self.prod):
             for name, line in self.fact_of[m].env_vars:
                 env[name].append((m, line))
         self.env_vars = sorted(env)
@@ -674,7 +683,7 @@ class Analyzer:
                     tp[self.mapping[s[0]]][top] += 1
         out = []
         synthetic = set(self.method["synthetic_buckets"])
-        for c in sorted(members, key=lambda c: -sum(self.loc_of[m] for m in members[c])):
+        for c in sorted(members, key=lambda c: (-sum(self.loc_of[m] for m in members[c]), c)):
             ms = sorted(members[c])
             dirs = sorted({str(PurePosixPath(self.path_of[m]).parent) for m in ms})
             files = sorted(self.path_of[m] for m in ms)
@@ -849,7 +858,7 @@ class Analyzer:
                 "cycles": self.rt_cycles, "import_time_cycles": self.it_cycles,
                 "hubs": [{"module": m, "fan_in": self.fan_in[m]} for m in self.hubs],
                 "top_fan_out": [{"module": m, "fan_out": self.fan_out[m]}
-                                for m in sorted(mg_prod, key=lambda m: -self.fan_out[m])[: self.th["max_hotspots"]]],
+                                for m in sorted(mg_prod, key=lambda m: (-self.fan_out[m], m))[: self.th["max_hotspots"]]],
                 "orphans": self.orphans,
                 "reachable_from_entrypoints": len(self.reach) if self.entry_modules else None,
             },

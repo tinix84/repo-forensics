@@ -1,0 +1,318 @@
+{
+  "schema_version": "0.2.0",
+  "commit_sha": "3cefd532cb6cccf65065af5e873c44bdca71e4d4",
+  "evidence_digest": "sha256:9bccecc4da70f852ad6e6b7d76d5bd50",
+  "components": [
+    {
+      "name": "private_gpt.components.engines",
+      "responsibility": "Chat engine running an iterative tool-calling loop (optional max_iterations, checkpoints, interceptors).",
+      "roles": [
+        "orchestration",
+        "generation"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0175"
+      ],
+      "files_read": [
+        "private_gpt/components/engines/chat/async_chat_engine.py",
+        "private_gpt/components/engines/chat/chat_engine.py"
+      ]
+    },
+    {
+      "name": "private_gpt.components.tools",
+      "responsibility": "Tool builders, processors (including semantic search) and schedulers that run tool calls in-process or on a Celery worker.",
+      "roles": [
+        "tool-execution",
+        "retrieval"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0177"
+      ],
+      "files_read": [
+        "private_gpt/components/tools/tool_scheduler.py",
+        "private_gpt/components/tools/processors/semantic_search_processor.py",
+        "private_gpt/components/tools/builders/semantic_search_builder.py"
+      ]
+    },
+    {
+      "name": "private_gpt.components.llm",
+      "responsibility": "LLM registry: discovers and initializes configured models and returns them by id or alias.",
+      "roles": [
+        "llm-provider-adapter"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0174",
+        "EV-0139",
+        "EV-0145"
+      ],
+      "files_read": [
+        "private_gpt/components/llm/registry.py",
+        "private_gpt/components/llm/llm_component.py",
+        "private_gpt/components/llm/factories/registry.py",
+        "private_gpt/components/llm/factories/openai.py",
+        "private_gpt/components/llm/factories/completions/generic.py",
+        "private_gpt/components/llm/custom/openai.py",
+        "private_gpt/components/llm/custom/openailike.py"
+      ]
+    },
+    {
+      "name": "private_gpt.components.ingest",
+      "responsibility": "Document ingestion: validation, parsing into nodes, reuse of already ingested files and progress tracking.",
+      "roles": [
+        "ingestion",
+        "chunking-indexing"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0178"
+      ],
+      "files_read": [
+        "private_gpt/components/ingest/ingest_component.py",
+        "private_gpt/components/ingest/parse_component.py"
+      ]
+    },
+    {
+      "name": "private_gpt.components.readers",
+      "responsibility": "Format readers (docling, markitdown, PDF inspection, pptx, vision) chosen by file extension with fallback, producing nodes for ingestion.",
+      "roles": [
+        "ingestion"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0176"
+      ],
+      "files_read": [
+        "private_gpt/components/readers/reader_component.py"
+      ]
+    },
+    {
+      "name": "private_gpt.components (other)",
+      "responsibility": "Merged bucket of smaller components, including the Qdrant-backed vector store, embeddings and storage.",
+      "roles": [
+        "retrieval",
+        "persistence"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "EV-0172",
+        "EV-0154"
+      ],
+      "files_read": [
+        "private_gpt/components/vector_store/vector_store_component.py",
+        "private_gpt/components/vector_store/qdrant_factory.py",
+        "private_gpt/components/embedding/embedding_component.py",
+        "private_gpt/components/ingestion/ingestion_scheduler.py"
+      ]
+    },
+    {
+      "name": "private_gpt.server",
+      "responsibility": "FastAPI routers for chat, completions, embeddings, ingest, files, MCP and tools.",
+      "roles": [
+        "interface-http-api"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0173",
+        "EV-0159"
+      ],
+      "files_read": [
+        "private_gpt/server/chat/chat_router.py"
+      ]
+    },
+    {
+      "name": "private_gpt.celery",
+      "responsibility": "Celery app, dispatch and tasks for ingestion and tool calls.",
+      "roles": [
+        "background-jobs"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0185",
+        "EV-0165"
+      ],
+      "files_read": [
+        "private_gpt/celery/celery.py",
+        "private_gpt/celery/dispatch.py",
+        "private_gpt/celery/tasks/tools/tool_run_task.py",
+        "private_gpt/celery/tasks/ingestion/extraction_tasks.py"
+      ]
+    },
+    {
+      "name": "private_gpt.arq",
+      "responsibility": "arq jobs on Redis that run chat turns outside the API process.",
+      "roles": [
+        "background-jobs"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0188",
+        "EV-0153"
+      ],
+      "files_read": [
+        "private_gpt/arq/enqueue.py",
+        "private_gpt/arq/tasks/__init__.py",
+        "private_gpt/arq/tasks/chat/start.py"
+      ]
+    },
+    {
+      "name": "private_gpt.settings",
+      "responsibility": "Pydantic settings models (CORS, auth, UI, proxy, SSL, schedulers, model and store selection).",
+      "roles": [
+        "configuration"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0181"
+      ],
+      "files_read": [
+        "private_gpt/settings/settings.py"
+      ]
+    }
+  ],
+  "architecture_hypotheses": [
+    {
+      "id": "HY-01",
+      "pattern_id": "agent-loop",
+      "pattern": "tool-calling agent loop",
+      "claim": "The chat engine iterates model -> tool calls -> results until a turn completes or max_iterations is reached; semantic search is one of the tools.",
+      "status": "SUPPORTED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0175",
+        "EV-0177"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "max_iterations defaults to None, so the loop bound is configuration",
+        "searched the two chat engines for a fixed retrieve-then-generate step: none found; retrieval appears as a tool"
+      ],
+      "how_to_falsify": "Find a chat path in server/chat that answers without going through the engine loop."
+    },
+    {
+      "id": "HY-02",
+      "pattern_id": "rag",
+      "pattern": "retrieval as a tool",
+      "claim": "Retrieval-augmented generation is implemented as a semantic-search tool over a Qdrant vector store, invoked by the agent loop.",
+      "status": "INFERRED",
+      "confidence": 0.7,
+      "evidence_ids": [
+        "EV-0154",
+        "EV-0145",
+        "EV-0177"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "vector store lives in a merged bucket, so the exact component boundary is uncertain",
+        "retrieval only happens when the request carries the tool with an ingested artifact: a chat can run without it"
+      ],
+      "how_to_falsify": "Show that semantic search does not query the configured vector store, or is never offered to the model."
+    },
+    {
+      "id": "HY-03",
+      "pattern_id": "worker-queue",
+      "pattern": "optional background workers",
+      "claim": "Long-running work can be offloaded to workers: ingestion and tool calls to Celery, chat turns to arq.",
+      "status": "SUPPORTED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0185",
+        "EV-0188",
+        "EV-0165",
+        "EV-0116"
+      ],
+      "counter_evidence_ids": [
+        "EV-0010"
+      ],
+      "counter_evidence_notes": [
+        "the shipped settings default all three schedulers to 'local' (in-process); the queues are opt-in",
+        "arq, Celery and the chat code sit in one 40-module import cycle (EV-0010)"
+      ],
+      "how_to_falsify": "Show that scheduler.*.mode has no effect on where ingestion, tool or chat work runs."
+    },
+    {
+      "id": "HY-04",
+      "pattern_id": "client-server",
+      "pattern": "HTTP API server",
+      "claim": "A FastAPI server exposes chat, ingest and tool endpoints to separate clients.",
+      "status": "SUPPORTED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0173",
+        "EV-0159",
+        "EV-0122"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "searched for a bundled UI: launcher.py mounts the static page in ui/, on by default in settings.yaml; it is a browser client of the same API, not server-rendered"
+      ],
+      "how_to_falsify": "Find a client that uses the services in-process instead of over HTTP."
+    }
+  ],
+  "primitive_roles": [
+    {
+      "signature": "llama-index",
+      "role": "CENTRAL",
+      "evidence_ids": [
+        "EV-0145"
+      ],
+      "rationale": "Model, embedding, node and index abstractions used across almost every component."
+    },
+    {
+      "signature": "qdrant",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0154"
+      ],
+      "rationale": "Default vector store behind semantic search; selected via settings."
+    },
+    {
+      "signature": "openai",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0139"
+      ],
+      "rationale": "The only built-in non-mock LLM mode speaks the OpenAI protocol (hosted or compatible servers); the openai package itself supplies response types to an adapter built on llama-index."
+    },
+    {
+      "signature": "redis",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0153"
+      ],
+      "rationale": "Optional backend for arq jobs, streaming, caching and semaphores; the shipped settings default to local schedulers and an in-memory stream broker."
+    }
+  ],
+  "ai_assessment": {
+    "classification": "AI_CORE",
+    "deterministic_core": [
+      "document parsing and chunking",
+      "vector search",
+      "job scheduling",
+      "HTTP API"
+    ],
+    "evidence_ids": [
+      "EV-0145",
+      "EV-0139"
+    ],
+    "rationale": "The product's main output is model answers; ingestion and search prepare context for them."
+  },
+  "unknowns": [
+    {
+      "question": "Which model answers in a given deployment?",
+      "reason": "Models are configured or discovered from an OpenAI-compatible endpoint at start-up."
+    }
+  ]
+}

@@ -5,11 +5,24 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 ## [Unreleased]
 
 ### Added
+- `examples/corpus-ai-tools/` now compares eight tools: LightRAG, Khoj, smolagents, Aider and Haystack join simonw/llm,
+  graphrag and private-gpt. Each new report has a validated inference layer.
 - Corpus comparison includes system-level techniques (file I/O, subprocesses, network, dynamic code) in the shared
   primitives, and per pair as `shared_system`. The Jaccard index still covers only AI, algorithm and storage primitives.
 - Corpus roles carry `comparison` (`DIFFERENT`, `SAME`, `UNDETERMINED`, `SINGLE_REPOSITORY`), `detected_in` and `undetected_in`.
 
 ### Fixed
+- Any `boto3` import counted as object storage, although boto3 covers every AWS service. Signatures can now name the
+  SDK `services` they match: S3 clients are object storage, Bedrock and SageMaker runtime clients are hosted model
+  inference (`aws-model-inference`).
+- Importing a library only for its exception classes (`except sqlite3.OperationalError`) counted as using it.
+- Django's ORM had no signature, so projects that store data through it showed no relational database.
+- `examples/corpus-ai-tools/` referenced a `bundles/` folder that was never committed, so `corpus compare` failed with
+  "file not found". The original three bundles are now included and were produced with v0.2; a test rebuilds the example.
+- The same commit could yield different evidence order, and so a different `evidence_digest`, from run to run (ties
+  between equally imported modules, environment-variable locations, component edges).
+- `corpus compare` stamped the current time into its output; `generated_at` is now the date of the newest bundle, so an
+  unchanged corpus reproduces the same files byte for byte.
 - A role with no detected implementation in one repository was reported as "implementations differ". Only detected
   implementations are now compared, and `differs` is true only when at least two of them were found and disagree.
 

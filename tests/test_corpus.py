@@ -2,6 +2,7 @@
 
 import json
 import shutil
+from pathlib import Path
 
 import pytest
 
@@ -160,6 +161,28 @@ def test_similarity_and_page(corpus):
     assert 0 < s["jaccard"] < 1 and "approximate-nearest-neighbor" in s["shared"]
     page = (c / "compare.html").read_text()
     assert "Shared primitives" in page and 'id="ev-' in page
+
+
+def test_compare_is_reproducible(corpus):
+    c, _ = corpus
+    files = ("facts.jsonl", "compare.json", "compare.html")
+    index = json.loads((c / "index.json").read_text())
+    for r, day in zip(index["repos"], ("2001-01-01", "2001-01-02"), strict=True):
+        r["added_at"] = f"{day}T00:00:00+00:00"
+    (c / "index.json").write_text(json.dumps(index))
+    assert compare(c)["generated_at"] == "2001-01-02T00:00:00+00:00"    # newest input, not the clock
+    first = {f: (c / f).read_bytes() for f in files}
+    compare(c)
+    assert {f: (c / f).read_bytes() for f in files} == first
+
+
+def test_saved_example_corpus_is_rebuildable(tmp_path):
+    saved = Path(__file__).parent.parent / "examples" / "corpus-ai-tools"
+    c = tmp_path / "corpus"
+    shutil.copytree(saved, c)
+    compare(c)
+    for f in ("facts.jsonl", "compare.json", "compare.html"):
+        assert (c / f).read_bytes() == (saved / f).read_bytes(), f"{f} is stale: run `corpus compare` on {saved.name}"
 
 
 def test_corpus_rejects_unpinned_bundles(tmp_path):
