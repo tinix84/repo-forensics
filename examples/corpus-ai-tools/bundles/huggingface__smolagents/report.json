@@ -1,0 +1,3736 @@
+{
+  "schema_version": "0.2.0",
+  "tool": {
+    "name": "repo-forensics",
+    "version": "0.2.0",
+    "tier": 1,
+    "requested_tier": 1,
+    "notes": []
+  },
+  "provenance": {
+    "url": "https://github.com/huggingface/smolagents",
+    "commit_sha": "536e43b8d73c1f2b40ac70df0458df3eefd2152b",
+    "requested_ref": "536e43b8d73c1f2b40ac70df0458df3eefd2152b",
+    "default_branch": null,
+    "dirty": false,
+    "analyzed_at": "2026-12-23T11:28:35+00:00",
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "pinned": true,
+    "clone_path": "/tmp/wn/huggingface__smolagents/repo"
+  },
+  "fingerprint": {
+    "languages": {
+      "Python": {
+        "kind": "programming",
+        "files": 74,
+        "code_lines": 25943,
+        "comment_lines": 1745,
+        "blank_lines": 4723,
+        "source_code_lines": 10636,
+        "source_share": 0.9985,
+        "code_lines_by_class": {
+          "docs": 9,
+          "auxiliary": 3773,
+          "source": 10636,
+          "test": 11525
+        }
+      },
+      "Markdown": {
+        "kind": "docs",
+        "files": 36,
+        "code_lines": 4513,
+        "comment_lines": 0,
+        "blank_lines": 1643,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "docs": 3339,
+          "auxiliary": 1174
+        }
+      },
+      "Makefile": {
+        "kind": "programming",
+        "files": 1,
+        "code_lines": 10,
+        "comment_lines": 3,
+        "blank_lines": 4,
+        "source_code_lines": 10,
+        "source_share": 0.0009,
+        "code_lines_by_class": {
+          "source": 10
+        }
+      },
+      "Dockerfile": {
+        "kind": "programming",
+        "files": 1,
+        "code_lines": 6,
+        "comment_lines": 0,
+        "blank_lines": 2,
+        "source_code_lines": 6,
+        "source_share": 0.0006,
+        "code_lines_by_class": {
+          "source": 6
+        }
+      },
+      "YAML": {
+        "kind": "data",
+        "files": 14,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0,
+          "docs": 0
+        }
+      },
+      "TOML": {
+        "kind": "data",
+        "files": 2,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0
+        }
+      },
+      "Jupyter Notebook": {
+        "kind": "programming",
+        "files": 3,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": 0.0,
+        "code_lines_by_class": {
+          "auxiliary": 0
+        }
+      }
+    },
+    "analysis_coverage": {
+      "Python": "deep",
+      "Makefile": "fingerprint-only",
+      "Dockerfile": "fingerprint-only"
+    },
+    "file_classes": {
+      "docs": 27,
+      "config": 15,
+      "other": 2,
+      "source": 21,
+      "auxiliary": 41,
+      "test": 30
+    },
+    "files_total": 136,
+    "manifests": [
+      {
+        "path": "Dockerfile",
+        "ecosystem": "container",
+        "build_system": "docker"
+      },
+      {
+        "path": "Makefile",
+        "ecosystem": "generic",
+        "build_system": "make"
+      },
+      {
+        "path": "examples/async_agent/requirements.txt",
+        "ecosystem": "python",
+        "build_system": "pip-requirements"
+      },
+      {
+        "path": "examples/open_deep_research/requirements.txt",
+        "ecosystem": "python",
+        "build_system": "pip-requirements"
+      },
+      {
+        "path": "pyproject.toml",
+        "ecosystem": "python",
+        "build_system": "pyproject",
+        "build_backend": "setuptools.build_meta"
+      }
+    ],
+    "build_systems": [
+      "docker",
+      "make",
+      "pip-requirements",
+      "pyproject",
+      "setuptools"
+    ],
+    "package_roots": [
+      {
+        "dir": ".",
+        "manifests": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "multi_package": false,
+    "ci": [
+      ".github/workflows/build_documentation.yml",
+      ".github/workflows/build_pr_documentation.yml",
+      ".github/workflows/pr_policy_check.yml",
+      ".github/workflows/publish.yml",
+      ".github/workflows/quality.yml",
+      ".github/workflows/tests.yml",
+      ".github/workflows/trufflehog.yml",
+      ".github/workflows/upload_pr_documentation.yml"
+    ]
+  },
+  "entrypoints": [
+    {
+      "name": "smolagent",
+      "type": "cli",
+      "module": "smolagents.cli",
+      "spec": "smolagents.cli:main",
+      "path": "src/smolagents/cli.py",
+      "detection": "declared console script",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0049"
+    },
+    {
+      "name": "webagent",
+      "type": "cli",
+      "module": "smolagents.vision_web_browser",
+      "spec": "smolagents.vision_web_browser:main",
+      "path": "src/smolagents/vision_web_browser.py",
+      "detection": "declared console script",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0050"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": "smolagents.__main__",
+      "spec": null,
+      "path": "src/smolagents/__main__.py",
+      "detection": "__main__.py (python -m)",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0051"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": "smolagents.cli",
+      "spec": null,
+      "path": "src/smolagents/cli.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0052"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": "smolagents.cli",
+      "spec": null,
+      "path": "src/smolagents/cli.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0053"
+    },
+    {
+      "name": null,
+      "type": "ui",
+      "module": "smolagents.tools",
+      "spec": null,
+      "path": "src/smolagents/tools.py",
+      "detection": "call `gradio.Interface`",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0054"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": "smolagents.vision_web_browser",
+      "spec": null,
+      "path": "src/smolagents/vision_web_browser.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0055"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": "smolagents.vision_web_browser",
+      "spec": null,
+      "path": "src/smolagents/vision_web_browser.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0056"
+    },
+    {
+      "name": null,
+      "type": "library-api",
+      "module": "smolagents",
+      "spec": null,
+      "path": "src/smolagents/__init__.py",
+      "detection": "importable top-level package declared by a package manifest",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0057"
+    }
+  ],
+  "repo_shape": {
+    "hypothesis": [
+      "UI application",
+      "CLI application",
+      "library (importable package)"
+    ],
+    "status": "INFERRED",
+    "evidence_id": "EV-0103"
+  },
+  "dependencies": {
+    "declared": [
+      {
+        "name": "smolagents",
+        "scope": "non-production",
+        "manifest": "examples/async_agent/requirements.txt",
+        "raw": "smolagents"
+      },
+      {
+        "name": "starlette",
+        "scope": "non-production",
+        "manifest": "examples/async_agent/requirements.txt",
+        "raw": "starlette"
+      },
+      {
+        "name": "anyio",
+        "scope": "non-production",
+        "manifest": "examples/async_agent/requirements.txt",
+        "raw": "anyio"
+      },
+      {
+        "name": "uvicorn",
+        "scope": "non-production",
+        "manifest": "examples/async_agent/requirements.txt",
+        "raw": "uvicorn"
+      },
+      {
+        "name": "anthropic",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "anthropic>=0.37.1"
+      },
+      {
+        "name": "audioop-lts",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "audioop-lts<1.0; python_version >= \"3.13\""
+      },
+      {
+        "name": "beautifulsoup4",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "beautifulsoup4>=4.12.3"
+      },
+      {
+        "name": "datasets",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "datasets>=2.21.0"
+      },
+      {
+        "name": "google-search-results",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "google_search_results>=2.4.2"
+      },
+      {
+        "name": "huggingface-hub",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "huggingface_hub>=0.23.4"
+      },
+      {
+        "name": "mammoth",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "mammoth>=1.8.0"
+      },
+      {
+        "name": "markdownify",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "markdownify>=0.13.1"
+      },
+      {
+        "name": "numexpr",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "numexpr>=2.10.1"
+      },
+      {
+        "name": "numpy",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "numpy>=2.1.2"
+      },
+      {
+        "name": "openai",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "openai>=1.52.2"
+      },
+      {
+        "name": "openpyxl",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "openpyxl"
+      },
+      {
+        "name": "pandas",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "pandas>=2.2.3"
+      },
+      {
+        "name": "pathvalidate",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "pathvalidate>=3.2.1"
+      },
+      {
+        "name": "pdfminer",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "pdfminer>=20191125"
+      },
+      {
+        "name": "pdfminer-six",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "pdfminer.six>=20240706"
+      },
+      {
+        "name": "pillow",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "Pillow>=11.0.0"
+      },
+      {
+        "name": "puremagic",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "puremagic>=1.28"
+      },
+      {
+        "name": "pypdf",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "pypdf>=5.1.0"
+      },
+      {
+        "name": "python-dotenv",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "python-dotenv>=1.0.1"
+      },
+      {
+        "name": "python-pptx",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "python_pptx>=1.0.2"
+      },
+      {
+        "name": "requests",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "Requests>=2.32.3"
+      },
+      {
+        "name": "tqdm",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "tqdm>=4.66.4"
+      },
+      {
+        "name": "torch",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "torch>=2.2.2"
+      },
+      {
+        "name": "torchvision",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "torchvision>=0.17.2"
+      },
+      {
+        "name": "transformers",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "transformers>=4.46.0"
+      },
+      {
+        "name": "youtube-transcript-api",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "youtube_transcript_api>=0.6.2"
+      },
+      {
+        "name": "chess",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "chess"
+      },
+      {
+        "name": "sympy",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "sympy"
+      },
+      {
+        "name": "pubchempy",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "pubchempy"
+      },
+      {
+        "name": "bio",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "Bio"
+      },
+      {
+        "name": "scikit-learn",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "scikit-learn"
+      },
+      {
+        "name": "scipy",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "scipy"
+      },
+      {
+        "name": "pydub",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "pydub"
+      },
+      {
+        "name": "pypdf2",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "PyPDF2"
+      },
+      {
+        "name": "python-pptx",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "python-pptx"
+      },
+      {
+        "name": "torch",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "torch"
+      },
+      {
+        "name": "xlrd",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "xlrd"
+      },
+      {
+        "name": "speechrecognition",
+        "scope": "non-production",
+        "manifest": "examples/open_deep_research/requirements.txt",
+        "raw": "SpeechRecognition"
+      },
+      {
+        "name": "huggingface-hub",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "huggingface-hub>=0.31.2"
+      },
+      {
+        "name": "requests",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "requests>=2.32.3"
+      },
+      {
+        "name": "rich",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "rich>=13.9.4"
+      },
+      {
+        "name": "jinja2",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "jinja2>=3.1.4"
+      },
+      {
+        "name": "pillow",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pillow>=10.0.1"
+      },
+      {
+        "name": "python-dotenv",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "python-dotenv"
+      },
+      {
+        "name": "boto3",
+        "scope": "optional:bedrock",
+        "manifest": "pyproject.toml",
+        "raw": "boto3>=1.36.18"
+      },
+      {
+        "name": "blaxel",
+        "scope": "optional:blaxel",
+        "manifest": "pyproject.toml",
+        "raw": "blaxel>=0.2.19"
+      },
+      {
+        "name": "websocket-client",
+        "scope": "optional:blaxel",
+        "manifest": "pyproject.toml",
+        "raw": "websocket-client"
+      },
+      {
+        "name": "torch",
+        "scope": "optional:torch",
+        "manifest": "pyproject.toml",
+        "raw": "torch"
+      },
+      {
+        "name": "torchvision",
+        "scope": "optional:torch",
+        "manifest": "pyproject.toml",
+        "raw": "torchvision"
+      },
+      {
+        "name": "numpy",
+        "scope": "optional:torch",
+        "manifest": "pyproject.toml",
+        "raw": "numpy>=1.21.2"
+      },
+      {
+        "name": "soundfile",
+        "scope": "optional:audio",
+        "manifest": "pyproject.toml",
+        "raw": "soundfile"
+      },
+      {
+        "name": "smolagents",
+        "scope": "optional:audio",
+        "manifest": "pyproject.toml",
+        "raw": "smolagents[torch]"
+      },
+      {
+        "name": "docker",
+        "scope": "optional:docker",
+        "manifest": "pyproject.toml",
+        "raw": "docker>=7.1.0"
+      },
+      {
+        "name": "websocket-client",
+        "scope": "optional:docker",
+        "manifest": "pyproject.toml",
+        "raw": "websocket-client"
+      },
+      {
+        "name": "e2b-code-interpreter",
+        "scope": "optional:e2b",
+        "manifest": "pyproject.toml",
+        "raw": "e2b-code-interpreter>=1.0.3"
+      },
+      {
+        "name": "python-dotenv",
+        "scope": "optional:e2b",
+        "manifest": "pyproject.toml",
+        "raw": "python-dotenv>=1.0.1"
+      },
+      {
+        "name": "gradio",
+        "scope": "optional:gradio",
+        "manifest": "pyproject.toml",
+        "raw": "gradio>=5.14.0"
+      },
+      {
+        "name": "litellm",
+        "scope": "optional:litellm",
+        "manifest": "pyproject.toml",
+        "raw": "litellm>=1.60.2"
+      },
+      {
+        "name": "mcpadapt",
+        "scope": "optional:mcp",
+        "manifest": "pyproject.toml",
+        "raw": "mcpadapt>=0.1.13"
+      },
+      {
+        "name": "mcp",
+        "scope": "optional:mcp",
+        "manifest": "pyproject.toml",
+        "raw": "mcp<2"
+      },
+      {
+        "name": "mlx-lm",
+        "scope": "optional:mlx-lm",
+        "manifest": "pyproject.toml",
+        "raw": "mlx-lm"
+      },
+      {
+        "name": "modal",
+        "scope": "optional:modal",
+        "manifest": "pyproject.toml",
+        "raw": "modal>=1.1.3"
+      },
+      {
+        "name": "websocket-client",
+        "scope": "optional:modal",
+        "manifest": "pyproject.toml",
+        "raw": "websocket-client"
+      },
+      {
+        "name": "openai",
+        "scope": "optional:openai",
+        "manifest": "pyproject.toml",
+        "raw": "openai>=1.58.1"
+      },
+      {
+        "name": "arize-phoenix",
+        "scope": "optional:telemetry",
+        "manifest": "pyproject.toml",
+        "raw": "arize-phoenix"
+      },
+      {
+        "name": "opentelemetry-sdk",
+        "scope": "optional:telemetry",
+        "manifest": "pyproject.toml",
+        "raw": "opentelemetry-sdk"
+      },
+      {
+        "name": "opentelemetry-exporter-otlp",
+        "scope": "optional:telemetry",
+        "manifest": "pyproject.toml",
+        "raw": "opentelemetry-exporter-otlp"
+      },
+      {
+        "name": "openinference-instrumentation-smolagents",
+        "scope": "optional:telemetry",
+        "manifest": "pyproject.toml",
+        "raw": "openinference-instrumentation-smolagents>=0.1.15"
+      },
+      {
+        "name": "ddgs",
+        "scope": "optional:toolkit",
+        "manifest": "pyproject.toml",
+        "raw": "ddgs>=9.0.0"
+      },
+      {
+        "name": "markdownify",
+        "scope": "optional:toolkit",
+        "manifest": "pyproject.toml",
+        "raw": "markdownify>=0.14.1"
+      },
+      {
+        "name": "accelerate",
+        "scope": "optional:transformers",
+        "manifest": "pyproject.toml",
+        "raw": "accelerate"
+      },
+      {
+        "name": "transformers",
+        "scope": "optional:transformers",
+        "manifest": "pyproject.toml",
+        "raw": "transformers>=4.0.0,!=5.13.0"
+      },
+      {
+        "name": "smolagents",
+        "scope": "optional:transformers",
+        "manifest": "pyproject.toml",
+        "raw": "smolagents[torch]"
+      },
+      {
+        "name": "helium",
+        "scope": "optional:vision",
+        "manifest": "pyproject.toml",
+        "raw": "helium"
+      },
+      {
+        "name": "selenium",
+        "scope": "optional:vision",
+        "manifest": "pyproject.toml",
+        "raw": "selenium"
+      },
+      {
+        "name": "vllm",
+        "scope": "optional:vllm",
+        "manifest": "pyproject.toml",
+        "raw": "vllm>=0.10.2"
+      },
+      {
+        "name": "torch",
+        "scope": "optional:vllm",
+        "manifest": "pyproject.toml",
+        "raw": "torch"
+      },
+      {
+        "name": "smolagents",
+        "scope": "optional:all",
+        "manifest": "pyproject.toml",
+        "raw": "smolagents[audio,blaxel,docker,e2b,gradio,litellm,mcp,mlx-lm,modal,openai,telemetry,toolkit,transformers,vision,bedrock]"
+      },
+      {
+        "name": "ruff",
+        "scope": "optional:quality",
+        "manifest": "pyproject.toml",
+        "raw": "ruff>=0.9.0"
+      },
+      {
+        "name": "ipython",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "ipython>=8.31.0"
+      },
+      {
+        "name": "pandas",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "pandas>=2.2.3"
+      },
+      {
+        "name": "pytest",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "pytest>=8.1.0"
+      },
+      {
+        "name": "pytest-datadir",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "pytest-datadir"
+      },
+      {
+        "name": "pytest-timeout",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "pytest-timeout"
+      },
+      {
+        "name": "python-dotenv",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "python-dotenv>=1.0.1"
+      },
+      {
+        "name": "smolagents",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "smolagents[all]"
+      },
+      {
+        "name": "rank-bm25",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "rank-bm25"
+      },
+      {
+        "name": "wikipedia-api",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "Wikipedia-API>=0.8.1"
+      },
+      {
+        "name": "mlx",
+        "scope": "optional:test",
+        "manifest": "pyproject.toml",
+        "raw": "mlx[cpu]"
+      },
+      {
+        "name": "smolagents",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "smolagents[quality,test]"
+      },
+      {
+        "name": "sqlalchemy",
+        "scope": "optional:dev",
+        "manifest": "pyproject.toml",
+        "raw": "sqlalchemy"
+      },
+      {
+        "name": "setuptools",
+        "scope": "build",
+        "manifest": "pyproject.toml",
+        "raw": "setuptools"
+      }
+    ],
+    "declared_counts": {
+      "non-production": 41,
+      "runtime": 6,
+      "optional": 39,
+      "build": 1
+    },
+    "third_party_imported": [
+      {
+        "import_name": "IPython",
+        "distribution_guess": "ipython",
+        "declared_as": [
+          "ipython"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3,
+          "test": 3
+        }
+      },
+      {
+        "import_name": "PIL",
+        "distribution_guess": "pillow",
+        "declared_as": [
+          "pillow"
+        ],
+        "modules_importing": 18,
+        "production_modules_importing": 8,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1,
+          "source": 9,
+          "test": 15
+        }
+      },
+      {
+        "import_name": "accelerate",
+        "distribution_guess": "accelerate",
+        "declared_as": [
+          "accelerate"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "anyio",
+        "distribution_guess": "anyio",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 2
+        }
+      },
+      {
+        "import_name": "blaxel",
+        "distribution_guess": "blaxel",
+        "declared_as": [
+          "blaxel"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 12
+        }
+      },
+      {
+        "import_name": "boto3",
+        "distribution_guess": "boto3",
+        "declared_as": [
+          "boto3"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "bs4",
+        "distribution_guess": "beautifulsoup4",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "datasets",
+        "distribution_guess": "datasets",
+        "declared_as": [],
+        "modules_importing": 4,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 4
+        }
+      },
+      {
+        "import_name": "ddgs",
+        "distribution_guess": "ddgs",
+        "declared_as": [
+          "ddgs"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "docker",
+        "distribution_guess": "docker",
+        "declared_as": [
+          "docker"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "dotenv",
+        "distribution_guess": "python-dotenv",
+        "declared_as": [
+          "python-dotenv"
+        ],
+        "modules_importing": 8,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 4,
+          "source": 3,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "e2b_code_interpreter",
+        "distribution_guess": "e2b-code-interpreter",
+        "declared_as": [
+          "e2b-code-interpreter"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "gradio",
+        "distribution_guess": "gradio",
+        "declared_as": [
+          "gradio"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 7
+        }
+      },
+      {
+        "import_name": "gradio_client",
+        "distribution_guess": "gradio-client",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3
+        }
+      },
+      {
+        "import_name": "helium",
+        "distribution_guess": "helium",
+        "declared_as": [
+          "helium"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "httpx",
+        "distribution_guess": "httpx",
+        "declared_as": [
+          "requests"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 1
+        }
+      },
+      {
+        "import_name": "huggingface_hub",
+        "distribution_guess": "huggingface-hub",
+        "declared_as": [
+          "huggingface-hub"
+        ],
+        "modules_importing": 8,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 3,
+          "source": 3,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "jinja2",
+        "distribution_guess": "jinja2",
+        "declared_as": [
+          "jinja2"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "langchain",
+        "distribution_guess": "langchain",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 4
+        }
+      },
+      {
+        "import_name": "langchain_chroma",
+        "distribution_guess": "langchain-chroma",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "langchain_community",
+        "distribution_guess": "langchain-community",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "langchain_huggingface",
+        "distribution_guess": "langchain-huggingface",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "litellm",
+        "distribution_guess": "litellm",
+        "declared_as": [
+          "litellm"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2,
+          "test": 3
+        }
+      },
+      {
+        "import_name": "mammoth",
+        "distribution_guess": "mammoth",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "markdownify",
+        "distribution_guess": "markdownify",
+        "declared_as": [
+          "markdownify"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1,
+          "source": 1
+        }
+      },
+      {
+        "import_name": "mcp",
+        "distribution_guess": "mcp",
+        "declared_as": [
+          "mcp"
+        ],
+        "modules_importing": 4,
+        "production_modules_importing": 1,
+        "type_checking_only": true,
+        "sites_by_class": {
+          "auxiliary": 1,
+          "source": 1,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "mcpadapt",
+        "distribution_guess": "mcpadapt",
+        "declared_as": [
+          "mcpadapt"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5
+        }
+      },
+      {
+        "import_name": "mlx_lm",
+        "distribution_guess": "mlx-lm",
+        "declared_as": [
+          "mlx-lm"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "modal",
+        "distribution_guess": "modal",
+        "declared_as": [
+          "modal"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "numpy",
+        "distribution_guess": "numpy",
+        "declared_as": [
+          "numpy"
+        ],
+        "modules_importing": 7,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 6,
+          "test": 12
+        }
+      },
+      {
+        "import_name": "openai",
+        "distribution_guess": "openai",
+        "declared_as": [
+          "openai"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2,
+          "test": 5
+        }
+      },
+      {
+        "import_name": "openinference",
+        "distribution_guess": "openinference",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "opentelemetry",
+        "distribution_guess": "opentelemetry",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 5
+        }
+      },
+      {
+        "import_name": "pandas",
+        "distribution_guess": "pandas",
+        "declared_as": [
+          "pandas"
+        ],
+        "modules_importing": 4,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 3,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "pathvalidate",
+        "distribution_guess": "pathvalidate",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "pdfminer",
+        "distribution_guess": "pdfminer",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 2
+        }
+      },
+      {
+        "import_name": "phoenix",
+        "distribution_guess": "phoenix",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "pptx",
+        "distribution_guess": "python-pptx",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "puremagic",
+        "distribution_guess": "puremagic",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "pydub",
+        "distribution_guess": "pydub",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "pytest",
+        "distribution_guess": "pytest",
+        "declared_as": [
+          "pytest"
+        ],
+        "modules_importing": 22,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 22
+        }
+      },
+      {
+        "import_name": "requests",
+        "distribution_guess": "requests",
+        "declared_as": [
+          "requests"
+        ],
+        "modules_importing": 8,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 8,
+          "source": 10
+        }
+      },
+      {
+        "import_name": "rich",
+        "distribution_guess": "rich",
+        "declared_as": [
+          "rich"
+        ],
+        "modules_importing": 6,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 19,
+          "test": 3
+        }
+      },
+      {
+        "import_name": "selenium",
+        "distribution_guess": "selenium",
+        "declared_as": [
+          "selenium"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3
+        }
+      },
+      {
+        "import_name": "serpapi",
+        "distribution_guess": "serpapi",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "soundfile",
+        "distribution_guess": "soundfile",
+        "declared_as": [
+          "soundfile"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "speech_recognition",
+        "distribution_guess": "speech-recognition",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "sqlalchemy",
+        "distribution_guess": "sqlalchemy",
+        "declared_as": [
+          "sqlalchemy"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 1
+        }
+      },
+      {
+        "import_name": "starlette",
+        "distribution_guess": "starlette",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 7
+        }
+      },
+      {
+        "import_name": "torch",
+        "distribution_guess": "torch",
+        "declared_as": [
+          "torch"
+        ],
+        "modules_importing": 6,
+        "production_modules_importing": 4,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 9,
+          "test": 4
+        }
+      },
+      {
+        "import_name": "tqdm",
+        "distribution_guess": "tqdm",
+        "declared_as": [],
+        "modules_importing": 3,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 3
+        }
+      },
+      {
+        "import_name": "transformers",
+        "distribution_guess": "transformers",
+        "declared_as": [
+          "transformers"
+        ],
+        "modules_importing": 7,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 2,
+          "source": 7,
+          "test": 3
+        }
+      },
+      {
+        "import_name": "vllm",
+        "distribution_guess": "vllm",
+        "declared_as": [
+          "vllm"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 4
+        }
+      },
+      {
+        "import_name": "websocket",
+        "distribution_guess": "websocket",
+        "declared_as": [
+          "websocket-client"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3
+        }
+      },
+      {
+        "import_name": "wikipediaapi",
+        "distribution_guess": "wikipediaapi",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "yaml",
+        "distribution_guess": "pyyaml",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "youtube_transcript_api",
+        "distribution_guess": "youtube-transcript-api",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "auxiliary": 2
+        }
+      }
+    ],
+    "stdlib_imported": {
+      "os": 29,
+      "json": 20,
+      "typing": 20,
+      "unittest": 17,
+      "textwrap": 15,
+      "pathlib": 14,
+      "re": 14,
+      "time": 13,
+      "inspect": 13,
+      "dataclasses": 12,
+      "datetime": 11,
+      "warnings": 10,
+      "tempfile": 9,
+      "io": 9,
+      "threading": 8,
+      "uuid": 8,
+      "types": 8,
+      "ast": 8,
+      "base64": 7,
+      "logging": 7,
+      "subprocess": 6,
+      "sys": 6,
+      "collections": 6,
+      "builtins": 6,
+      "argparse": 5,
+      "concurrent": 5,
+      "shutil": 5,
+      "importlib": 5,
+      "contextlib": 5,
+      "copy": 4,
+      "mimetypes": 4,
+      "pickle": 4,
+      "decimal": 4,
+      "abc": 3,
+      "functools": 3,
+      "html": 2,
+      "traceback": 2,
+      "urllib": 2,
+      "math": 2,
+      "__future__": 2,
+      "enum": 2,
+      "string": 1,
+      "zipfile": 1,
+      "contextvars": 1,
+      "xml": 1,
+      "difflib": 1,
+      "gc": 1,
+      "secrets": 1,
+      "shlex": 1,
+      "itertools": 1,
+      "keyword": 1,
+      "random": 1
+    },
+    "imported_not_declared": [
+      "gradio_client",
+      "wikipediaapi",
+      "yaml"
+    ],
+    "declared_not_imported": []
+  },
+  "module_graph": {
+    "production_modules": 19,
+    "test_modules": 29,
+    "edges": 59,
+    "fan_in": {
+      "n": 19,
+      "median": 3.0,
+      "p90": 5.4,
+      "p95": 7.4,
+      "max": 11
+    },
+    "fan_out": {
+      "n": 19,
+      "median": 2.0,
+      "p90": 6.6,
+      "p95": 9.5,
+      "max": 14
+    },
+    "module_code_lines": {
+      "n": 19,
+      "median": 328.0,
+      "p90": 1522.0,
+      "p95": 1594.1,
+      "max": 2027
+    },
+    "cycles": [
+      [
+        "smolagents",
+        "smolagents.cli"
+      ]
+    ],
+    "import_time_cycles": [
+      [
+        "smolagents",
+        "smolagents.cli"
+      ]
+    ],
+    "hubs": [
+      {
+        "module": "smolagents.utils",
+        "fan_in": 11
+      }
+    ],
+    "top_fan_out": [
+      {
+        "module": "smolagents",
+        "fan_out": 14
+      },
+      {
+        "module": "smolagents.agents",
+        "fan_out": 9
+      },
+      {
+        "module": "smolagents.remote_executors",
+        "fan_out": 6
+      },
+      {
+        "module": "smolagents.gradio_ui",
+        "fan_out": 5
+      },
+      {
+        "module": "smolagents.tools",
+        "fan_out": 4
+      },
+      {
+        "module": "smolagents.default_tools",
+        "fan_out": 3
+      },
+      {
+        "module": "smolagents.memory",
+        "fan_out": 3
+      },
+      {
+        "module": "smolagents.models",
+        "fan_out": 3
+      },
+      {
+        "module": "smolagents.vision_web_browser",
+        "fan_out": 3
+      },
+      {
+        "module": "smolagents.cli",
+        "fan_out": 2
+      }
+    ],
+    "orphans": [],
+    "reachable_from_entrypoints": 19
+  },
+  "components": {
+    "method": {
+      "rule": "directory",
+      "depth": 2,
+      "main_package": "smolagents",
+      "main_package_share": 1.0,
+      "min_file_share_for_own_component": 0.0,
+      "split_dominant": [],
+      "synthetic_buckets": [
+        "smolagents (root modules)"
+      ]
+    },
+    "items": [
+      {
+        "name": "smolagents.models",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/models.py"
+        ],
+        "modules": 1,
+        "code_lines": 2027,
+        "depends_on": {
+          "smolagents.monitoring": 1,
+          "smolagents.tools": 1,
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1,
+          "smolagents.gradio_ui": 1,
+          "smolagents.memory": 1
+        },
+        "dependency_depth": 3,
+        "third_party": {
+          "transformers": 4,
+          "vllm": 4,
+          "torch": 2,
+          "litellm": 2,
+          "openai": 2,
+          "huggingface_hub": 1,
+          "mlx_lm": 1,
+          "boto3": 1
+        },
+        "signals": [
+          "aws-model-inference",
+          "litellm",
+          "openai",
+          "torch",
+          "transformers",
+          "vllm"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 7,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0084"
+      },
+      {
+        "name": "smolagents.agents",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/agents.py"
+        ],
+        "modules": 1,
+        "code_lines": 1546,
+        "depends_on": {
+          "smolagents.agent_types": 1,
+          "smolagents.default_tools": 1,
+          "smolagents.local_python_executor": 1,
+          "smolagents.memory": 1,
+          "smolagents.models": 1,
+          "smolagents.monitoring": 1,
+          "smolagents.remote_executors": 1,
+          "smolagents.tools": 1,
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.gradio_ui": 1,
+          "smolagents.vision_web_browser": 1
+        },
+        "dependency_depth": 6,
+        "third_party": {
+          "rich": 6,
+          "huggingface_hub": 1,
+          "PIL": 1,
+          "yaml": 1,
+          "jinja2": 1
+        },
+        "signals": [
+          "filesystem"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 4,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0085"
+      },
+      {
+        "name": "smolagents.local_python_executor",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/local_python_executor.py"
+        ],
+        "modules": 1,
+        "code_lines": 1516,
+        "depends_on": {
+          "smolagents.tools": 1,
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1,
+          "smolagents.default_tools": 1,
+          "smolagents.remote_executors": 1
+        },
+        "dependency_depth": 3,
+        "third_party": {},
+        "signals": [
+          "dynamic-import"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 4,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0086"
+      },
+      {
+        "name": "smolagents.tools",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/tools.py"
+        ],
+        "modules": 1,
+        "code_lines": 1176,
+        "depends_on": {
+          "smolagents._function_type_hints_utils": 1,
+          "smolagents.agent_types": 1,
+          "smolagents.tool_validation": 1,
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1,
+          "smolagents.default_tools": 1,
+          "smolagents.local_python_executor": 1,
+          "smolagents.mcp_client": 1,
+          "smolagents.models": 1,
+          "smolagents.remote_executors": 1
+        },
+        "dependency_depth": 2,
+        "third_party": {
+          "gradio_client": 3,
+          "transformers": 2,
+          "torch": 2,
+          "mcpadapt": 2,
+          "accelerate": 2,
+          "huggingface_hub": 1,
+          "PIL": 1,
+          "mcp": 1
+        },
+        "signals": [
+          "dynamic-code",
+          "filesystem",
+          "mcp",
+          "torch",
+          "transformers"
+        ],
+        "entrypoints": [
+          "ui"
+        ],
+        "imported_by_tests": 6,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0087"
+      },
+      {
+        "name": "smolagents.remote_executors",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/remote_executors.py"
+        ],
+        "modules": 1,
+        "code_lines": 833,
+        "depends_on": {
+          "smolagents.default_tools": 1,
+          "smolagents.local_python_executor": 1,
+          "smolagents.monitoring": 1,
+          "smolagents.serialization": 1,
+          "smolagents.tools": 1,
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1
+        },
+        "dependency_depth": 5,
+        "third_party": {
+          "blaxel": 12,
+          "websocket": 3,
+          "requests": 2,
+          "PIL": 2,
+          "dotenv": 1,
+          "numpy": 1,
+          "e2b_code_interpreter": 1,
+          "docker": 1
+        },
+        "signals": [
+          "http-client",
+          "pickle",
+          "websocket"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 1,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0088"
+      },
+      {
+        "name": "smolagents.default_tools",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/default_tools.py"
+        ],
+        "modules": 1,
+        "code_lines": 564,
+        "depends_on": {
+          "smolagents.agent_types": 1,
+          "smolagents.local_python_executor": 1,
+          "smolagents.tools": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1,
+          "smolagents.cli": 1,
+          "smolagents.remote_executors": 1
+        },
+        "dependency_depth": 4,
+        "third_party": {
+          "requests": 7,
+          "markdownify": 1,
+          "transformers": 1,
+          "ddgs": 1,
+          "wikipediaapi": 1
+        },
+        "signals": [
+          "http-client",
+          "transformers"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 7,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0089"
+      },
+      {
+        "name": "smolagents.utils",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/utils.py"
+        ],
+        "modules": 1,
+        "code_lines": 442,
+        "depends_on": {},
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agent_types": 1,
+          "smolagents.agents": 1,
+          "smolagents.gradio_ui": 1,
+          "smolagents.local_python_executor": 1,
+          "smolagents.memory": 1,
+          "smolagents.models": 1,
+          "smolagents.monitoring": 1,
+          "smolagents.remote_executors": 1,
+          "smolagents.tool_validation": 1,
+          "smolagents.tools": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "IPython": 1,
+          "jinja2": 1
+        },
+        "signals": [
+          "filesystem"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 3,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0090"
+      },
+      {
+        "name": "smolagents.serialization",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/serialization.py"
+        ],
+        "modules": 1,
+        "code_lines": 388,
+        "depends_on": {},
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.remote_executors": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "PIL": 1,
+          "numpy": 1
+        },
+        "signals": [
+          "dynamic-import",
+          "pickle"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0091"
+      },
+      {
+        "name": "smolagents.gradio_ui",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/gradio_ui.py"
+        ],
+        "modules": 1,
+        "code_lines": 358,
+        "depends_on": {
+          "smolagents.agent_types": 1,
+          "smolagents.agents": 1,
+          "smolagents.memory": 1,
+          "smolagents.models": 1,
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1
+        },
+        "dependency_depth": 7,
+        "third_party": {
+          "gradio": 6
+        },
+        "signals": [
+          "filesystem"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 1,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0092"
+      },
+      {
+        "name": "smolagents._function_type_hints_utils",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/_function_type_hints_utils.py"
+        ],
+        "modules": 1,
+        "code_lines": 328,
+        "depends_on": {},
+        "depended_on_by": {
+          "smolagents.tools": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "PIL": 1,
+          "torch": 1
+        },
+        "signals": [
+          "torch"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 1,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0093"
+      },
+      {
+        "name": "smolagents.memory",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/memory.py"
+        ],
+        "modules": 1,
+        "code_lines": 257,
+        "depends_on": {
+          "smolagents.models": 1,
+          "smolagents.monitoring": 1,
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1,
+          "smolagents.gradio_ui": 1
+        },
+        "dependency_depth": 4,
+        "third_party": {
+          "PIL": 1
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 5,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0094"
+      },
+      {
+        "name": "smolagents.cli",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/cli.py"
+        ],
+        "modules": 1,
+        "code_lines": 231,
+        "depends_on": {
+          "smolagents (root modules)": 1,
+          "smolagents.default_tools": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.__main__": 1,
+          "smolagents.vision_web_browser": 1
+        },
+        "dependency_depth": 8,
+        "third_party": {
+          "rich": 5,
+          "dotenv": 1
+        },
+        "signals": [],
+        "entrypoints": [
+          "cli",
+          "script"
+        ],
+        "imported_by_tests": 1,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0095"
+      },
+      {
+        "name": "smolagents.tool_validation",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/tool_validation.py"
+        ],
+        "modules": 1,
+        "code_lines": 222,
+        "depends_on": {
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents.tools": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {},
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 1,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0096"
+      },
+      {
+        "name": "smolagents.monitoring",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/monitoring.py"
+        ],
+        "modules": 1,
+        "code_lines": 210,
+        "depends_on": {
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1,
+          "smolagents.memory": 1,
+          "smolagents.models": 1,
+          "smolagents.remote_executors": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "rich": 8
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 8,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0097"
+      },
+      {
+        "name": "smolagents.agent_types",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/agent_types.py"
+        ],
+        "modules": 1,
+        "code_lines": 204,
+        "depends_on": {
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1,
+          "smolagents.default_tools": 1,
+          "smolagents.gradio_ui": 1,
+          "smolagents.tools": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "torch": 4,
+          "numpy": 4,
+          "IPython": 2,
+          "soundfile": 2,
+          "requests": 1,
+          "PIL": 1
+        },
+        "signals": [
+          "filesystem",
+          "http-client",
+          "torch"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 6,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0098"
+      },
+      {
+        "name": "smolagents.vision_web_browser",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/vision_web_browser.py"
+        ],
+        "modules": 1,
+        "code_lines": 199,
+        "depends_on": {
+          "smolagents (root modules)": 1,
+          "smolagents.agents": 1,
+          "smolagents.cli": 1
+        },
+        "depended_on_by": {},
+        "dependency_depth": 9,
+        "third_party": {
+          "selenium": 3,
+          "dotenv": 1,
+          "PIL": 1,
+          "helium": 1
+        },
+        "signals": [
+          "browser-automation"
+        ],
+        "entrypoints": [
+          "cli",
+          "script"
+        ],
+        "imported_by_tests": 2,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0099"
+      },
+      {
+        "name": "smolagents.mcp_client",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/mcp_client.py"
+        ],
+        "modules": 1,
+        "code_lines": 118,
+        "depends_on": {
+          "smolagents.tools": 1
+        },
+        "depended_on_by": {
+          "smolagents (root modules)": 1
+        },
+        "dependency_depth": 3,
+        "third_party": {
+          "mcpadapt": 3
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 1,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0100"
+      },
+      {
+        "name": "smolagents (root modules)",
+        "synthetic": true,
+        "paths": [
+          "src/smolagents/__init__.py"
+        ],
+        "modules": 1,
+        "code_lines": 15,
+        "depends_on": {
+          "smolagents.agent_types": 1,
+          "smolagents.agents": 1,
+          "smolagents.cli": 1,
+          "smolagents.default_tools": 1,
+          "smolagents.gradio_ui": 1,
+          "smolagents.local_python_executor": 1,
+          "smolagents.mcp_client": 1,
+          "smolagents.memory": 1,
+          "smolagents.models": 1,
+          "smolagents.monitoring": 1,
+          "smolagents.remote_executors": 1,
+          "smolagents.serialization": 1,
+          "smolagents.tools": 1,
+          "smolagents.utils": 1
+        },
+        "depended_on_by": {
+          "smolagents.cli": 1,
+          "smolagents.vision_web_browser": 1
+        },
+        "dependency_depth": 8,
+        "third_party": {},
+        "signals": [],
+        "entrypoints": [
+          "library-api"
+        ],
+        "imported_by_tests": 7,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0101"
+      },
+      {
+        "name": "smolagents.__main__",
+        "synthetic": false,
+        "paths": [
+          "src/smolagents/__main__.py"
+        ],
+        "modules": 1,
+        "code_lines": 2,
+        "depends_on": {
+          "smolagents.cli": 1
+        },
+        "depended_on_by": {},
+        "dependency_depth": 9,
+        "third_party": {},
+        "signals": [],
+        "entrypoints": [
+          "cli"
+        ],
+        "imported_by_tests": 0,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0102"
+      }
+    ],
+    "cycles": [
+      [
+        "smolagents (root modules)",
+        "smolagents.cli"
+      ]
+    ],
+    "import_time_cycles": [
+      [
+        "smolagents (root modules)",
+        "smolagents.cli"
+      ]
+    ]
+  },
+  "signals": [
+    {
+      "signature": "aws-model-inference",
+      "library": "boto3 (Bedrock / SageMaker)",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "smolagents.models"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0059"
+    },
+    {
+      "signature": "litellm",
+      "library": "litellm",
+      "category": "ai",
+      "subcategory": "llm-gateway",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 2,
+      "production_call_sites": 1,
+      "test_sites": 15,
+      "production_modules": [
+        "smolagents.models"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0060"
+    },
+    {
+      "signature": "openai",
+      "library": "openai",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 2,
+      "production_call_sites": 2,
+      "test_sites": 11,
+      "production_modules": [
+        "smolagents.models"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0058"
+    },
+    {
+      "signature": "torch",
+      "library": "pytorch",
+      "category": "ai",
+      "subcategory": "tensor-framework",
+      "primitive": "tensor-computation-autodiff",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 9,
+      "production_call_sites": 7,
+      "test_sites": 13,
+      "production_modules": [
+        "smolagents._function_type_hints_utils",
+        "smolagents.agent_types",
+        "smolagents.models",
+        "smolagents.tools"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0065"
+    },
+    {
+      "signature": "transformers",
+      "library": "transformers",
+      "category": "ai",
+      "subcategory": "model-library",
+      "primitive": "neural-network-inference",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 7,
+      "production_call_sites": 10,
+      "test_sites": 4,
+      "production_modules": [
+        "smolagents.default_tools",
+        "smolagents.models",
+        "smolagents.tools"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {
+        "tokenization": 1,
+        "causal-language-model": 1
+      },
+      "evidence_id": "EV-0062"
+    },
+    {
+      "signature": "vllm",
+      "library": "vllm",
+      "category": "ai",
+      "subcategory": "local-model-runtime",
+      "primitive": "local-llm-inference",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 4,
+      "production_call_sites": 5,
+      "test_sites": 0,
+      "production_modules": [
+        "smolagents.models"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0061"
+    },
+    {
+      "signature": "mcp",
+      "library": "mcp",
+      "category": "ai",
+      "subcategory": "agent-tool-protocol",
+      "primitive": "tool-calling-protocol",
+      "usage_level": "IMPORTED",
+      "declared": true,
+      "production_import_sites": 1,
+      "production_call_sites": 0,
+      "test_sites": 9,
+      "production_modules": [
+        "smolagents.tools"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0067"
+    },
+    {
+      "signature": "langchain",
+      "library": "langchain",
+      "category": "ai",
+      "subcategory": "llm-orchestration-framework",
+      "primitive": "llm-orchestration",
+      "usage_level": "NON_PRODUCTION_ONLY",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 0,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0066"
+    },
+    {
+      "signature": "rank-bm25",
+      "library": "rank-bm25",
+      "category": "algorithm",
+      "subcategory": "lexical-retrieval",
+      "primitive": "bm25-ranking",
+      "usage_level": "DECLARED",
+      "declared": true,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 0,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0068"
+    },
+    {
+      "signature": "browser-automation",
+      "library": "playwright / selenium",
+      "category": "boundary",
+      "subcategory": "browser-automation",
+      "primitive": "browser-automation",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 3,
+      "production_call_sites": 2,
+      "test_sites": 0,
+      "production_modules": [
+        "smolagents.vision_web_browser"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0079"
+    },
+    {
+      "signature": "dynamic-code",
+      "library": "builtins",
+      "category": "boundary",
+      "subcategory": "dynamic-code",
+      "primitive": "dynamic-code-execution",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 1,
+      "test_sites": 6,
+      "production_modules": [
+        "smolagents.tools"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0076"
+    },
+    {
+      "signature": "dynamic-import",
+      "library": "importlib",
+      "category": "boundary",
+      "subcategory": "dynamic-import",
+      "primitive": "dynamic-import",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 3,
+      "test_sites": 6,
+      "production_modules": [
+        "smolagents.local_python_executor",
+        "smolagents.serialization"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0077"
+    },
+    {
+      "signature": "filesystem",
+      "library": "builtins / shutil",
+      "category": "boundary",
+      "subcategory": "filesystem",
+      "primitive": "filesystem-io",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 4,
+      "production_call_sites": 11,
+      "test_sites": 24,
+      "production_modules": [
+        "smolagents.agent_types",
+        "smolagents.agents",
+        "smolagents.gradio_ui",
+        "smolagents.tools",
+        "smolagents.utils"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0078"
+    },
+    {
+      "signature": "http-client",
+      "library": "requests / httpx / aiohttp / urllib",
+      "category": "boundary",
+      "subcategory": "http-client",
+      "primitive": "outbound-http",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 8,
+      "production_call_sites": 10,
+      "test_sites": 3,
+      "production_modules": [
+        "smolagents.agent_types",
+        "smolagents.default_tools",
+        "smolagents.remote_executors"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0072"
+    },
+    {
+      "signature": "websocket",
+      "library": "websockets",
+      "category": "boundary",
+      "subcategory": "websocket",
+      "primitive": "bidirectional-stream",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 3,
+      "production_call_sites": 3,
+      "test_sites": 0,
+      "production_modules": [
+        "smolagents.remote_executors"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0074"
+    },
+    {
+      "signature": "http-server",
+      "library": "web frameworks",
+      "category": "boundary",
+      "subcategory": "http-server",
+      "primitive": "inbound-http",
+      "usage_level": "NON_PRODUCTION_ONLY",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 0,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0073"
+    },
+    {
+      "signature": "subprocess",
+      "library": "subprocess / os",
+      "category": "boundary",
+      "subcategory": "shell",
+      "primitive": "subprocess-execution",
+      "usage_level": "NON_PRODUCTION_ONLY",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 13,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0075"
+    },
+    {
+      "signature": "pickle",
+      "library": "pickle (stdlib)",
+      "category": "storage",
+      "subcategory": "serialization",
+      "primitive": "object-serialization",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 3,
+      "production_call_sites": 5,
+      "test_sites": 6,
+      "production_modules": [
+        "smolagents.remote_executors",
+        "smolagents.serialization"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0071"
+    },
+    {
+      "signature": "pandas-io",
+      "library": "pandas",
+      "category": "storage",
+      "subcategory": "tabular-data",
+      "primitive": "dataframe",
+      "usage_level": "DECLARED",
+      "declared": true,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 72,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0070"
+    },
+    {
+      "signature": "sqlalchemy",
+      "library": "sqlalchemy",
+      "category": "storage",
+      "subcategory": "orm",
+      "primitive": "relational-store",
+      "usage_level": "DECLARED",
+      "declared": true,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 0,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0069"
+    }
+  ],
+  "ai": {
+    "status": "AI_PRESENT",
+    "classification": "DEFERRED_TO_INFERENCE",
+    "classification_options": [
+      "AI_CORE",
+      "AI_SUPPORTING",
+      "NO_AI_FOUND",
+      "UNKNOWN"
+    ],
+    "components": [
+      {
+        "signature": "openai",
+        "library": "openai",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0058"
+      },
+      {
+        "signature": "aws-model-inference",
+        "library": "boto3 (Bedrock / SageMaker)",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0059"
+      },
+      {
+        "signature": "litellm",
+        "library": "litellm",
+        "subcategory": "llm-gateway",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0060"
+      },
+      {
+        "signature": "vllm",
+        "library": "vllm",
+        "subcategory": "local-model-runtime",
+        "primitive": "local-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0061"
+      },
+      {
+        "signature": "transformers",
+        "library": "transformers",
+        "subcategory": "model-library",
+        "primitive": "neural-network-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0062"
+      },
+      {
+        "signature": "torch",
+        "library": "pytorch",
+        "subcategory": "tensor-framework",
+        "primitive": "tensor-computation-autodiff",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0065"
+      },
+      {
+        "signature": "langchain",
+        "library": "langchain",
+        "subcategory": "llm-orchestration-framework",
+        "primitive": "llm-orchestration",
+        "usage_level": "NON_PRODUCTION_ONLY",
+        "evidence_id": "EV-0066"
+      },
+      {
+        "signature": "mcp",
+        "library": "mcp",
+        "subcategory": "agent-tool-protocol",
+        "primitive": "tool-calling-protocol",
+        "usage_level": "IMPORTED",
+        "evidence_id": "EV-0067"
+      }
+    ],
+    "note": "Signature database is finite: NO_AI_SIGNATURE_FOUND is not proof of absence."
+  },
+  "config": {
+    "env_vars": [
+      "EXA_API_KEY",
+      "FIREWORKS_API_KEY",
+      "HF_API_KEY",
+      "HF_TOKEN",
+      "NVIDIA_API_KEY"
+    ]
+  },
+  "complexity": {
+    "status": "measured",
+    "tool": "lizard 1.26.2",
+    "scope": "production Python modules",
+    "functions": 474,
+    "cyclomatic": {
+      "n": 474,
+      "median": 3.0,
+      "p90": 10.0,
+      "p95": 15.0,
+      "max": 58
+    },
+    "nloc": {
+      "n": 474,
+      "median": 10.0,
+      "p90": 39.0,
+      "p95": 55.0,
+      "max": 115
+    },
+    "functions_cc_gt_10": 47,
+    "functions_cc_gt_20": 9,
+    "hotspots": [
+      {
+        "module": "smolagents.local_python_executor",
+        "component": "smolagents.local_python_executor",
+        "file": "src/smolagents/local_python_executor.py",
+        "function": "evaluate_ast",
+        "line": 1480,
+        "cc": 58,
+        "nloc": 115,
+        "params": 5
+      },
+      {
+        "module": "smolagents.serialization",
+        "component": "smolagents.serialization",
+        "file": "src/smolagents/serialization.py",
+        "function": "to_json_safe",
+        "line": 76,
+        "cc": 43,
+        "nloc": 60,
+        "params": 1
+      },
+      {
+        "module": "smolagents.local_python_executor",
+        "component": "smolagents.local_python_executor",
+        "file": "src/smolagents/local_python_executor.py",
+        "function": "evaluate_call",
+        "line": 888,
+        "cc": 34,
+        "nloc": 87,
+        "params": 5
+      },
+      {
+        "module": "smolagents.remote_executors",
+        "component": "smolagents.remote_executors",
+        "file": "src/smolagents/remote_executors.py",
+        "function": "_patch_final_answer_with_exception.forward._to_json_safe",
+        "line": 182,
+        "cc": 31,
+        "nloc": 63,
+        "params": 1
+      },
+      {
+        "module": "smolagents.utils",
+        "component": "smolagents.utils",
+        "file": "src/smolagents/utils.py",
+        "function": "instance_to_source",
+        "line": 287,
+        "cc": 30,
+        "nloc": 63,
+        "params": 2
+      },
+      {
+        "module": "smolagents.serialization",
+        "component": "smolagents.serialization",
+        "file": "src/smolagents/serialization.py",
+        "function": "from_json_safe",
+        "line": 174,
+        "cc": 28,
+        "nloc": 57,
+        "params": 1
+      },
+      {
+        "module": "smolagents.tools",
+        "component": "smolagents.tools",
+        "file": "src/smolagents/tools.py",
+        "function": "validate_arguments",
+        "line": 149,
+        "cc": 25,
+        "nloc": 70,
+        "params": 1
+      },
+      {
+        "module": "smolagents.local_python_executor",
+        "component": "smolagents.local_python_executor",
+        "file": "src/smolagents/local_python_executor.py",
+        "function": "evaluate_class_def",
+        "line": 575,
+        "cc": 24,
+        "nloc": 64,
+        "params": 5
+      },
+      {
+        "module": "smolagents.agents",
+        "component": "smolagents.agents",
+        "file": "src/smolagents/agents.py",
+        "function": "_step_stream",
+        "line": 1643,
+        "cc": 21,
+        "nloc": 108,
+        "params": 2
+      },
+      {
+        "module": "smolagents._function_type_hints_utils",
+        "component": "smolagents._function_type_hints_utils",
+        "file": "src/smolagents/_function_type_hints_utils.py",
+        "function": "_parse_type_hint",
+        "line": 326,
+        "cc": 19,
+        "nloc": 47,
+        "params": 1
+      }
+    ]
+  },
+  "duplication": {
+    "status": "not_implemented"
+  },
+  "toolchain": [
+    {
+      "tool": "ruff",
+      "version": "ruff 0.17.8",
+      "tier": 1,
+      "question": "correctness",
+      "command": [
+        "ruff",
+        "check",
+        "--isolated",
+        "--select",
+        "F,E9,B,PLE",
+        "--output-format",
+        "sarif",
+        "--exit-zero",
+        "--no-cache",
+        "src/smolagents/__init__.py",
+        "src/smolagents/__main__.py",
+        "src/smolagents/_function_type_hints_utils.py",
+        "src/smolagents/agent_types.py",
+        "src/smolagents/agents.py",
+        "src/smolagents/cli.py",
+        "src/smolagents/default_tools.py",
+        "src/smolagents/gradio_ui.py",
+        "src/smolagents/local_python_executor.py",
+        "src/smolagents/mcp_client.py",
+        "src/smolagents/memory.py",
+        "src/smolagents/models.py",
+        "src/smolagents/monitoring.py",
+        "src/smolagents/remote_executors.py",
+        "src/smolagents/serialization.py",
+        "src/smolagents/tool_validation.py",
+        "src/smolagents/tools.py",
+        "src/smolagents/utils.py",
+        "src/smolagents/vision_web_browser.py"
+      ],
+      "status": "ok",
+      "exit_code": 0,
+      "duration_s": 0.01,
+      "note": null,
+      "findings": 59
+    },
+    {
+      "tool": "vulture",
+      "version": "vulture 2.16",
+      "tier": 1,
+      "question": "dead-code",
+      "command": [
+        "vulture",
+        "--min-confidence",
+        "60",
+        "src/smolagents/__init__.py",
+        "src/smolagents/__main__.py",
+        "src/smolagents/_function_type_hints_utils.py",
+        "src/smolagents/agent_types.py",
+        "src/smolagents/agents.py",
+        "src/smolagents/cli.py",
+        "src/smolagents/default_tools.py",
+        "src/smolagents/gradio_ui.py",
+        "src/smolagents/local_python_executor.py",
+        "src/smolagents/mcp_client.py",
+        "src/smolagents/memory.py",
+        "src/smolagents/models.py",
+        "src/smolagents/monitoring.py",
+        "src/smolagents/remote_executors.py",
+        "src/smolagents/serialization.py",
+        "src/smolagents/tool_validation.py",
+        "src/smolagents/tools.py",
+        "src/smolagents/utils.py",
+        "src/smolagents/vision_web_browser.py"
+      ],
+      "status": "ok",
+      "exit_code": 3,
+      "duration_s": 0.28,
+      "note": null,
+      "findings": 58
+    },
+    {
+      "tool": "bandit",
+      "version": "bandit 1.9.4",
+      "tier": 1,
+      "question": "security",
+      "command": [
+        "bandit",
+        "-r",
+        "src/smolagents/__init__.py",
+        "src/smolagents/__main__.py",
+        "src/smolagents/_function_type_hints_utils.py",
+        "src/smolagents/agent_types.py",
+        "src/smolagents/agents.py",
+        "src/smolagents/cli.py",
+        "src/smolagents/default_tools.py",
+        "src/smolagents/gradio_ui.py",
+        "src/smolagents/local_python_executor.py",
+        "src/smolagents/mcp_client.py",
+        "src/smolagents/memory.py",
+        "src/smolagents/models.py",
+        "src/smolagents/monitoring.py",
+        "src/smolagents/remote_executors.py",
+        "src/smolagents/serialization.py",
+        "src/smolagents/tool_validation.py",
+        "src/smolagents/tools.py",
+        "src/smolagents/utils.py",
+        "src/smolagents/vision_web_browser.py",
+        "-f",
+        "json",
+        "-q"
+      ],
+      "status": "ok",
+      "exit_code": 1,
+      "duration_s": 0.98,
+      "note": null,
+      "findings": 45
+    }
+  ],
+  "dynamic": {
+    "status": "not_run",
+    "reason": "tier < 2"
+  },
+  "fusion": {
+    "rules": {
+      "dead_code": {
+        "status": "ok",
+        "verdicts": {
+          "unverified": 30,
+          "not-a-callable (imports/variables: name-binding only)": 28
+        },
+        "run_data": false
+      },
+      "reachability": {
+        "status": "not_run"
+      },
+      "coupling": {
+        "status": "not_run"
+      },
+      "dependencies": {
+        "status": "not_run"
+      },
+      "security": {
+        "status": "ok",
+        "rules": [
+          {
+            "rule": "B701",
+            "name": "jinja2_autoescape_false",
+            "severity": "high",
+            "count": 1,
+            "status": "SUPPORTED",
+            "evidence_id": "EV-0157"
+          },
+          {
+            "rule": "B113",
+            "name": "request_without_timeout",
+            "severity": "medium",
+            "count": 8,
+            "status": "INFERRED",
+            "evidence_id": "EV-0158"
+          },
+          {
+            "rule": "B615",
+            "name": "huggingface_unsafe_download",
+            "severity": "medium",
+            "count": 5,
+            "status": "INFERRED",
+            "evidence_id": "EV-0159"
+          },
+          {
+            "rule": "B301",
+            "name": "blacklist",
+            "severity": "medium",
+            "count": 3,
+            "status": "INFERRED",
+            "evidence_id": "EV-0160"
+          },
+          {
+            "rule": "B314",
+            "name": "blacklist",
+            "severity": "medium",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0161"
+          },
+          {
+            "rule": "B102",
+            "name": "exec_used",
+            "severity": "medium",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0162"
+          },
+          {
+            "rule": "B101",
+            "name": "assert_used",
+            "severity": "low",
+            "count": 20,
+            "status": "INFERRED",
+            "evidence_id": "EV-0163"
+          },
+          {
+            "rule": "B403",
+            "name": "blacklist",
+            "severity": "low",
+            "count": 3,
+            "status": "INFERRED",
+            "evidence_id": "EV-0164"
+          },
+          {
+            "rule": "B405",
+            "name": "blacklist",
+            "severity": "low",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0165"
+          },
+          {
+            "rule": "B110",
+            "name": "try_except_pass",
+            "severity": "low",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0166"
+          },
+          {
+            "rule": "B311",
+            "name": "blacklist",
+            "severity": "low",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0167"
+          }
+        ]
+      },
+      "tests_types": {
+        "status": "not_run"
+      }
+    },
+    "claims": [
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "_ipython_display_: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0132"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "_ipython_display_: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0133"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "interrupt: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0134"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "extract_action: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0135"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "visualize: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0136"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "push_to_hub: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0137"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "handle_starttag: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0138"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "handle_endtag: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0139"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "handle_data: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0140"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "upload_file: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0141"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_iterable: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0142"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_tools: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0143"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_succinct_steps: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0144"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "return_full_code: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0145"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "model_dump_json: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0146"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_total_token_counts: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0147"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "delete: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0148"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "delete: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0149"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "_strip_ansi_colors: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0150"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "delete: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0151"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "_extract_method_body: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0152"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "get_safe_serializer_code: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0153"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "visit_AnnAssign: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0154"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "to_code_prompt: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0155"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "to_tool_calling_prompt: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0156"
+      }
+    ],
+    "principles": "1. A tool finding is a fact about the tool's output, not about the code.\n2. Agreement only counts when methods are independent. ruff F401 and vulture's unused-import\n   check are both name-binding analyses: their agreement is one method, not two.\n3. Static analysis says what MAY happen; a run says what DID happen. One observed execution\n   refutes \"never used\"; absence of execution in one run is only weak support for it.\n4. Every dynamic claim names its run; a failed or partial run is never read as \"nothing ran\"."
+  },
+  "tests": {
+    "test_modules": 29,
+    "test_functions": 566,
+    "test_code_lines": 11525,
+    "production_code_lines": 10636,
+    "test_to_production_ratio": 1.084,
+    "frameworks": [
+      "pytest",
+      "unittest"
+    ],
+    "components_imported_by_tests": [
+      "smolagents (root modules)",
+      "smolagents._function_type_hints_utils",
+      "smolagents.agent_types",
+      "smolagents.agents",
+      "smolagents.cli",
+      "smolagents.default_tools",
+      "smolagents.gradio_ui",
+      "smolagents.local_python_executor",
+      "smolagents.mcp_client",
+      "smolagents.memory",
+      "smolagents.models",
+      "smolagents.monitoring",
+      "smolagents.remote_executors",
+      "smolagents.serialization",
+      "smolagents.tool_validation",
+      "smolagents.tools",
+      "smolagents.utils",
+      "smolagents.vision_web_browser"
+    ],
+    "components_not_imported_by_tests": [
+      "smolagents.__main__"
+    ],
+    "note": "Static inventory only: 'imported by tests' is not coverage."
+  },
+  "smells": [
+    {
+      "rule": "cyclic_dependency",
+      "target": "smolagents, smolagents.cli",
+      "detail": "2-module cycle (at import time)",
+      "severity": "warn",
+      "evidence_id": "EV-0013"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "smolagents.models",
+      "detail": "2027 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0014"
+    },
+    {
+      "rule": "undeclared_import",
+      "target": "gradio_client, wikipediaapi, yaml",
+      "detail": "3 packages imported but not declared (relying on transitive deps?)",
+      "severity": "info",
+      "evidence_id": "EV-0048"
+    },
+    {
+      "rule": "component_cycle",
+      "target": "smolagents (root modules), smolagents.cli",
+      "detail": "2-component cycle at import time (involves a merged bucket)",
+      "severity": "info",
+      "evidence_id": "EV-0082"
+    },
+    {
+      "rule": "component_without_direct_tests",
+      "target": "smolagents.__main__",
+      "detail": "no test module imports any of its modules",
+      "severity": "info",
+      "evidence_id": "EV-0102"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "5 more functions",
+      "detail": "CC 16–17",
+      "severity": "info",
+      "evidence_id": "EV-0105"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.local_python_executor::evaluate_ast",
+      "detail": "CC 58, 115 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0106"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.serialization::to_json_safe",
+      "detail": "CC 43, 60 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0107"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.local_python_executor::evaluate_call",
+      "detail": "CC 34, 87 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0108"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.remote_executors::_patch_final_answer_with_exception.forward._to_json_safe",
+      "detail": "CC 31, 63 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0109"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.utils::instance_to_source",
+      "detail": "CC 30, 63 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0110"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.serialization::from_json_safe",
+      "detail": "CC 28, 57 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0111"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.tools::validate_arguments",
+      "detail": "CC 25, 70 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0112"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.local_python_executor::evaluate_class_def",
+      "detail": "CC 24, 64 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0113"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.agents::_step_stream",
+      "detail": "CC 21, 108 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0114"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents._function_type_hints_utils::_parse_type_hint",
+      "detail": "CC 19, 47 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0115"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.models::get_clean_message_list",
+      "detail": "CC 19, 59 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0116"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.agents::_step_stream",
+      "detail": "CC 18, 69 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0117"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.remote_executors::__init__",
+      "detail": "CC 18, 83 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0118"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.agents::_run_stream",
+      "detail": "CC 17, 61 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0119"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "smolagents.local_python_executor::set_value",
+      "detail": "CC 17, 55 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0120"
+    }
+  ],
+  "architecture_hypotheses": [],
+  "unknowns": [
+    {
+      "question": "What logic lives in Jupyter notebooks?",
+      "reason": "3 notebooks present; notebooks are not parsed in v0.1.",
+      "evidence_id": "EV-0011"
+    },
+    {
+      "question": "Which modules are loaded dynamically at runtime?",
+      "reason": "importlib/`__import__` calls exist; the static import graph may be missing edges.",
+      "evidence_id": "EV-0080"
+    },
+    {
+      "question": "Do the tests pass, and what do they cover?",
+      "reason": "Tier 0/1 never executes repository code; coverage requires a sandboxed Tier 2 run.",
+      "evidence_id": "EV-0122"
+    },
+    {
+      "question": "How much code is duplicated?",
+      "reason": "Duplication analysis is not implemented in v0.1.",
+      "evidence_id": "EV-0123"
+    }
+  ],
+  "checklist": [
+    {
+      "gate": "Repository pinned to commit",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Languages identified",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Build systems identified",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Entry points located",
+      "status": "done",
+      "note": "Python only"
+    },
+    {
+      "gate": "Internal modules mapped",
+      "status": "done",
+      "note": "Python only"
+    },
+    {
+      "gate": "Dependency inventory generated",
+      "status": "done",
+      "note": "direct Python deps only; SBOM/transitive in v0.2"
+    },
+    {
+      "gate": "Dependency graph generated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Cycles calculated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Fan-in/fan-out calculated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Components inferred",
+      "status": "partial",
+      "note": "directory-based; responsibilities deferred to inference step"
+    },
+    {
+      "gate": "External boundaries mapped",
+      "status": "done",
+      "note": "signature-based"
+    },
+    {
+      "gate": "Storage mechanisms mapped",
+      "status": "done",
+      "note": "signature-based"
+    },
+    {
+      "gate": "Computational primitives identified",
+      "status": "done",
+      "note": "signature-based; CENTRAL level deferred to inference"
+    },
+    {
+      "gate": "AI/ML usage identified",
+      "status": "partial",
+      "note": "presence measured; core vs supporting deferred to inference"
+    },
+    {
+      "gate": "Complexity measured",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Duplication measured",
+      "status": "not_done",
+      "note": "planned"
+    },
+    {
+      "gate": "External static analyzers run",
+      "status": "done",
+      "note": "ruff:ok, vulture:ok, bandit:ok"
+    },
+    {
+      "gate": "Dynamic run (tests, entry probes)",
+      "status": "not_done",
+      "note": "tier < 2"
+    },
+    {
+      "gate": "Independent methods fused",
+      "status": "done",
+      "note": "25 fused claims"
+    },
+    {
+      "gate": "Tests inventoried",
+      "status": "done",
+      "note": "static only"
+    },
+    {
+      "gate": "Architecture patterns hypothesized",
+      "status": "deferred_to_inference",
+      "note": ""
+    },
+    {
+      "gate": "Architecture smells identified",
+      "status": "done",
+      "note": "signals, not verdicts"
+    },
+    {
+      "gate": "Evidence confidence attached",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Counter-evidence recorded",
+      "status": "partial",
+      "note": "mechanical counter-evidence only; hypotheses must add their own"
+    },
+    {
+      "gate": "Unknowns explicitly listed",
+      "status": "done",
+      "note": ""
+    }
+  ],
+  "evidence_summary": {
+    "CONFIRMED": 121,
+    "SUPPORTED": 5,
+    "INFERRED": 37,
+    "UNKNOWN": 4
+  },
+  "evidence_digest": "sha256:46d7fda918869a4fff6fa6fd3dbedba9"
+}

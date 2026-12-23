@@ -21,7 +21,9 @@ from .validate import validate_bundle
 STATUS_RANK = {"CONFIRMED": 3, "SUPPORTED": 2, "INFERRED": 1, "UNKNOWN": 0}
 LEVEL_RANK = {"NON_PRODUCTION_ONLY": 0, "DECLARED": 1, "IMPORTED": 2, "CALLED": 3}
 BUNDLE_FILES = ("report.json", "evidence.jsonl", "hypotheses.json", "report.html", "architecture.mmd")
-COMPARED_CATEGORIES = ("ai", "algorithm", "storage")
+DOMAIN_CATEGORIES = ("ai", "algorithm", "storage")
+SYSTEM_CATEGORY = "boundary"    # process boundaries: files, subprocesses, network, dynamic code
+COMPARED_CATEGORIES = (*DOMAIN_CATEGORIES, SYSTEM_CATEGORY)
 
 
 class CorpusError(RuntimeError):
@@ -158,6 +160,35 @@ def build(corpus: Path) -> list[dict]:
 
 
 # ------------------------------------------------------------------ comparisons
+def compare_implementations(implementations: dict[str, list[str]]) -> dict:
+    """Compare one role's implementations across repositories (repo -> detected implementations).
+
+    An empty list means nothing was detected, which is missing knowledge, not a difference:
+    only repositories with a detected implementation are compared with each other.
+    """
+    detected = {repo: frozenset(x) for repo, x in implementations.items() if x}
+    undetected = sorted(set(implementations) - set(detected))
+    if len(implementations) < 2:
+        state = "SINGLE_REPOSITORY"
+    elif len(detected) < 2:
+        state = "UNDETERMINED"
+    else:
+        state = "DIFFERENT" if len(set(detected.values())) > 1 else "SAME"
+    return {"comparison": state, "differs": state == "DIFFERENT", "detected_in": sorted(detected),
+            "undetected_in": undetected}
+
+
+def role_claim(role: str, entry: dict) -> str:
+    n, found, missing = entry["in_repos"], len(entry["detected_in"]), entry["undetected_in"]
+    claim = f"{n} {'repository has' if n == 1 else 'repositories have'} a {role} component"
+    if entry["comparison"] in ("DIFFERENT", "SAME"):
+        verb = "differ" if entry["differs"] else "match"
+        claim += f"; the implementations detected in {found} of them {verb}"
+    elif entry["comparison"] == "UNDETERMINED":
+        claim += "; too few implementations were detected to compare them"
+    return claim + (f"; no implementation detected in {', '.join(missing)}" if missing else "")
+
+
 def compare(corpus: Path) -> dict:
     bundles = load_bundles(corpus)
     facts = build(corpus)
@@ -206,14 +237,20 @@ def compare(corpus: Path) -> dict:
         rows.append(row)
     rows.sort(key=lambda r: (-r["used_by"], r["category"], r["primitive"]))
 
-    # B. similarity on primitive sets (production use only)
-    sets = {r: {row["primitive"] for row in rows if r in row["cells"]
-                and LEVEL_RANK[row["cells"][r]["usage_level"]] >= LEVEL_RANK["IMPORTED"]} for r in repos}
+    # B. similarity on primitive sets (production use only). System-level techniques are listed but kept out
+    # of the index: nearly every program opens files, so they would raise every pair's overlap.
+    def used_primitives(repo: str, categories: tuple[str, ...]) -> set[str]:
+        return {row["primitive"] for row in rows if row["category"] in categories and repo in row["cells"]
+                and LEVEL_RANK[row["cells"][repo]["usage_level"]] >= LEVEL_RANK["IMPORTED"]}
+
+    sets = {r: used_primitives(r, DOMAIN_CATEGORIES) for r in repos}
+    system_sets = {r: used_primitives(r, (SYSTEM_CATEGORY,)) for r in repos}
     sim = []
     for a, b in combinations(repos, 2):
         inter, union = sets[a] & sets[b], sets[a] | sets[b]
         sim.append({"a": a, "b": b, "jaccard": round(len(inter) / len(union), 3) if union else None,
                     "shared": sorted(inter), "only_a": sorted(sets[a] - sets[b]), "only_b": sorted(sets[b] - sets[a]),
+                    "shared_system": sorted(system_sets[a] & system_sets[b]),
                     "status": "CONFIRMED"})
 
     # C. roles: same role, different implementation
@@ -244,18 +281,15 @@ def compare(corpus: Path) -> dict:
         r["evidence"] += f["evidence"]
     role_rows = []
     for role, entry in roles.items():
-        impl_sets = {repo: frozenset(r["implementations"]) for repo, r in entry["repos"].items()}
         for r in entry["repos"].values():
             r["implementations"] = sorted(r["implementations"])
             r["status"] = weakest(*r["statuses"])
             del r["statuses"]
-        n = len(entry["repos"])
-        entry["in_repos"] = n
-        entry["differs"] = n >= 2 and len(set(impl_sets.values())) > 1
+        entry["in_repos"] = len(entry["repos"])
+        entry.update(compare_implementations({repo: r["implementations"] for repo, r in entry["repos"].items()}))
         entry["status"] = weakest(*(r["status"] for r in entry["repos"].values()))
         entry["definition"] = (role_vocab.get(role) or {}).get("definition", "")
-        entry["claim"] = (f"{n} repositories have a {role} component" +
-                          ("; their implementations differ" if entry["differs"] else ""))
+        entry["claim"] = role_claim(role, entry)
         role_rows.append(entry)
     role_rows.sort(key=lambda r: (-r["in_repos"], r["role"]))
 
@@ -309,7 +343,10 @@ def compare(corpus: Path) -> dict:
             "inference": b["hyp"] is not None, "unknowns": len(rep["unknowns"]) + len(hyp.get("unknowns", [])),
         })
 
-    result = {"schema_version": "0.2.0", "generated_at": datetime.now(UTC).replace(microsecond=0).isoformat(),
+    # Date of the inputs, not of this run: comparing an unchanged corpus must reproduce the same files.
+    generated_at = max((r["added_at"] for r in load_index(corpus)["repos"]), default=None) or \
+        datetime.now(UTC).replace(microsecond=0).isoformat()
+    result = {"schema_version": "0.2.0", "generated_at": generated_at,
               "repos": profiles, "primitives": rows, "similarity": sim, "roles": role_rows,
               "patterns": pattern_rows, "pattern_families": family_rows, "facts": len(facts),
               "rule": "A cross-repository statement takes the weakest status of its inputs."}

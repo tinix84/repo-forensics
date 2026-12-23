@@ -13,6 +13,10 @@ STATUS_CLASS = {"CONFIRMED": "fact", "SUPPORTED": "fact-weak", "INFERRED": "infe
 GLYPH_TITLE = {"CALLED": "called by production code", "IMPORTED": "imported by production code",
                "DECLARED": "declared, not imported", "NON_PRODUCTION_ONLY": "tests/examples only"}
 USED_LEVELS = ("CALLED", "IMPORTED")
+CATEGORY_LABEL = {"boundary": "system-level"}
+COMPARISON_TAG = {"DIFFERENT": ("infer", "detected implementations differ"),
+                  "SAME": ("infer", "detected implementations match"),
+                  "UNDETERMINED": ("unknown", "not comparable: too few implementations detected")}
 
 
 def e(x) -> str:
@@ -151,14 +155,17 @@ def sec_primitives(res: dict, cites: Cites, tools: Tools) -> str:
         cls = ' class="shared"' if row["shared"] else ""
         used = [r for r, c in row["cells"].items() if c["usage_level"] in USED_LEVELS]
         attrs = item(["kind:primitive", f'category:{row["category"]}', f'primitive:{row["primitive"]}'], tools.ids(row["cells"]),
-                     [row["primitive"], row["category"]], tools.ids(used), "primitive")
-        body.append(f'<tr{cls}{attrs}><td><b>{e(row["primitive"])}</b><br><span class="sub">{e(row["category"])}; '
+                     [row["primitive"], row["category"], CATEGORY_LABEL.get(row["category"], "")], tools.ids(used), "primitive")
+        body.append(f'<tr{cls}{attrs}><td><b>{e(row["primitive"])}</b><br><span class="sub">{e(CATEGORY_LABEL.get(row["category"], row["category"]))}; '
                     f'used by {row["used_by"]} of {len(repos)}</span></td>{"".join(cells)}</tr>')
     shared = [r for r in res["primitives"] if r["shared"]]
-    summary = "".join(f'<li data-follows="primitive:{e(r["primitive"])}">{e(r["claim"])}.</li>' for r in shared) or "<li>No primitive is shared yet.</li>"
+    items = lambda rows: "".join(f'<li data-follows="primitive:{e(r["primitive"])}">{e(r["claim"])}.</li>' for r in rows) or "<li>None shared yet.</li>"  # noqa: E731
+    domain = items(r for r in shared if r["category"] != "boundary")
+    system = items(r for r in shared if r["category"] == "boundary")
     return f"""<section id="primitives"><h2>Shared primitives</h2>
 <p class="muted">What each repository computes with, named by the abstraction rather than the library. Rows used by two or
-more repositories are drawn heavier.</p><div class="card"><ul class="tight">{summary}</ul></div>
+more repositories are drawn heavier.</p><div class="card"><p class="sub">AI, algorithms and storage</p><ul class="tight">{domain}</ul>
+<p class="sub">System-level techniques (files, subprocesses, network, dynamic code)</p><ul class="tight">{system}</ul></div>
 <div class="scroll"><table class="grid matrix"><thead><tr><th>Primitive</th>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>
 </section>"""
 
@@ -167,13 +174,15 @@ def sec_similarity(res: dict, tools: Tools) -> str:
     rows = []
     for s in res["similarity"]:
         j = s["jaccard"] or 0
-        rows.append(f'<tr data-pair{item(["kind:primitive"], tools.ids([s["a"], s["b"]]), s["shared"])}>'
+        rows.append(f'<tr data-pair{item(["kind:primitive"], tools.ids([s["a"], s["b"]]), [*s["shared"], *s["shared_system"]])}>'
                     f'<td>{tools.link(s["a"])} ↔ {tools.link(s["b"])}</td>'
                     f'<td><span class="track solid"><span class="fill solid" style="width:{j * 100:.0f}%"></span></span> {j:.2f}</td>'
-                    f'<td class="sub">{e(", ".join(s["shared"]) or "nothing")}</td></tr>')
-    return (f'<section id="similarity"><h2>Overlap</h2><p class="muted">Jaccard index on the sets of primitives each '
-            f'repository imports or calls (1 = identical toolbox, 0 = nothing in common).</p><div class="scroll">'
-            f'<table class="grid"><thead><tr><th>Pair</th><th>Overlap</th><th>In common</th></tr></thead>'
+                    f'<td class="sub">{e(", ".join(s["shared"]) or "nothing")}</td>'
+                    f'<td class="sub">{e(", ".join(s["shared_system"]) or "nothing")}</td></tr>')
+    return (f'<section id="similarity"><h2>Overlap</h2><p class="muted">Jaccard index on the sets of AI, algorithm '
+            f'and storage primitives each repository imports or calls (1 = identical toolbox, 0 = nothing in common). '
+            f'System-level techniques are listed but not scored, because nearly every program uses some.</p><div class="scroll">'
+            f'<table class="grid"><thead><tr><th>Pair</th><th>Overlap</th><th>In common</th><th>System-level in common</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div></section>')
 
 
@@ -189,18 +198,21 @@ def sec_roles(res: dict, cites: Cites, tools: Tools) -> str:
                 continue
             comps = "".join(f'<li><b>{tools.link(repo, c["name"].split(".")[-1], "#comp-" + slug(c["name"]))}</b> <span class="sub">({e(c["confidence"])})</span><br>'
                             f'<span class="sub">{e(c["responsibility"])}</span></li>' for c in x["components"])
-            impl = e(", ".join(x["implementations"])) or "own code (no matching library signal)"
+            impl = e(", ".join(x["implementations"])) or "no implementation detected"
             found = e(" ".join([*(f'{c["name"]} {c["responsibility"]}' for c in x["components"]), *x["implementations"]]))
             cols.append(f'<div class="rcol" data-tool="{tools.index[repo]}" data-s="{found}"><h4>{tools.link(repo)}</h4><ul class="tight">{comps}</ul>'
                         f'<p class="sub">Built with: {impl}</p><p class="cite">{cites.chips(x["evidence"], 2)}</p></div>')
-        badge = '<span class="tag infer">implementations differ</span>' if r["differs"] else ""
+        cls, label = COMPARISON_TAG.get(r["comparison"], ("", ""))
+        badge = f'<span class="tag {cls}">{label}</span>' if label else ""
         attrs = item(["kind:role", f'role:{r["role"]}'], tools.ids(r["repos"]), [r["role"], r.get("definition")], count="role")
         cards.append(f'<div class="card infer role"{attrs}><div class="hyp-head"><h3 title="{e(r.get("definition"))}">{e(r["role"])}</h3>'
                      f'<span class="sub">{r["in_repos"]} of {len(repos)} repositories {badge}</span></div>'
                      f'<p class="sub">{e(r.get("definition"))}</p><div class="rgrid">{"".join(cols)}</div></div>')
     return (f'<section id="roles"><h2>Same role, different implementation</h2><p class="muted">Roles come from the '
             f'controlled vocabulary and are assigned by inference, so every card is dashed. "Built with" lists the '
-            f'measured library signals inside those components that can implement the role (per the vocabulary).</p>{"".join(cards)}</section>')
+            f'measured library signals inside those components that can implement the role (per the vocabulary). '
+            f'"No implementation detected" means the scan found no such signal: the code may be the repository\'s own or use an '
+            f'unrecognized library, so it is never counted as a difference.</p>{"".join(cards)}</section>')
 
 
 def sec_patterns(res: dict, cites: Cites, tools: Tools) -> str:
@@ -263,7 +275,7 @@ def sec_register(cites: Cites, tools: Tools) -> str:
 def sec_filters(res: dict, tools: Tools) -> str:
     """Search and filters. Hidden until the script runs, so the page still reads in full without JavaScript."""
     def options(kind: str, names) -> str:
-        return "".join(f'<option value="{e(f"{kind}:{n}")}">{e(n)}</option>' for n in sorted(set(names)))
+        return "".join(f'<option value="{e(f"{kind}:{n}")}">{e(CATEGORY_LABEL.get(n, n))}</option>' for n in sorted(set(names)))
 
     boxes = "".join(f'<label title="{e(r)}"><input type="checkbox" name="tool" value="{i}" data-name="{e(r)}">{e(short_repo(r))}</label>'
                     for i, r in enumerate(tools.repos))

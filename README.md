@@ -93,7 +93,8 @@ corpus and compared on three shared vocabularies:
 
 | Common ground | Based on | Status |
 |---|---|---|
-| Shared primitives (e.g. 3/3 call hosted LLM inference; 2/3 use ANN search via different libraries) | signature database | fact |
+| Shared primitives (e.g. 8/8 use hosted LLM inference; 4/8 use ANN search via different libraries) | signature database | fact |
+| Shared system-level techniques (e.g. 8/8 do file I/O); listed, but not scored in the overlap index | signature database | fact |
 | Same role, different implementation (e.g. retrieval via LanceDB vs Qdrant) | `roles.yaml` + measured signals filtered by role | inference |
 | Architecture patterns and families (graph-rag and rag meet in the rag family) | `patterns.yaml` | inference |
 
@@ -109,8 +110,11 @@ common; the active filters are kept in the address, so a view can be bookmarked.
 ![The comparison page filtered to what two tools share](docs/corpus-compare.png)
 
 Facts are triples with global evidence references (`owner/repo@sha12#EV-0042`); a statement that
-spans repositories takes the weakest status of its inputs. Worked example:
-[`examples/corpus-ai-tools/`](examples/corpus-ai-tools/) (simonw/llm, microsoft/graphrag, zylon-ai/private-gpt).
+spans repositories takes the weakest status of its inputs. A role whose implementation was not detected in a
+repository is reported as undetected, never as a difference. Worked example:
+[`examples/corpus-ai-tools/`](examples/corpus-ai-tools/) (simonw/llm, microsoft/graphrag,
+zylon-ai/private-gpt, HKUDS/LightRAG, khoj-ai/khoj, huggingface/smolagents, Aider-AI/aider, deepset-ai/haystack).
+Its bundles are committed, so `repo-forensics corpus compare --corpus examples/corpus-ai-tools` rebuilds the same files.
 
 ## Output bundle
 

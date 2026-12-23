@@ -1,7 +1,154 @@
 {
   "schema_version": "0.2.0",
-  "generated_at": "2026-10-09T07:38:44+00:00",
+  "generated_at": "2026-12-23T11:29:18+00:00",
   "repos": [
+    {
+      "repo": "Aider-AI/aider",
+      "ref": "Aider-AI/aider@5dc9490bb35f",
+      "shape": [
+        "UI application",
+        "CLI application",
+        "library (importable package)"
+      ],
+      "ai": "AI_CORE",
+      "deterministic_core": [
+        "repository map: symbol extraction and PageRank",
+        "edit parsing and application",
+        "lint and test feedback"
+      ],
+      "production_modules": 105,
+      "code_lines": 19643,
+      "components": 8,
+      "test_ratio": 0.434,
+      "cc_p95": 17.0,
+      "import_time_cycles": 0,
+      "entry_types": [
+        "cli",
+        "library-api",
+        "script",
+        "ui"
+      ],
+      "inference": true,
+      "unknowns": 7
+    },
+    {
+      "repo": "HKUDS/LightRAG",
+      "ref": "HKUDS/LightRAG@b0ca8a0e2af9",
+      "shape": [
+        "service (HTTP)",
+        "CLI application",
+        "library (importable package)"
+      ],
+      "ai": "AI_CORE",
+      "deterministic_core": [
+        "graph merging and storage",
+        "vector search",
+        "token budgeting",
+        "document parsing and chunking"
+      ],
+      "production_modules": 214,
+      "code_lines": 163730,
+      "components": 13,
+      "test_ratio": 1.503,
+      "cc_p95": 18.0,
+      "import_time_cycles": 0,
+      "entry_types": [
+        "cli",
+        "http",
+        "library-api",
+        "script"
+      ],
+      "inference": true,
+      "unknowns": 8
+    },
+    {
+      "repo": "deepset-ai/haystack",
+      "ref": "deepset-ai/haystack@239098158f1d",
+      "shape": [
+        "CLI application",
+        "library (importable package)"
+      ],
+      "ai": "AI_CORE",
+      "deterministic_core": [
+        "pipeline scheduling",
+        "BM25 and embedding search in memory",
+        "document conversion and splitting",
+        "routing"
+      ],
+      "production_modules": 292,
+      "code_lines": 47517,
+      "components": 25,
+      "test_ratio": 1.799,
+      "cc_p95": 13.0,
+      "import_time_cycles": 0,
+      "entry_types": [
+        "cli",
+        "library-api",
+        "script"
+      ],
+      "inference": true,
+      "unknowns": 6
+    },
+    {
+      "repo": "huggingface/smolagents",
+      "ref": "huggingface/smolagents@536e43b8d73c",
+      "shape": [
+        "UI application",
+        "CLI application",
+        "library (importable package)"
+      ],
+      "ai": "AI_CORE",
+      "deterministic_core": [
+        "step loop and memory",
+        "syntax-tree Python interpreter",
+        "tool schema validation"
+      ],
+      "production_modules": 19,
+      "code_lines": 10636,
+      "components": 19,
+      "test_ratio": 1.084,
+      "cc_p95": 15.0,
+      "import_time_cycles": 1,
+      "entry_types": [
+        "cli",
+        "library-api",
+        "script",
+        "ui"
+      ],
+      "inference": true,
+      "unknowns": 5
+    },
+    {
+      "repo": "khoj-ai/khoj",
+      "ref": "khoj-ai/khoj@df727c9994da",
+      "shape": [
+        "service (HTTP)",
+        "CLI application",
+        "library (importable package)"
+      ],
+      "ai": "AI_CORE",
+      "deterministic_core": [
+        "document parsing and chunking",
+        "vector distance search",
+        "scheduling",
+        "HTTP API"
+      ],
+      "production_modules": 110,
+      "code_lines": 24531,
+      "components": 15,
+      "test_ratio": 0.279,
+      "cc_p95": 18.0,
+      "import_time_cycles": 0,
+      "entry_types": [
+        "cli",
+        "http",
+        "library-api",
+        "scheduled-job",
+        "script"
+      ],
+      "inference": true,
+      "unknowns": 6
+    },
     {
       "repo": "microsoft/graphrag",
       "ref": "microsoft/graphrag@5faaaf4f5685",
@@ -56,7 +203,7 @@
         "library-api"
       ],
       "inference": true,
-      "unknowns": 4
+      "unknowns": 3
     },
     {
       "repo": "zylon-ai/private-gpt",
@@ -96,6 +243,104 @@
       "primitive": "hosted-llm-inference",
       "category": "ai",
       "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "IMPORTED",
+          "libraries": [
+            "litellm"
+          ],
+          "library_levels": {
+            "litellm": "IMPORTED",
+            "openai": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0255",
+            "Aider-AI/aider@5dc9490bb35f#EV-0254"
+          ],
+          "role": "UNKNOWN",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "anthropic",
+            "boto3 (Bedrock / SageMaker)",
+            "google-genai",
+            "openai"
+          ],
+          "library_levels": {
+            "anthropic": "CALLED",
+            "boto3 (Bedrock / SageMaker)": "CALLED",
+            "google-genai": "CALLED",
+            "openai": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0219",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0221",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0220",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0218"
+          ],
+          "role": "UNKNOWN",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "openai"
+          ],
+          "library_levels": {
+            "openai": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0099"
+          ],
+          "role": "UNKNOWN",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "boto3 (Bedrock / SageMaker)",
+            "litellm",
+            "openai"
+          ],
+          "library_levels": {
+            "boto3 (Bedrock / SageMaker)": "CALLED",
+            "litellm": "CALLED",
+            "openai": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0059",
+            "huggingface/smolagents@536e43b8d73c#EV-0060",
+            "huggingface/smolagents@536e43b8d73c#EV-0058"
+          ],
+          "role": "UNKNOWN",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "anthropic",
+            "google-genai",
+            "openai"
+          ],
+          "library_levels": {
+            "anthropic": "CALLED",
+            "google-genai": "CALLED",
+            "openai": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0135",
+            "khoj-ai/khoj@df727c9994da#EV-0136",
+            "khoj-ai/khoj@df727c9994da#EV-0134"
+          ],
+          "role": "UNKNOWN",
+          "role_status": "INFERRED",
+          "refined": []
+        },
         "microsoft/graphrag": {
           "usage_level": "CALLED",
           "libraries": [
@@ -132,13 +377,16 @@
         "zylon-ai/private-gpt": {
           "usage_level": "CALLED",
           "libraries": [
+            "boto3 (Bedrock / SageMaker)",
             "openai"
           ],
           "library_levels": {
+            "boto3 (Bedrock / SageMaker)": "CALLED",
             "openai": "CALLED",
             "anthropic": "DECLARED"
           },
           "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0141",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0139",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0140"
           ],
@@ -147,19 +395,927 @@
           "refined": []
         }
       },
-      "used_by": 3,
+      "used_by": 8,
       "shared": true,
       "libraries_across_repos": [
+        "anthropic",
+        "boto3 (Bedrock / SageMaker)",
+        "google-genai",
         "litellm",
         "openai"
       ],
-      "claim": "3 of 3 repositories import or call hosted-llm-inference via 2 different libraries",
+      "claim": "8 of 8 repositories import or call hosted-llm-inference via 5 different libraries",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "filesystem-io",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins / shutil"
+          ],
+          "library_levels": {
+            "builtins / shutil": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0275"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins / shutil"
+          ],
+          "library_levels": {
+            "builtins / shutil": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0253"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins / shutil"
+          ],
+          "library_levels": {
+            "builtins / shutil": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0116"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins / shutil"
+          ],
+          "library_levels": {
+            "builtins / shutil": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0078"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins / shutil"
+          ],
+          "library_levels": {
+            "builtins / shutil": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0156"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins / shutil"
+          ],
+          "library_levels": {
+            "builtins / shutil": "CALLED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0124"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "simonw/llm": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins / shutil"
+          ],
+          "library_levels": {
+            "builtins / shutil": "CALLED"
+          },
+          "evidence": [
+            "simonw/llm@fe283cb9b4d9#EV-0035"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins / shutil"
+          ],
+          "library_levels": {
+            "builtins / shutil": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0163"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 8,
+      "shared": true,
+      "libraries_across_repos": [
+        "builtins / shutil"
+      ],
+      "claim": "8 of 8 repositories import or call filesystem-io",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "dynamic-import",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "importlib"
+          ],
+          "library_levels": {
+            "importlib": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0274"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "importlib"
+          ],
+          "library_levels": {
+            "importlib": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0252"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "importlib"
+          ],
+          "library_levels": {
+            "importlib": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0115"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "importlib"
+          ],
+          "library_levels": {
+            "importlib": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0077"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "importlib"
+          ],
+          "library_levels": {
+            "importlib": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0155"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "simonw/llm": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "importlib"
+          ],
+          "library_levels": {
+            "importlib": "CALLED"
+          },
+          "evidence": [
+            "simonw/llm@fe283cb9b4d9#EV-0034"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "importlib"
+          ],
+          "library_levels": {
+            "importlib": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0162"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 7,
+      "shared": true,
+      "libraries_across_repos": [
+        "importlib"
+      ],
+      "claim": "7 of 8 repositories import or call dynamic-import",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "outbound-http",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "requests / httpx / aiohttp / urllib"
+          ],
+          "library_levels": {
+            "requests / httpx / aiohttp / urllib": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0269"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "requests / httpx / aiohttp / urllib"
+          ],
+          "library_levels": {
+            "requests / httpx / aiohttp / urllib": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0247"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "requests / httpx / aiohttp / urllib"
+          ],
+          "library_levels": {
+            "requests / httpx / aiohttp / urllib": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0112"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "requests / httpx / aiohttp / urllib"
+          ],
+          "library_levels": {
+            "requests / httpx / aiohttp / urllib": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0072"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "requests / httpx / aiohttp / urllib"
+          ],
+          "library_levels": {
+            "requests / httpx / aiohttp / urllib": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0151"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "NON_PRODUCTION_ONLY",
+          "libraries": [
+            "requests / httpx / aiohttp / urllib"
+          ],
+          "library_levels": {
+            "requests / httpx / aiohttp / urllib": "NON_PRODUCTION_ONLY"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0121"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "requests / httpx / aiohttp / urllib"
+          ],
+          "library_levels": {
+            "requests / httpx / aiohttp / urllib": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0158"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 6,
+      "shared": true,
+      "libraries_across_repos": [
+        "requests / httpx / aiohttp / urllib"
+      ],
+      "claim": "6 of 8 repositories import or call outbound-http",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "subprocess-execution",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "subprocess / os"
+          ],
+          "library_levels": {
+            "subprocess / os": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0272"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "subprocess / os"
+          ],
+          "library_levels": {
+            "subprocess / os": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0250"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "subprocess / os"
+          ],
+          "library_levels": {
+            "subprocess / os": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0113"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "NON_PRODUCTION_ONLY",
+          "libraries": [
+            "subprocess / os"
+          ],
+          "library_levels": {
+            "subprocess / os": "NON_PRODUCTION_ONLY"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0075"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "IMPORTED",
+          "libraries": [
+            "subprocess / os"
+          ],
+          "library_levels": {
+            "subprocess / os": "IMPORTED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0154"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "subprocess / os"
+          ],
+          "library_levels": {
+            "subprocess / os": "CALLED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0123"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "simonw/llm": {
+          "usage_level": "NON_PRODUCTION_ONLY",
+          "libraries": [
+            "subprocess / os"
+          ],
+          "library_levels": {
+            "subprocess / os": "NON_PRODUCTION_ONLY"
+          },
+          "evidence": [
+            "simonw/llm@fe283cb9b4d9#EV-0032"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "subprocess / os"
+          ],
+          "library_levels": {
+            "subprocess / os": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0160"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 6,
+      "shared": true,
+      "libraries_across_repos": [
+        "subprocess / os"
+      ],
+      "claim": "6 of 8 repositories import or call subprocess-execution",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "bpe-tokenization",
+      "category": "ai",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "tiktoken"
+          ],
+          "library_levels": {
+            "tiktoken": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0260"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "tiktoken"
+          ],
+          "library_levels": {
+            "tiktoken": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "tiktoken"
+          ],
+          "library_levels": {
+            "tiktoken": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0104"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "tiktoken"
+          ],
+          "library_levels": {
+            "tiktoken": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0143"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "tiktoken"
+          ],
+          "library_levels": {
+            "tiktoken": "CALLED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0108"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "tiktoken"
+          ],
+          "library_levels": {
+            "tiktoken": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0146"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 5,
+      "shared": true,
+      "libraries_across_repos": [
+        "tiktoken"
+      ],
+      "claim": "5 of 8 repositories import or call bpe-tokenization",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "neural-network-inference",
+      "category": "ai",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "transformers"
+          ],
+          "library_levels": {
+            "transformers": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0256"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "transformers"
+          ],
+          "library_levels": {
+            "transformers": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0223"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": [
+            "causal-language-model",
+            "tokenization"
+          ]
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "transformers"
+          ],
+          "library_levels": {
+            "transformers": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0100"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "transformers"
+          ],
+          "library_levels": {
+            "transformers": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0062"
+          ],
+          "role": "UNKNOWN",
+          "role_status": "INFERRED",
+          "refined": [
+            "causal-language-model",
+            "tokenization"
+          ]
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "transformers"
+          ],
+          "library_levels": {
+            "transformers": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0137"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": [
+            "tokenization"
+          ]
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "transformers"
+          ],
+          "library_levels": {
+            "transformers": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0142"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 5,
+      "shared": true,
+      "libraries_across_repos": [
+        "transformers"
+      ],
+      "claim": "5 of 8 repositories import or call neural-network-inference",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "dataframe",
+      "category": "storage",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pandas"
+          ],
+          "library_levels": {
+            "pandas": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0266"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pandas"
+          ],
+          "library_levels": {
+            "pandas": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0245"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pandas"
+          ],
+          "library_levels": {
+            "pandas": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0111"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "pandas"
+          ],
+          "library_levels": {
+            "pandas": "DECLARED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0070"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "pandas"
+          ],
+          "library_levels": {
+            "pandas": "DECLARED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0149"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pandas"
+          ],
+          "library_levels": {
+            "pandas": "CALLED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0116"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pandas"
+          ],
+          "library_levels": {
+            "pandas": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0155"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 5,
+      "shared": true,
+      "libraries_across_repos": [
+        "pandas"
+      ],
+      "claim": "5 of 8 repositories import or call dataframe",
       "status": "CONFIRMED"
     },
     {
       "primitive": "relational-store",
       "category": "storage",
       "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "sqlalchemy",
+            "sqlite3 (stdlib)"
+          ],
+          "library_levels": {
+            "sqlalchemy": "DECLARED",
+            "sqlite3 (stdlib)": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0265",
+            "Aider-AI/aider@5dc9490bb35f#EV-0264"
+          ],
+          "role": "INCIDENTAL",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "psycopg / asyncpg",
+            "sqlite3 (stdlib)"
+          ],
+          "library_levels": {
+            "psycopg / asyncpg": "CALLED",
+            "sqlite3 (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0239",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0238"
+          ],
+          "role": "UNKNOWN",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "sqlalchemy"
+          ],
+          "library_levels": {
+            "sqlalchemy": "DECLARED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0069"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "django (ORM)",
+            "sqlite3 (stdlib)"
+          ],
+          "library_levels": {
+            "django (ORM)": "CALLED",
+            "sqlite3 (stdlib)": "CALLED",
+            "psycopg / asyncpg": "DECLARED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0146",
+            "khoj-ai/khoj@df727c9994da#EV-0145",
+            "khoj-ai/khoj@df727c9994da#EV-0147"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
         "microsoft/graphrag": {
           "usage_level": "CALLED",
           "libraries": [
@@ -202,115 +1358,247 @@
             "mysql drivers": "DECLARED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0149",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0150",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0151"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0151",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0152"
           ],
           "role": null,
           "role_status": null,
           "refined": []
         }
       },
-      "used_by": 3,
+      "used_by": 5,
       "shared": true,
       "libraries_across_repos": [
+        "django (ORM)",
         "psycopg / asyncpg",
         "sqlalchemy",
         "sqlite3 (stdlib)"
       ],
-      "claim": "3 of 3 repositories import or call relational-store via 3 different libraries",
+      "claim": "5 of 8 repositories import or call relational-store via 4 different libraries",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "bpe-tokenization",
+      "primitive": "tensor-computation-autodiff",
       "category": "ai",
       "cells": {
-        "microsoft/graphrag": {
-          "usage_level": "CALLED",
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
           "libraries": [
-            "tiktoken"
+            "pytorch"
           ],
           "library_levels": {
-            "tiktoken": "CALLED"
+            "pytorch": "DECLARED"
           },
           "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0108"
+            "Aider-AI/aider@5dc9490bb35f#EV-0258"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pytorch"
+          ],
+          "library_levels": {
+            "pytorch": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0226"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pytorch"
+          ],
+          "library_levels": {
+            "pytorch": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0103"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pytorch"
+          ],
+          "library_levels": {
+            "pytorch": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0065"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pytorch"
+          ],
+          "library_levels": {
+            "pytorch": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0141"
           ],
           "role": null,
           "role_status": null,
           "refined": []
         },
         "zylon-ai/private-gpt": {
-          "usage_level": "CALLED",
+          "usage_level": "DECLARED",
           "libraries": [
-            "tiktoken"
+            "pytorch"
           ],
           "library_levels": {
-            "tiktoken": "CALLED"
+            "pytorch": "DECLARED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0145"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0143"
           ],
           "role": null,
           "role_status": null,
           "refined": []
         }
       },
-      "used_by": 2,
+      "used_by": 4,
       "shared": true,
       "libraries_across_repos": [
-        "tiktoken"
+        "pytorch"
       ],
-      "claim": "2 of 3 repositories import or call bpe-tokenization",
+      "claim": "4 of 8 repositories import or call tensor-computation-autodiff",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "linguistic-parsing",
-      "category": "algorithm",
+      "primitive": "tool-calling-protocol",
+      "category": "ai",
       "cells": {
-        "microsoft/graphrag": {
+        "HKUDS/LightRAG": {
           "usage_level": "CALLED",
           "libraries": [
-            "spacy"
+            "mcp"
           ],
           "library_levels": {
-            "spacy": "CALLED"
+            "mcp": "CALLED"
           },
           "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0113"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230"
           ],
           "role": null,
           "role_status": null,
           "refined": []
         },
+        "huggingface/smolagents": {
+          "usage_level": "IMPORTED",
+          "libraries": [
+            "mcp"
+          ],
+          "library_levels": {
+            "mcp": "IMPORTED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0067"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "mcp"
+          ],
+          "library_levels": {
+            "mcp": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0144"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
         "zylon-ai/private-gpt": {
           "usage_level": "CALLED",
           "libraries": [
-            "spacy"
+            "mcp"
           ],
           "library_levels": {
-            "spacy": "CALLED"
+            "mcp": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0148"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0147"
           ],
           "role": null,
           "role_status": null,
           "refined": []
         }
       },
-      "used_by": 2,
+      "used_by": 4,
       "shared": true,
       "libraries_across_repos": [
-        "spacy"
+        "mcp"
       ],
-      "claim": "2 of 3 repositories import or call linguistic-parsing",
+      "claim": "4 of 8 repositories import or call tool-calling-protocol",
       "status": "CONFIRMED"
     },
     {
       "primitive": "approximate-nearest-neighbor",
-      "category": "storage",
+      "category": "algorithm",
       "cells": {
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "chromadb",
+            "faiss",
+            "pgvector",
+            "qdrant-client"
+          ],
+          "library_levels": {
+            "faiss": "CALLED",
+            "chromadb": "CALLED",
+            "pgvector": "CALLED",
+            "qdrant-client": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0231",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0242",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0244",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0243"
+          ],
+          "role": "UNKNOWN",
+          "role_status": "INFERRED",
+          "refined": [
+            "exact-nearest-neighbor"
+          ]
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pgvector"
+          ],
+          "library_levels": {
+            "pgvector": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0148"
+          ],
+          "role": "CENTRAL",
+          "role_status": "INFERRED",
+          "refined": []
+        },
         "microsoft/graphrag": {
           "usage_level": "CALLED",
           "libraries": [
@@ -338,37 +1626,162 @@
             "qdrant-client": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154"
           ],
           "role": "SUPPORTING",
           "role_status": "INFERRED",
           "refined": []
         }
       },
-      "used_by": 2,
+      "used_by": 4,
       "shared": true,
       "libraries_across_repos": [
         "azure-search-documents",
+        "chromadb",
+        "faiss",
         "lancedb",
+        "pgvector",
         "qdrant-client"
       ],
-      "claim": "2 of 3 repositories import or call approximate-nearest-neighbor via 3 different libraries",
+      "claim": "4 of 8 repositories import or call approximate-nearest-neighbor via 6 different libraries",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "dataframe",
-      "category": "storage",
+      "primitive": "graph-processing",
+      "category": "algorithm",
       "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "networkx"
+          ],
+          "library_levels": {
+            "networkx": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0261"
+          ],
+          "role": "CENTRAL",
+          "role_status": "INFERRED",
+          "refined": [
+            "pagerank"
+          ]
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "networkx"
+          ],
+          "library_levels": {
+            "networkx": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "networkx"
+          ],
+          "library_levels": {
+            "networkx": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0105"
+          ],
+          "role": "CENTRAL",
+          "role_status": "INFERRED",
+          "refined": [
+            "topological-sort"
+          ]
+        },
         "microsoft/graphrag": {
           "usage_level": "CALLED",
           "libraries": [
-            "pandas"
+            "networkx"
           ],
           "library_levels": {
-            "pandas": "CALLED"
+            "networkx": "CALLED"
           },
           "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0116"
+            "microsoft/graphrag@5faaaf4f5685#EV-0109"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        }
+      },
+      "used_by": 4,
+      "shared": true,
+      "libraries_across_repos": [
+        "networkx"
+      ],
+      "claim": "4 of 8 repositories import or call graph-processing",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "linguistic-parsing",
+      "category": "algorithm",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "spacy"
+          ],
+          "library_levels": {
+            "spacy": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0263"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "spacy"
+          ],
+          "library_levels": {
+            "spacy": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0237"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "spacy"
+          ],
+          "library_levels": {
+            "spacy": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0110"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "spacy"
+          ],
+          "library_levels": {
+            "spacy": "CALLED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0113"
           ],
           "role": null,
           "role_status": null,
@@ -377,31 +1790,572 @@
         "zylon-ai/private-gpt": {
           "usage_level": "CALLED",
           "libraries": [
-            "pandas"
+            "spacy"
           ],
           "library_levels": {
-            "pandas": "CALLED"
+            "spacy": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0149"
           ],
           "role": null,
           "role_status": null,
           "refined": []
         }
       },
-      "used_by": 2,
+      "used_by": 4,
       "shared": true,
       "libraries_across_repos": [
-        "pandas"
+        "spacy"
       ],
-      "claim": "2 of 3 repositories import or call dataframe",
+      "claim": "4 of 8 repositories import or call linguistic-parsing",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "browser-automation",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "playwright / selenium"
+          ],
+          "library_levels": {
+            "playwright / selenium": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0276"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "playwright / selenium"
+          ],
+          "library_levels": {
+            "playwright / selenium": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0079"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "playwright / selenium"
+          ],
+          "library_levels": {
+            "playwright / selenium": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0157"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "playwright / selenium"
+          ],
+          "library_levels": {
+            "playwright / selenium": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0166"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 4,
+      "shared": true,
+      "libraries_across_repos": [
+        "playwright / selenium"
+      ],
+      "claim": "4 of 8 repositories import or call browser-automation",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "dynamic-code-execution",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins"
+          ],
+          "library_levels": {
+            "builtins": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0273"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "NON_PRODUCTION_ONLY",
+          "libraries": [
+            "builtins"
+          ],
+          "library_levels": {
+            "builtins": "NON_PRODUCTION_ONLY"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0251"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "NON_PRODUCTION_ONLY",
+          "libraries": [
+            "builtins"
+          ],
+          "library_levels": {
+            "builtins": "NON_PRODUCTION_ONLY"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0114"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins"
+          ],
+          "library_levels": {
+            "builtins": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0076"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "simonw/llm": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins"
+          ],
+          "library_levels": {
+            "builtins": "CALLED"
+          },
+          "evidence": [
+            "simonw/llm@fe283cb9b4d9#EV-0033"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "builtins"
+          ],
+          "library_levels": {
+            "builtins": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0161"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 4,
+      "shared": true,
+      "libraries_across_repos": [
+        "builtins"
+      ],
+      "claim": "4 of 8 repositories import or call dynamic-code-execution",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "retrieval-augmented-generation",
+      "category": "ai",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "llama-index"
+          ],
+          "library_levels": {
+            "llama-index": "CALLED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0259"
+          ],
+          "role": "INCIDENTAL",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "llama-index"
+          ],
+          "library_levels": {
+            "llama-index": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0228"
+          ],
+          "role": "INCIDENTAL",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "llama-index"
+          ],
+          "library_levels": {
+            "llama-index": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0145"
+          ],
+          "role": "CENTRAL",
+          "role_status": "INFERRED",
+          "refined": []
+        }
+      },
+      "used_by": 3,
+      "shared": true,
+      "libraries_across_repos": [
+        "llama-index"
+      ],
+      "claim": "3 of 8 repositories import or call retrieval-augmented-generation",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "binary-search",
+      "category": "algorithm",
+      "cells": {
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "bisect (stdlib)"
+          ],
+          "library_levels": {
+            "bisect (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0236"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "bisect (stdlib)"
+          ],
+          "library_levels": {
+            "bisect (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0109"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "bisect (stdlib)"
+          ],
+          "library_levels": {
+            "bisect (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0148"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 3,
+      "shared": true,
+      "libraries_across_repos": [
+        "bisect (stdlib)"
+      ],
+      "claim": "3 of 8 repositories import or call binary-search",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "dense-linear-algebra",
+      "category": "algorithm",
+      "cells": {
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "numpy"
+          ],
+          "library_levels": {
+            "numpy": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0234"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "numpy"
+          ],
+          "library_levels": {
+            "numpy": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0107"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "numpy"
+          ],
+          "library_levels": {
+            "numpy": "CALLED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0110"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 3,
+      "shared": true,
+      "libraries_across_repos": [
+        "numpy"
+      ],
+      "claim": "3 of 8 repositories import or call dense-linear-algebra",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "inbound-http",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "web frameworks"
+          ],
+          "library_levels": {
+            "web frameworks": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0270"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "web frameworks"
+          ],
+          "library_levels": {
+            "web frameworks": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0248"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "NON_PRODUCTION_ONLY",
+          "libraries": [
+            "web frameworks"
+          ],
+          "library_levels": {
+            "web frameworks": "NON_PRODUCTION_ONLY"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0073"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "web frameworks"
+          ],
+          "library_levels": {
+            "web frameworks": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0152"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "web frameworks"
+          ],
+          "library_levels": {
+            "web frameworks": "DECLARED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0122"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "web frameworks"
+          ],
+          "library_levels": {
+            "web frameworks": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0159"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 3,
+      "shared": true,
+      "libraries_across_repos": [
+        "web frameworks"
+      ],
+      "claim": "3 of 8 repositories import or call inbound-http",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "object-serialization",
+      "category": "storage",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "pickle (stdlib)"
+          ],
+          "library_levels": {
+            "pickle (stdlib)": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0268"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pickle (stdlib)"
+          ],
+          "library_levels": {
+            "pickle (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0246"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pickle (stdlib)"
+          ],
+          "library_levels": {
+            "pickle (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0071"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pickle (stdlib)"
+          ],
+          "library_levels": {
+            "pickle (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0157"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 3,
+      "shared": true,
+      "libraries_across_repos": [
+        "pickle (stdlib)"
+      ],
+      "claim": "3 of 8 repositories import or call object-serialization",
       "status": "CONFIRMED"
     },
     {
       "primitive": "object-store",
       "category": "storage",
       "cells": {
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "boto3"
+          ],
+          "library_levels": {
+            "boto3": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0150"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
         "microsoft/graphrag": {
           "usage_level": "CALLED",
           "libraries": [
@@ -426,7 +2380,81 @@
             "boto3": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0155"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0156"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 3,
+      "shared": true,
+      "libraries_across_repos": [
+        "azure-storage-blob",
+        "boto3"
+      ],
+      "claim": "3 of 8 repositories import or call object-store via 2 different libraries",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "llm-orchestration",
+      "category": "ai",
+      "cells": {
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "langchain"
+          ],
+          "library_levels": {
+            "langchain": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0227"
+          ],
+          "role": "INCIDENTAL",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "huggingface/smolagents": {
+          "usage_level": "NON_PRODUCTION_ONLY",
+          "libraries": [
+            "langchain"
+          ],
+          "library_levels": {
+            "langchain": "NON_PRODUCTION_ONLY"
+          },
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0066"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "langchain"
+          ],
+          "library_levels": {
+            "langchain": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0142"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "NON_PRODUCTION_ONLY",
+          "libraries": [
+            "langchain"
+          ],
+          "library_levels": {
+            "langchain": "NON_PRODUCTION_ONLY"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0144"
           ],
           "role": null,
           "role_status": null,
@@ -436,122 +2464,245 @@
       "used_by": 2,
       "shared": true,
       "libraries_across_repos": [
-        "azure-storage-blob",
-        "boto3"
+        "langchain"
       ],
-      "claim": "2 of 3 repositories import or call object-store via 2 different libraries",
+      "claim": "2 of 8 repositories import or call llm-orchestration",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "neural-network-inference",
+      "primitive": "local-llm-inference",
       "category": "ai",
       "cells": {
-        "zylon-ai/private-gpt": {
+        "HKUDS/LightRAG": {
           "usage_level": "CALLED",
           "libraries": [
-            "transformers"
+            "ollama"
           ],
           "library_levels": {
-            "transformers": "CALLED"
+            "ollama": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0141"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0222"
           ],
           "role": null,
           "role_status": null,
           "refined": []
-        }
-      },
-      "used_by": 1,
-      "shared": false,
-      "libraries_across_repos": [
-        "transformers"
-      ],
-      "claim": "1 of 3 repositories import or call neural-network-inference",
-      "status": "CONFIRMED"
-    },
-    {
-      "primitive": "retrieval-augmented-generation",
-      "category": "ai",
-      "cells": {
-        "zylon-ai/private-gpt": {
+        },
+        "huggingface/smolagents": {
           "usage_level": "CALLED",
           "libraries": [
-            "llama-index"
+            "vllm"
           ],
           "library_levels": {
-            "llama-index": "CALLED"
+            "vllm": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0144"
+            "huggingface/smolagents@536e43b8d73c#EV-0061"
           ],
-          "role": "CENTRAL",
+          "role": "UNKNOWN",
           "role_status": "INFERRED",
           "refined": []
         }
       },
-      "used_by": 1,
-      "shared": false,
+      "used_by": 2,
+      "shared": true,
       "libraries_across_repos": [
-        "llama-index"
+        "ollama",
+        "vllm"
       ],
-      "claim": "1 of 3 repositories import or call retrieval-augmented-generation",
+      "claim": "2 of 8 repositories import or call local-llm-inference via 2 different libraries",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "tool-calling-protocol",
+      "primitive": "text-embedding",
       "category": "ai",
       "cells": {
-        "zylon-ai/private-gpt": {
-          "usage_level": "CALLED",
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
           "libraries": [
-            "mcp"
+            "sentence-transformers"
           ],
           "library_levels": {
-            "mcp": "CALLED"
+            "sentence-transformers": "DECLARED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0146"
+            "Aider-AI/aider@5dc9490bb35f#EV-0257"
           ],
           "role": null,
           "role_status": null,
           "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "sentence-transformers"
+          ],
+          "library_levels": {
+            "sentence-transformers": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0101"
+          ],
+          "role": "INCIDENTAL",
+          "role_status": "INFERRED",
+          "refined": [
+            "cross-encoder-reranking"
+          ]
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "sentence-transformers"
+          ],
+          "library_levels": {
+            "sentence-transformers": "CALLED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0139"
+          ],
+          "role": "CENTRAL",
+          "role_status": "INFERRED",
+          "refined": [
+            "cross-encoder-reranking"
+          ]
         }
       },
-      "used_by": 1,
-      "shared": false,
+      "used_by": 2,
+      "shared": true,
       "libraries_across_repos": [
-        "mcp"
+        "sentence-transformers"
       ],
-      "claim": "1 of 3 repositories import or call tool-calling-protocol",
+      "claim": "2 of 8 repositories import or call text-embedding",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "binary-search",
+      "primitive": "priority-queue",
       "category": "algorithm",
       "cells": {
-        "zylon-ai/private-gpt": {
+        "HKUDS/LightRAG": {
           "usage_level": "CALLED",
           "libraries": [
-            "bisect (stdlib)"
+            "heapq (stdlib)"
           ],
           "library_levels": {
-            "bisect (stdlib)": "CALLED"
+            "heapq (stdlib)": "CALLED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0147"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0235"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "deepset-ai/haystack": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "heapq (stdlib)"
+          ],
+          "library_levels": {
+            "heapq (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0108"
           ],
           "role": null,
           "role_status": null,
           "refined": []
         }
       },
-      "used_by": 1,
-      "shared": false,
+      "used_by": 2,
+      "shared": true,
       "libraries_across_repos": [
-        "bisect (stdlib)"
+        "heapq (stdlib)"
       ],
-      "claim": "1 of 3 repositories import or call binary-search",
+      "claim": "2 of 8 repositories import or call priority-queue",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "document-store",
+      "category": "storage",
+      "cells": {
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pymongo / motor"
+          ],
+          "library_levels": {
+            "pymongo / motor": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "microsoft/graphrag": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "azure-cosmos"
+          ],
+          "library_levels": {
+            "azure-cosmos": "CALLED"
+          },
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0119"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 2,
+      "shared": true,
+      "libraries_across_repos": [
+        "azure-cosmos",
+        "pymongo / motor"
+      ],
+      "claim": "2 of 8 repositories import or call document-store via 2 different libraries",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "key-value-store",
+      "category": "storage",
+      "cells": {
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "redis"
+          ],
+          "library_levels": {
+            "redis": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0241"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "redis"
+          ],
+          "library_levels": {
+            "redis": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
+          ],
+          "role": "SUPPORTING",
+          "role_status": "INFERRED",
+          "refined": []
+        }
+      },
+      "used_by": 2,
+      "shared": true,
+      "libraries_across_repos": [
+        "redis"
+      ],
+      "claim": "2 of 8 repositories import or call key-value-store",
       "status": "CONFIRMED"
     },
     {
@@ -581,23 +2732,23 @@
       "libraries_across_repos": [
         "graspologic / leidenalg"
       ],
-      "claim": "1 of 3 repositories import or call community-detection",
+      "claim": "1 of 8 repositories import or call community-detection",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "dense-linear-algebra",
-      "category": "algorithm",
+      "primitive": "background-task-queue",
+      "category": "boundary",
       "cells": {
-        "microsoft/graphrag": {
+        "zylon-ai/private-gpt": {
           "usage_level": "CALLED",
           "libraries": [
-            "numpy"
+            "celery / rq / dramatiq"
           ],
           "library_levels": {
-            "numpy": "CALLED"
+            "celery / rq / dramatiq": "CALLED"
           },
           "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0110"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0165"
           ],
           "role": null,
           "role_status": null,
@@ -607,27 +2758,113 @@
       "used_by": 1,
       "shared": false,
       "libraries_across_repos": [
-        "numpy"
+        "celery / rq / dramatiq"
       ],
-      "claim": "1 of 3 repositories import or call dense-linear-algebra",
+      "claim": "1 of 8 repositories import or call background-task-queue",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "graph-processing",
-      "category": "algorithm",
+      "primitive": "bidirectional-stream",
+      "category": "boundary",
       "cells": {
-        "microsoft/graphrag": {
+        "huggingface/smolagents": {
           "usage_level": "CALLED",
           "libraries": [
-            "networkx"
+            "websockets"
           ],
           "library_levels": {
-            "networkx": "CALLED"
+            "websockets": "CALLED"
           },
           "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0109"
+            "huggingface/smolagents@536e43b8d73c#EV-0074"
           ],
-          "role": "SUPPORTING",
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "khoj-ai/khoj": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "websockets"
+          ],
+          "library_levels": {
+            "websockets": "DECLARED"
+          },
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0153"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 1,
+      "shared": false,
+      "libraries_across_repos": [
+        "websockets"
+      ],
+      "claim": "1 of 8 repositories import or call bidirectional-stream",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "message-queue",
+      "category": "boundary",
+      "cells": {
+        "zylon-ai/private-gpt": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "queue clients"
+          ],
+          "library_levels": {
+            "queue clients": "CALLED"
+          },
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0164"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 1,
+      "shared": false,
+      "libraries_across_repos": [
+        "queue clients"
+      ],
+      "claim": "1 of 8 repositories import or call message-queue",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "plugin-registry",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "pluggy / stevedore"
+          ],
+          "library_levels": {
+            "pluggy / stevedore": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0277"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "simonw/llm": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "pluggy / stevedore"
+          ],
+          "library_levels": {
+            "pluggy / stevedore": "CALLED"
+          },
+          "evidence": [
+            "simonw/llm@fe283cb9b4d9#EV-0036"
+          ],
+          "role": "CENTRAL",
           "role_status": "INFERRED",
           "refined": []
         }
@@ -635,15 +2872,101 @@
       "used_by": 1,
       "shared": false,
       "libraries_across_repos": [
-        "networkx"
+        "pluggy / stevedore"
       ],
-      "claim": "1 of 3 repositories import or call graph-processing",
+      "claim": "1 of 8 repositories import or call plugin-registry",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "raw-socket",
+      "category": "boundary",
+      "cells": {
+        "HKUDS/LightRAG": {
+          "usage_level": "CALLED",
+          "libraries": [
+            "socket (stdlib)"
+          ],
+          "library_levels": {
+            "socket (stdlib)": "CALLED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0254"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 1,
+      "shared": false,
+      "libraries_across_repos": [
+        "socket (stdlib)"
+      ],
+      "claim": "1 of 8 repositories import or call raw-socket",
+      "status": "CONFIRMED"
+    },
+    {
+      "primitive": "remote-procedure-call",
+      "category": "boundary",
+      "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "grpcio"
+          ],
+          "library_levels": {
+            "grpcio": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0271"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
+        "HKUDS/LightRAG": {
+          "usage_level": "IMPORTED",
+          "libraries": [
+            "grpcio"
+          ],
+          "library_levels": {
+            "grpcio": "IMPORTED"
+          },
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0249"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        }
+      },
+      "used_by": 1,
+      "shared": false,
+      "libraries_across_repos": [
+        "grpcio"
+      ],
+      "claim": "1 of 8 repositories import or call remote-procedure-call",
       "status": "CONFIRMED"
     },
     {
       "primitive": "columnar-file-format",
       "category": "storage",
       "cells": {
+        "Aider-AI/aider": {
+          "usage_level": "DECLARED",
+          "libraries": [
+            "pyarrow"
+          ],
+          "library_levels": {
+            "pyarrow": "DECLARED"
+          },
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0267"
+          ],
+          "role": null,
+          "role_status": null,
+          "refined": []
+        },
         "microsoft/graphrag": {
           "usage_level": "CALLED",
           "libraries": [
@@ -665,133 +2988,23 @@
       "libraries_across_repos": [
         "pyarrow"
       ],
-      "claim": "1 of 3 repositories import or call columnar-file-format",
+      "claim": "1 of 8 repositories import or call columnar-file-format",
       "status": "CONFIRMED"
     },
     {
-      "primitive": "document-store",
-      "category": "storage",
+      "primitive": "bm25-ranking",
+      "category": "algorithm",
       "cells": {
-        "microsoft/graphrag": {
-          "usage_level": "CALLED",
-          "libraries": [
-            "azure-cosmos"
-          ],
-          "library_levels": {
-            "azure-cosmos": "CALLED"
-          },
-          "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0119"
-          ],
-          "role": null,
-          "role_status": null,
-          "refined": []
-        }
-      },
-      "used_by": 1,
-      "shared": false,
-      "libraries_across_repos": [
-        "azure-cosmos"
-      ],
-      "claim": "1 of 3 repositories import or call document-store",
-      "status": "CONFIRMED"
-    },
-    {
-      "primitive": "key-value-store",
-      "category": "storage",
-      "cells": {
-        "zylon-ai/private-gpt": {
-          "usage_level": "CALLED",
-          "libraries": [
-            "redis"
-          ],
-          "library_levels": {
-            "redis": "CALLED"
-          },
-          "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0152"
-          ],
-          "role": "SUPPORTING",
-          "role_status": "INFERRED",
-          "refined": []
-        }
-      },
-      "used_by": 1,
-      "shared": false,
-      "libraries_across_repos": [
-        "redis"
-      ],
-      "claim": "1 of 3 repositories import or call key-value-store",
-      "status": "CONFIRMED"
-    },
-    {
-      "primitive": "object-serialization",
-      "category": "storage",
-      "cells": {
-        "zylon-ai/private-gpt": {
-          "usage_level": "CALLED",
-          "libraries": [
-            "pickle (stdlib)"
-          ],
-          "library_levels": {
-            "pickle (stdlib)": "CALLED"
-          },
-          "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0156"
-          ],
-          "role": null,
-          "role_status": null,
-          "refined": []
-        }
-      },
-      "used_by": 1,
-      "shared": false,
-      "libraries_across_repos": [
-        "pickle (stdlib)"
-      ],
-      "claim": "1 of 3 repositories import or call object-serialization",
-      "status": "CONFIRMED"
-    },
-    {
-      "primitive": "llm-orchestration",
-      "category": "ai",
-      "cells": {
-        "zylon-ai/private-gpt": {
-          "usage_level": "NON_PRODUCTION_ONLY",
-          "libraries": [
-            "langchain"
-          ],
-          "library_levels": {
-            "langchain": "NON_PRODUCTION_ONLY"
-          },
-          "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0143"
-          ],
-          "role": null,
-          "role_status": null,
-          "refined": []
-        }
-      },
-      "used_by": 0,
-      "shared": false,
-      "libraries_across_repos": [],
-      "claim": "0 of 3 repositories import or call llm-orchestration",
-      "status": "CONFIRMED"
-    },
-    {
-      "primitive": "tensor-computation-autodiff",
-      "category": "ai",
-      "cells": {
-        "zylon-ai/private-gpt": {
+        "huggingface/smolagents": {
           "usage_level": "DECLARED",
           "libraries": [
-            "pytorch"
+            "rank-bm25"
           ],
           "library_levels": {
-            "pytorch": "DECLARED"
+            "rank-bm25": "DECLARED"
           },
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0142"
+            "huggingface/smolagents@536e43b8d73c#EV-0068"
           ],
           "role": null,
           "role_status": null,
@@ -801,11 +3014,822 @@
       "used_by": 0,
       "shared": false,
       "libraries_across_repos": [],
-      "claim": "0 of 3 repositories import or call tensor-computation-autodiff",
+      "claim": "0 of 8 repositories import or call bm25-ranking",
       "status": "CONFIRMED"
     }
   ],
   "similarity": [
+    {
+      "a": "Aider-AI/aider",
+      "b": "HKUDS/LightRAG",
+      "jaccard": 0.211,
+      "shared": [
+        "dataframe",
+        "graph-processing",
+        "hosted-llm-inference",
+        "retrieval-augmented-generation"
+      ],
+      "only_a": [],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "binary-search",
+        "bpe-tokenization",
+        "dense-linear-algebra",
+        "document-store",
+        "key-value-store",
+        "linguistic-parsing",
+        "llm-orchestration",
+        "local-llm-inference",
+        "neural-network-inference",
+        "object-serialization",
+        "priority-queue",
+        "relational-store",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "Aider-AI/aider",
+      "b": "deepset-ai/haystack",
+      "jaccard": 0.25,
+      "shared": [
+        "dataframe",
+        "graph-processing",
+        "hosted-llm-inference"
+      ],
+      "only_a": [
+        "retrieval-augmented-generation"
+      ],
+      "only_b": [
+        "binary-search",
+        "bpe-tokenization",
+        "dense-linear-algebra",
+        "linguistic-parsing",
+        "neural-network-inference",
+        "priority-queue",
+        "tensor-computation-autodiff",
+        "text-embedding"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "Aider-AI/aider",
+      "b": "huggingface/smolagents",
+      "jaccard": 0.111,
+      "shared": [
+        "hosted-llm-inference"
+      ],
+      "only_a": [
+        "dataframe",
+        "graph-processing",
+        "retrieval-augmented-generation"
+      ],
+      "only_b": [
+        "local-llm-inference",
+        "neural-network-inference",
+        "object-serialization",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "shared_system": [
+        "browser-automation",
+        "dynamic-code-execution",
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "Aider-AI/aider",
+      "b": "khoj-ai/khoj",
+      "jaccard": 0.077,
+      "shared": [
+        "hosted-llm-inference"
+      ],
+      "only_a": [
+        "dataframe",
+        "graph-processing",
+        "retrieval-augmented-generation"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "llm-orchestration",
+        "neural-network-inference",
+        "object-store",
+        "relational-store",
+        "tensor-computation-autodiff",
+        "text-embedding",
+        "tool-calling-protocol"
+      ],
+      "shared_system": [
+        "browser-automation",
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "Aider-AI/aider",
+      "b": "microsoft/graphrag",
+      "jaccard": 0.231,
+      "shared": [
+        "dataframe",
+        "graph-processing",
+        "hosted-llm-inference"
+      ],
+      "only_a": [
+        "retrieval-augmented-generation"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "columnar-file-format",
+        "community-detection",
+        "dense-linear-algebra",
+        "document-store",
+        "linguistic-parsing",
+        "object-store",
+        "relational-store"
+      ],
+      "shared_system": [
+        "filesystem-io",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "Aider-AI/aider",
+      "b": "simonw/llm",
+      "jaccard": 0.2,
+      "shared": [
+        "hosted-llm-inference"
+      ],
+      "only_a": [
+        "dataframe",
+        "graph-processing",
+        "retrieval-augmented-generation"
+      ],
+      "only_b": [
+        "relational-store"
+      ],
+      "shared_system": [
+        "dynamic-code-execution",
+        "dynamic-import",
+        "filesystem-io"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "Aider-AI/aider",
+      "b": "zylon-ai/private-gpt",
+      "jaccard": 0.214,
+      "shared": [
+        "dataframe",
+        "hosted-llm-inference",
+        "retrieval-augmented-generation"
+      ],
+      "only_a": [
+        "graph-processing"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "binary-search",
+        "bpe-tokenization",
+        "key-value-store",
+        "linguistic-parsing",
+        "neural-network-inference",
+        "object-serialization",
+        "object-store",
+        "relational-store",
+        "tool-calling-protocol"
+      ],
+      "shared_system": [
+        "browser-automation",
+        "dynamic-code-execution",
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "HKUDS/LightRAG",
+      "b": "deepset-ai/haystack",
+      "jaccard": 0.5,
+      "shared": [
+        "binary-search",
+        "bpe-tokenization",
+        "dataframe",
+        "dense-linear-algebra",
+        "graph-processing",
+        "hosted-llm-inference",
+        "linguistic-parsing",
+        "neural-network-inference",
+        "priority-queue",
+        "tensor-computation-autodiff"
+      ],
+      "only_a": [
+        "approximate-nearest-neighbor",
+        "document-store",
+        "key-value-store",
+        "llm-orchestration",
+        "local-llm-inference",
+        "object-serialization",
+        "relational-store",
+        "retrieval-augmented-generation",
+        "tool-calling-protocol"
+      ],
+      "only_b": [
+        "text-embedding"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "HKUDS/LightRAG",
+      "b": "huggingface/smolagents",
+      "jaccard": 0.316,
+      "shared": [
+        "hosted-llm-inference",
+        "local-llm-inference",
+        "neural-network-inference",
+        "object-serialization",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "only_a": [
+        "approximate-nearest-neighbor",
+        "binary-search",
+        "bpe-tokenization",
+        "dataframe",
+        "dense-linear-algebra",
+        "document-store",
+        "graph-processing",
+        "key-value-store",
+        "linguistic-parsing",
+        "llm-orchestration",
+        "priority-queue",
+        "relational-store",
+        "retrieval-augmented-generation"
+      ],
+      "only_b": [],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "HKUDS/LightRAG",
+      "b": "khoj-ai/khoj",
+      "jaccard": 0.381,
+      "shared": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "hosted-llm-inference",
+        "llm-orchestration",
+        "neural-network-inference",
+        "relational-store",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "only_a": [
+        "binary-search",
+        "dataframe",
+        "dense-linear-algebra",
+        "document-store",
+        "graph-processing",
+        "key-value-store",
+        "linguistic-parsing",
+        "local-llm-inference",
+        "object-serialization",
+        "priority-queue",
+        "retrieval-augmented-generation"
+      ],
+      "only_b": [
+        "object-store",
+        "text-embedding"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "inbound-http",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "HKUDS/LightRAG",
+      "b": "microsoft/graphrag",
+      "jaccard": 0.409,
+      "shared": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "dataframe",
+        "dense-linear-algebra",
+        "document-store",
+        "graph-processing",
+        "hosted-llm-inference",
+        "linguistic-parsing",
+        "relational-store"
+      ],
+      "only_a": [
+        "binary-search",
+        "key-value-store",
+        "llm-orchestration",
+        "local-llm-inference",
+        "neural-network-inference",
+        "object-serialization",
+        "priority-queue",
+        "retrieval-augmented-generation",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "only_b": [
+        "columnar-file-format",
+        "community-detection",
+        "object-store"
+      ],
+      "shared_system": [
+        "filesystem-io",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "HKUDS/LightRAG",
+      "b": "simonw/llm",
+      "jaccard": 0.105,
+      "shared": [
+        "hosted-llm-inference",
+        "relational-store"
+      ],
+      "only_a": [
+        "approximate-nearest-neighbor",
+        "binary-search",
+        "bpe-tokenization",
+        "dataframe",
+        "dense-linear-algebra",
+        "document-store",
+        "graph-processing",
+        "key-value-store",
+        "linguistic-parsing",
+        "llm-orchestration",
+        "local-llm-inference",
+        "neural-network-inference",
+        "object-serialization",
+        "priority-queue",
+        "retrieval-augmented-generation",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "only_b": [],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "HKUDS/LightRAG",
+      "b": "zylon-ai/private-gpt",
+      "jaccard": 0.6,
+      "shared": [
+        "approximate-nearest-neighbor",
+        "binary-search",
+        "bpe-tokenization",
+        "dataframe",
+        "hosted-llm-inference",
+        "key-value-store",
+        "linguistic-parsing",
+        "neural-network-inference",
+        "object-serialization",
+        "relational-store",
+        "retrieval-augmented-generation",
+        "tool-calling-protocol"
+      ],
+      "only_a": [
+        "dense-linear-algebra",
+        "document-store",
+        "graph-processing",
+        "llm-orchestration",
+        "local-llm-inference",
+        "priority-queue",
+        "tensor-computation-autodiff"
+      ],
+      "only_b": [
+        "object-store"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "inbound-http",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "deepset-ai/haystack",
+      "b": "huggingface/smolagents",
+      "jaccard": 0.214,
+      "shared": [
+        "hosted-llm-inference",
+        "neural-network-inference",
+        "tensor-computation-autodiff"
+      ],
+      "only_a": [
+        "binary-search",
+        "bpe-tokenization",
+        "dataframe",
+        "dense-linear-algebra",
+        "graph-processing",
+        "linguistic-parsing",
+        "priority-queue",
+        "text-embedding"
+      ],
+      "only_b": [
+        "local-llm-inference",
+        "object-serialization",
+        "tool-calling-protocol"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "deepset-ai/haystack",
+      "b": "khoj-ai/khoj",
+      "jaccard": 0.312,
+      "shared": [
+        "bpe-tokenization",
+        "hosted-llm-inference",
+        "neural-network-inference",
+        "tensor-computation-autodiff",
+        "text-embedding"
+      ],
+      "only_a": [
+        "binary-search",
+        "dataframe",
+        "dense-linear-algebra",
+        "graph-processing",
+        "linguistic-parsing",
+        "priority-queue"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "llm-orchestration",
+        "object-store",
+        "relational-store",
+        "tool-calling-protocol"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "deepset-ai/haystack",
+      "b": "microsoft/graphrag",
+      "jaccard": 0.353,
+      "shared": [
+        "bpe-tokenization",
+        "dataframe",
+        "dense-linear-algebra",
+        "graph-processing",
+        "hosted-llm-inference",
+        "linguistic-parsing"
+      ],
+      "only_a": [
+        "binary-search",
+        "neural-network-inference",
+        "priority-queue",
+        "tensor-computation-autodiff",
+        "text-embedding"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "columnar-file-format",
+        "community-detection",
+        "document-store",
+        "object-store",
+        "relational-store"
+      ],
+      "shared_system": [
+        "filesystem-io",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "deepset-ai/haystack",
+      "b": "simonw/llm",
+      "jaccard": 0.083,
+      "shared": [
+        "hosted-llm-inference"
+      ],
+      "only_a": [
+        "binary-search",
+        "bpe-tokenization",
+        "dataframe",
+        "dense-linear-algebra",
+        "graph-processing",
+        "linguistic-parsing",
+        "neural-network-inference",
+        "priority-queue",
+        "tensor-computation-autodiff",
+        "text-embedding"
+      ],
+      "only_b": [
+        "relational-store"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "deepset-ai/haystack",
+      "b": "zylon-ai/private-gpt",
+      "jaccard": 0.333,
+      "shared": [
+        "binary-search",
+        "bpe-tokenization",
+        "dataframe",
+        "hosted-llm-inference",
+        "linguistic-parsing",
+        "neural-network-inference"
+      ],
+      "only_a": [
+        "dense-linear-algebra",
+        "graph-processing",
+        "priority-queue",
+        "tensor-computation-autodiff",
+        "text-embedding"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "key-value-store",
+        "object-serialization",
+        "object-store",
+        "relational-store",
+        "retrieval-augmented-generation",
+        "tool-calling-protocol"
+      ],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "huggingface/smolagents",
+      "b": "khoj-ai/khoj",
+      "jaccard": 0.333,
+      "shared": [
+        "hosted-llm-inference",
+        "neural-network-inference",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "only_a": [
+        "local-llm-inference",
+        "object-serialization"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "llm-orchestration",
+        "object-store",
+        "relational-store",
+        "text-embedding"
+      ],
+      "shared_system": [
+        "browser-automation",
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "huggingface/smolagents",
+      "b": "microsoft/graphrag",
+      "jaccard": 0.059,
+      "shared": [
+        "hosted-llm-inference"
+      ],
+      "only_a": [
+        "local-llm-inference",
+        "neural-network-inference",
+        "object-serialization",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "columnar-file-format",
+        "community-detection",
+        "dataframe",
+        "dense-linear-algebra",
+        "document-store",
+        "graph-processing",
+        "linguistic-parsing",
+        "object-store",
+        "relational-store"
+      ],
+      "shared_system": [
+        "filesystem-io"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "huggingface/smolagents",
+      "b": "simonw/llm",
+      "jaccard": 0.143,
+      "shared": [
+        "hosted-llm-inference"
+      ],
+      "only_a": [
+        "local-llm-inference",
+        "neural-network-inference",
+        "object-serialization",
+        "tensor-computation-autodiff",
+        "tool-calling-protocol"
+      ],
+      "only_b": [
+        "relational-store"
+      ],
+      "shared_system": [
+        "dynamic-code-execution",
+        "dynamic-import",
+        "filesystem-io"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "huggingface/smolagents",
+      "b": "zylon-ai/private-gpt",
+      "jaccard": 0.267,
+      "shared": [
+        "hosted-llm-inference",
+        "neural-network-inference",
+        "object-serialization",
+        "tool-calling-protocol"
+      ],
+      "only_a": [
+        "local-llm-inference",
+        "tensor-computation-autodiff"
+      ],
+      "only_b": [
+        "approximate-nearest-neighbor",
+        "binary-search",
+        "bpe-tokenization",
+        "dataframe",
+        "key-value-store",
+        "linguistic-parsing",
+        "object-store",
+        "relational-store",
+        "retrieval-augmented-generation"
+      ],
+      "shared_system": [
+        "browser-automation",
+        "dynamic-code-execution",
+        "dynamic-import",
+        "filesystem-io",
+        "outbound-http"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "khoj-ai/khoj",
+      "b": "microsoft/graphrag",
+      "jaccard": 0.294,
+      "shared": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "hosted-llm-inference",
+        "object-store",
+        "relational-store"
+      ],
+      "only_a": [
+        "llm-orchestration",
+        "neural-network-inference",
+        "tensor-computation-autodiff",
+        "text-embedding",
+        "tool-calling-protocol"
+      ],
+      "only_b": [
+        "columnar-file-format",
+        "community-detection",
+        "dataframe",
+        "dense-linear-algebra",
+        "document-store",
+        "graph-processing",
+        "linguistic-parsing"
+      ],
+      "shared_system": [
+        "filesystem-io",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "khoj-ai/khoj",
+      "b": "simonw/llm",
+      "jaccard": 0.2,
+      "shared": [
+        "hosted-llm-inference",
+        "relational-store"
+      ],
+      "only_a": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "llm-orchestration",
+        "neural-network-inference",
+        "object-store",
+        "tensor-computation-autodiff",
+        "text-embedding",
+        "tool-calling-protocol"
+      ],
+      "only_b": [],
+      "shared_system": [
+        "dynamic-import",
+        "filesystem-io"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "a": "khoj-ai/khoj",
+      "b": "zylon-ai/private-gpt",
+      "jaccard": 0.438,
+      "shared": [
+        "approximate-nearest-neighbor",
+        "bpe-tokenization",
+        "hosted-llm-inference",
+        "neural-network-inference",
+        "object-store",
+        "relational-store",
+        "tool-calling-protocol"
+      ],
+      "only_a": [
+        "llm-orchestration",
+        "tensor-computation-autodiff",
+        "text-embedding"
+      ],
+      "only_b": [
+        "binary-search",
+        "dataframe",
+        "key-value-store",
+        "linguistic-parsing",
+        "object-serialization",
+        "retrieval-augmented-generation"
+      ],
+      "shared_system": [
+        "browser-automation",
+        "dynamic-import",
+        "filesystem-io",
+        "inbound-http",
+        "outbound-http",
+        "subprocess-execution"
+      ],
+      "status": "CONFIRMED"
+    },
     {
       "a": "microsoft/graphrag",
       "b": "simonw/llm",
@@ -827,6 +3851,9 @@
         "object-store"
       ],
       "only_b": [],
+      "shared_system": [
+        "filesystem-io"
+      ],
       "status": "CONFIRMED"
     },
     {
@@ -857,6 +3884,10 @@
         "retrieval-augmented-generation",
         "tool-calling-protocol"
       ],
+      "shared_system": [
+        "filesystem-io",
+        "subprocess-execution"
+      ],
       "status": "CONFIRMED"
     },
     {
@@ -881,6 +3912,11 @@
         "retrieval-augmented-generation",
         "tool-calling-protocol"
       ],
+      "shared_system": [
+        "dynamic-code-execution",
+        "dynamic-import",
+        "filesystem-io"
+      ],
       "status": "CONFIRMED"
     }
   ],
@@ -888,6 +3924,98 @@
     {
       "role": "generation",
       "repos": {
+        "Aider-AI/aider": {
+          "components": [
+            {
+              "name": "aider.coders",
+              "responsibility": "Coder classes that send the chat to a model, parse edits from the reply, apply them, and re-prompt with lint, test or edit errors up to three times.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0284"
+          ],
+          "status": "INFERRED"
+        },
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag (root modules)",
+              "responsibility": "Core operations: extract entities and relations with a model, merge them into a graph, search graph and vectors, and generate the answer.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "tiktoken (bpe-tokenization)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
+          ],
+          "status": "INFERRED"
+        },
+        "deepset-ai/haystack": {
+          "components": [
+            {
+              "name": "haystack.components.generators",
+              "responsibility": "Chat and image generators for OpenAI and Azure OpenAI.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [
+            "openai (hosted-llm-inference)"
+          ],
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0126",
+            "deepset-ai/haystack@239098158f1d#EV-0099"
+          ],
+          "status": "INFERRED"
+        },
+        "huggingface/smolagents": {
+          "components": [
+            {
+              "name": "smolagents.agents",
+              "responsibility": "Runs the step loop: call the model, execute its tool calls or code, store observations, and repeat until a final answer or the step limit.",
+              "confidence": 0.9
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0085"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.routers",
+              "responsibility": "FastAPI routes for chat, content, agents and automations, plus the research loop that lets the model pick tools.",
+              "confidence": 0.85
+            },
+            {
+              "name": "khoj.processor.conversation",
+              "responsibility": "Builds chat messages and calls OpenAI, Anthropic and Google models behind similar functions.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "anthropic (hosted-llm-inference)",
+            "google-genai (hosted-llm-inference)",
+            "langchain (llm-orchestration)",
+            "openai (hosted-llm-inference)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0152",
+            "khoj-ai/khoj@df727c9994da#EV-0164",
+            "khoj-ai/khoj@df727c9994da#EV-0134",
+            "khoj-ai/khoj@df727c9994da#EV-0135",
+            "khoj-ai/khoj@df727c9994da#EV-0136"
+          ],
+          "status": "INFERRED"
+        },
         "microsoft/graphrag": {
           "components": [
             {
@@ -920,7 +4048,7 @@
           "components": [
             {
               "name": "private_gpt.components.engines",
-              "responsibility": "Chat engine running an iterative tool-calling loop (max_iterations, parallel tool calls, checkpoints, interceptors).",
+              "responsibility": "Chat engine running an iterative tool-calling loop (optional max_iterations, checkpoints, interceptors).",
               "confidence": 0.85
             }
           ],
@@ -933,20 +4061,147 @@
           "status": "INFERRED"
         }
       },
-      "in_repos": 3,
+      "in_repos": 8,
+      "comparison": "DIFFERENT",
       "differs": true,
+      "detected_in": [
+        "HKUDS/LightRAG",
+        "deepset-ai/haystack",
+        "khoj-ai/khoj",
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [
+        "Aider-AI/aider",
+        "huggingface/smolagents",
+        "microsoft/graphrag",
+        "simonw/llm"
+      ],
       "status": "INFERRED",
       "definition": "Builds prompts and turns model outputs into the product's answers or artifacts.",
-      "claim": "3 repositories have a generation component; their implementations differ"
+      "claim": "8 repositories have a generation component; the implementations detected in 4 of them differ; no implementation detected in Aider-AI/aider, huggingface/smolagents, microsoft/graphrag, simonw/llm"
     },
     {
       "role": "llm-provider-adapter",
       "repos": {
+        "Aider-AI/aider": {
+          "components": [
+            {
+              "name": "aider.models",
+              "responsibility": "Model settings and metadata, and the call that sends every completion through litellm.",
+              "confidence": 0.85
+            },
+            {
+              "name": "aider (root modules)",
+              "responsibility": "Mixed bucket: the repository map that ranks code symbols with PageRank, the lazy litellm loader, and a llama-index search over Aider's own help pages.",
+              "confidence": 0.65
+            }
+          ],
+          "implementations": [
+            "litellm (hosted-llm-inference)"
+          ],
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0288",
+            "Aider-AI/aider@5dc9490bb35f#EV-0283",
+            "Aider-AI/aider@5dc9490bb35f#EV-0261",
+            "Aider-AI/aider@5dc9490bb35f#EV-0259",
+            "Aider-AI/aider@5dc9490bb35f#EV-0255"
+          ],
+          "status": "INFERRED"
+        },
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag.llm",
+              "responsibility": "Model bindings for hosted and local providers, covering both completion and embeddings.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "anthropic (hosted-llm-inference)",
+            "boto3 (Bedrock / SageMaker) (hosted-llm-inference)",
+            "google-genai (hosted-llm-inference)",
+            "ollama (local-llm-inference)",
+            "openai (hosted-llm-inference)",
+            "transformers (neural-network-inference)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0267",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0218",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0219",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0220",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0221",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0222"
+          ],
+          "status": "INFERRED"
+        },
+        "deepset-ai/haystack": {
+          "components": [
+            {
+              "name": "haystack.components.generators",
+              "responsibility": "Chat and image generators for OpenAI and Azure OpenAI.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [
+            "openai (hosted-llm-inference)"
+          ],
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0126",
+            "deepset-ai/haystack@239098158f1d#EV-0099"
+          ],
+          "status": "INFERRED"
+        },
+        "huggingface/smolagents": {
+          "components": [
+            {
+              "name": "smolagents.models",
+              "responsibility": "One Model interface over hosted APIs (OpenAI, LiteLLM, Bedrock, Hugging Face) and local engines (transformers, vLLM, MLX).",
+              "confidence": 0.9
+            }
+          ],
+          "implementations": [
+            "boto3 (Bedrock / SageMaker) (hosted-llm-inference)",
+            "litellm (hosted-llm-inference)",
+            "openai (hosted-llm-inference)",
+            "transformers (neural-network-inference)",
+            "vllm (local-llm-inference)"
+          ],
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0084",
+            "huggingface/smolagents@536e43b8d73c#EV-0060",
+            "huggingface/smolagents@536e43b8d73c#EV-0058",
+            "huggingface/smolagents@536e43b8d73c#EV-0059",
+            "huggingface/smolagents@536e43b8d73c#EV-0062",
+            "huggingface/smolagents@536e43b8d73c#EV-0061"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.processor.conversation",
+              "responsibility": "Builds chat messages and calls OpenAI, Anthropic and Google models behind similar functions.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "anthropic (hosted-llm-inference)",
+            "google-genai (hosted-llm-inference)",
+            "openai (hosted-llm-inference)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0164",
+            "khoj-ai/khoj@df727c9994da#EV-0134",
+            "khoj-ai/khoj@df727c9994da#EV-0135",
+            "khoj-ai/khoj@df727c9994da#EV-0136"
+          ],
+          "status": "INFERRED"
+        },
         "microsoft/graphrag": {
           "components": [
             {
               "name": "graphrag_llm",
-              "responsibility": "Model access layer over litellm/OpenAI with caching, retries, rate limiting, tokenization and cost metrics.",
+              "responsibility": "Model access layer over litellm with caching, retries, rate limiting, tokenization and metrics applied as middleware.",
               "confidence": 0.85
             }
           ],
@@ -983,30 +4238,257 @@
             {
               "name": "private_gpt.components.llm",
               "responsibility": "LLM registry: discovers and initializes configured models and returns them by id or alias.",
-              "confidence": 0.8
+              "confidence": 0.85
             }
           ],
           "implementations": [
+            "boto3 (Bedrock / SageMaker) (hosted-llm-inference)",
             "openai (hosted-llm-inference)",
             "transformers (neural-network-inference)"
           ],
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0174",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0139",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0144"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0145"
           ],
           "status": "INFERRED"
         }
       },
-      "in_repos": 3,
+      "in_repos": 8,
+      "comparison": "DIFFERENT",
       "differs": true,
+      "detected_in": [
+        "Aider-AI/aider",
+        "HKUDS/LightRAG",
+        "deepset-ai/haystack",
+        "huggingface/smolagents",
+        "khoj-ai/khoj",
+        "microsoft/graphrag",
+        "simonw/llm",
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [],
       "status": "INFERRED",
       "definition": "Wraps a hosted model API (OpenAI, Anthropic, ...) behind an internal interface.",
-      "claim": "3 repositories have a llm-provider-adapter component; their implementations differ"
+      "claim": "8 repositories have a llm-provider-adapter component; the implementations detected in 8 of them differ"
+    },
+    {
+      "role": "orchestration",
+      "repos": {
+        "Aider-AI/aider": {
+          "components": [
+            {
+              "name": "aider.coders",
+              "responsibility": "Coder classes that send the chat to a model, parse edits from the reply, apply them, and re-prompt with lint, test or edit errors up to three times.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0284"
+          ],
+          "status": "INFERRED"
+        },
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag.lightrag",
+              "responsibility": "The LightRAG class: wires storages and models together and exposes insert and query.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0268"
+          ],
+          "status": "INFERRED"
+        },
+        "deepset-ai/haystack": {
+          "components": [
+            {
+              "name": "haystack.core",
+              "responsibility": "Pipeline engine: components are nodes in a directed multigraph, and a priority queue runs each one when its inputs are ready.",
+              "confidence": 0.9
+            },
+            {
+              "name": "haystack.components.agents",
+              "responsibility": "Agent component that calls a chat model and runs its tool calls until an exit condition or step limit.",
+              "confidence": 0.9
+            },
+            {
+              "name": "haystack.components.routers",
+              "responsibility": "Components that send data down different pipeline branches by condition.",
+              "confidence": 0.75
+            },
+            {
+              "name": "haystack.hooks",
+              "responsibility": "Extension points around each agent step, such as compaction of long conversations.",
+              "confidence": 0.6
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0123",
+            "deepset-ai/haystack@239098158f1d#EV-0105",
+            "deepset-ai/haystack@239098158f1d#EV-0108",
+            "deepset-ai/haystack@239098158f1d#EV-0130",
+            "deepset-ai/haystack@239098158f1d#EV-0134",
+            "deepset-ai/haystack@239098158f1d#EV-0124"
+          ],
+          "status": "INFERRED"
+        },
+        "huggingface/smolagents": {
+          "components": [
+            {
+              "name": "smolagents.agents",
+              "responsibility": "Runs the step loop: call the model, execute its tool calls or code, store observations, and repeat until a final answer or the step limit.",
+              "confidence": 0.9
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0085"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.routers",
+              "responsibility": "FastAPI routes for chat, content, agents and automations, plus the research loop that lets the model pick tools.",
+              "confidence": 0.85
+            },
+            {
+              "name": "khoj.processor.operator",
+              "responsibility": "Computer and browser operator: a vision model proposes actions, the environment executes them, and the loop repeats.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [
+            "langchain (llm-orchestration)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0152",
+            "khoj-ai/khoj@df727c9994da#EV-0165",
+            "khoj-ai/khoj@df727c9994da#EV-0157"
+          ],
+          "status": "INFERRED"
+        },
+        "microsoft/graphrag": {
+          "components": [
+            {
+              "name": "graphrag.index",
+              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM (or NLP in the fast method), cluster it into communities, write community reports and embed text.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0129",
+            "microsoft/graphrag@5faaaf4f5685#EV-0111"
+          ],
+          "status": "INFERRED"
+        },
+        "zylon-ai/private-gpt": {
+          "components": [
+            {
+              "name": "private_gpt.components.engines",
+              "responsibility": "Chat engine running an iterative tool-calling loop (optional max_iterations, checkpoints, interceptors).",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "llama-index (retrieval-augmented-generation)"
+          ],
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0175"
+          ],
+          "status": "INFERRED"
+        }
+      },
+      "in_repos": 7,
+      "comparison": "DIFFERENT",
+      "differs": true,
+      "detected_in": [
+        "khoj-ai/khoj",
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [
+        "Aider-AI/aider",
+        "HKUDS/LightRAG",
+        "deepset-ai/haystack",
+        "huggingface/smolagents",
+        "microsoft/graphrag"
+      ],
+      "status": "INFERRED",
+      "definition": "Coordinates multi-step workflows, pipelines or agent loops across other components.",
+      "claim": "7 repositories have a orchestration component; the implementations detected in 2 of them differ; no implementation detected in Aider-AI/aider, HKUDS/LightRAG, deepset-ai/haystack, huggingface/smolagents, microsoft/graphrag"
     },
     {
       "role": "persistence",
       "repos": {
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag.kg",
+              "responsibility": "Interchangeable backends for key-value, graph, vector and document-status storage, resolved by name.",
+              "confidence": 0.9
+            }
+          ],
+          "implementations": [
+            "chromadb (approximate-nearest-neighbor)",
+            "pgvector (approximate-nearest-neighbor)",
+            "psycopg / asyncpg (relational-store)",
+            "pymongo / motor (document-store)",
+            "qdrant-client (approximate-nearest-neighbor)",
+            "redis (key-value-store)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0262",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0231",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0243",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0239",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0241"
+          ],
+          "status": "INFERRED"
+        },
+        "deepset-ai/haystack": {
+          "components": [
+            {
+              "name": "haystack.document_stores",
+              "responsibility": "Document store protocol and an in-memory store with its own BM25 and embedding search.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0135",
+            "deepset-ai/haystack@239098158f1d#EV-0107"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.database",
+              "responsibility": "Django models and adapters for users, chats, agents, entries and memories, including pgvector distance search.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "django (ORM) (relational-store)",
+            "pgvector (approximate-nearest-neighbor)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0166",
+            "khoj-ai/khoj@df727c9994da#EV-0148",
+            "khoj-ai/khoj@df727c9994da#EV-0146"
+          ],
+          "status": "INFERRED"
+        },
         "microsoft/graphrag": {
           "components": [
             {
@@ -1016,7 +4498,7 @@
             },
             {
               "name": "graphrag_storage",
-              "responsibility": "Table and blob storage for pipeline artifacts (files, Azure Blob, Cosmos).",
+              "responsibility": "Table and blob storage for pipeline artifacts (files, memory, Azure Blob, Cosmos).",
               "confidence": 0.75
             }
           ],
@@ -1067,25 +4549,258 @@
           ],
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0172",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154"
           ],
           "status": "INFERRED"
         }
       },
-      "in_repos": 3,
+      "in_repos": 6,
+      "comparison": "DIFFERENT",
       "differs": true,
+      "detected_in": [
+        "HKUDS/LightRAG",
+        "khoj-ai/khoj",
+        "microsoft/graphrag",
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [
+        "deepset-ai/haystack",
+        "simonw/llm"
+      ],
       "status": "INFERRED",
       "definition": "Stores and loads state (databases, logs, caches, files).",
-      "claim": "3 repositories have a persistence component; their implementations differ"
+      "claim": "6 repositories have a persistence component; the implementations detected in 4 of them differ; no implementation detected in deepset-ai/haystack, simonw/llm"
+    },
+    {
+      "role": "retrieval",
+      "repos": {
+        "Aider-AI/aider": {
+          "components": [
+            {
+              "name": "aider (root modules)",
+              "responsibility": "Mixed bucket: the repository map that ranks code symbols with PageRank, the lazy litellm loader, and a llama-index search over Aider's own help pages.",
+              "confidence": 0.65
+            }
+          ],
+          "implementations": [
+            "llama-index (retrieval-augmented-generation)"
+          ],
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0283",
+            "Aider-AI/aider@5dc9490bb35f#EV-0261",
+            "Aider-AI/aider@5dc9490bb35f#EV-0259",
+            "Aider-AI/aider@5dc9490bb35f#EV-0255"
+          ],
+          "status": "INFERRED"
+        },
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag (root modules)",
+              "responsibility": "Core operations: extract entities and relations with a model, merge them into a graph, search graph and vectors, and generate the answer.",
+              "confidence": 0.85
+            },
+            {
+              "name": "lightrag.kg",
+              "responsibility": "Interchangeable backends for key-value, graph, vector and document-status storage, resolved by name.",
+              "confidence": 0.9
+            }
+          ],
+          "implementations": [
+            "chromadb (approximate-nearest-neighbor)",
+            "faiss (approximate-nearest-neighbor)",
+            "pgvector (approximate-nearest-neighbor)",
+            "qdrant-client (approximate-nearest-neighbor)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0262",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0231",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0243",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0239",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0240",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0241"
+          ],
+          "status": "INFERRED"
+        },
+        "deepset-ai/haystack": {
+          "components": [
+            {
+              "name": "haystack.components.retrievers",
+              "responsibility": "Retriever components that query a document store by embedding, keywords or filters.",
+              "confidence": 0.85
+            },
+            {
+              "name": "haystack.document_stores",
+              "responsibility": "Document store protocol and an in-memory store with its own BM25 and embedding search.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0133",
+            "deepset-ai/haystack@239098158f1d#EV-0135",
+            "deepset-ai/haystack@239098158f1d#EV-0107"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.database",
+              "responsibility": "Django models and adapters for users, chats, agents, entries and memories, including pgvector distance search.",
+              "confidence": 0.85
+            },
+            {
+              "name": "khoj.search_type",
+              "responsibility": "Embeds a query, finds the nearest entries and reranks them with a cross-encoder.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "pgvector (approximate-nearest-neighbor)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0166",
+            "khoj-ai/khoj@df727c9994da#EV-0148",
+            "khoj-ai/khoj@df727c9994da#EV-0146",
+            "khoj-ai/khoj@df727c9994da#EV-0174",
+            "khoj-ai/khoj@df727c9994da#EV-0139"
+          ],
+          "status": "INFERRED"
+        },
+        "microsoft/graphrag": {
+          "components": [
+            {
+              "name": "graphrag.query",
+              "responsibility": "Query engines (basic, local, global, DRIFT) that build context from the graph, reports and vectors and generate answers.",
+              "confidence": 0.8
+            },
+            {
+              "name": "graphrag_vectors",
+              "responsibility": "Vector store adapters: LanceDB, Azure AI Search, Cosmos DB behind one factory.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "azure-search-documents (approximate-nearest-neighbor)",
+            "lancedb (approximate-nearest-neighbor)"
+          ],
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0131",
+            "microsoft/graphrag@5faaaf4f5685#EV-0133",
+            "microsoft/graphrag@5faaaf4f5685#EV-0115",
+            "microsoft/graphrag@5faaaf4f5685#EV-0120"
+          ],
+          "status": "INFERRED"
+        },
+        "zylon-ai/private-gpt": {
+          "components": [
+            {
+              "name": "private_gpt.components.tools",
+              "responsibility": "Tool builders, processors (including semantic search) and schedulers that run tool calls in-process or on a Celery worker.",
+              "confidence": 0.8
+            },
+            {
+              "name": "private_gpt.components (other)",
+              "responsibility": "Merged bucket of smaller components, including the Qdrant-backed vector store, embeddings and storage.",
+              "confidence": 0.5
+            }
+          ],
+          "implementations": [
+            "llama-index (retrieval-augmented-generation)",
+            "qdrant-client (approximate-nearest-neighbor)"
+          ],
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0172",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154"
+          ],
+          "status": "INFERRED"
+        }
+      },
+      "in_repos": 6,
+      "comparison": "DIFFERENT",
+      "differs": true,
+      "detected_in": [
+        "Aider-AI/aider",
+        "HKUDS/LightRAG",
+        "khoj-ai/khoj",
+        "microsoft/graphrag",
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [
+        "deepset-ai/haystack"
+      ],
+      "status": "INFERRED",
+      "definition": "Finds relevant items for a query (vector, lexical, graph or hybrid search).",
+      "claim": "6 repositories have a retrieval component; the implementations detected in 5 of them differ; no implementation detected in deepset-ai/haystack"
     },
     {
       "role": "chunking-indexing",
       "repos": {
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag.chunker",
+              "responsibility": "Built-in chunking strategies plus chunkers supplied by installed plugins.",
+              "confidence": 0.75
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0269"
+          ],
+          "status": "INFERRED"
+        },
+        "deepset-ai/haystack": {
+          "components": [
+            {
+              "name": "haystack.components.preprocessors",
+              "responsibility": "Document cleaning and splitting components.",
+              "confidence": 0.75
+            }
+          ],
+          "implementations": [
+            "spacy (linguistic-parsing)",
+            "tiktoken (bpe-tokenization)"
+          ],
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0125"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.processor.content",
+              "responsibility": "Turns user files into entries and splits them into chunks for embedding.",
+              "confidence": 0.8
+            },
+            {
+              "name": "khoj.processor (other)",
+              "responsibility": "Embedding and cross-encoder model wrappers, local or behind an inference endpoint.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [
+            "sentence-transformers (text-embedding)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0167",
+            "khoj-ai/khoj@df727c9994da#EV-0175",
+            "khoj-ai/khoj@df727c9994da#EV-0139"
+          ],
+          "status": "INFERRED"
+        },
         "microsoft/graphrag": {
           "components": [
             {
               "name": "graphrag.index",
-              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM, cluster it into communities, write community reports and embed text.",
+              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM (or NLP in the fast method), cluster it into communities, write community reports and embed text.",
               "confidence": 0.85
             }
           ],
@@ -1102,8 +4817,8 @@
           "components": [
             {
               "name": "private_gpt.components.ingest",
-              "responsibility": "Document ingestion: parsing, page splitting, transformations and progress tracking into the index.",
-              "confidence": 0.8
+              "responsibility": "Document ingestion: validation, parsing into nodes, reuse of already ingested files and progress tracking.",
+              "confidence": 0.75
             }
           ],
           "implementations": [
@@ -1115,55 +4830,68 @@
           "status": "INFERRED"
         }
       },
-      "in_repos": 2,
-      "differs": false,
+      "in_repos": 5,
+      "comparison": "DIFFERENT",
+      "differs": true,
+      "detected_in": [
+        "deepset-ai/haystack",
+        "khoj-ai/khoj",
+        "microsoft/graphrag",
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [
+        "HKUDS/LightRAG"
+      ],
       "status": "INFERRED",
       "definition": "Splits content and builds indexes or embeddings for later lookup.",
-      "claim": "2 repositories have a chunking-indexing component"
+      "claim": "5 repositories have a chunking-indexing component; the implementations detected in 4 of them differ; no implementation detected in HKUDS/LightRAG"
     },
     {
-      "role": "configuration",
+      "role": "interface-cli",
       "repos": {
-        "simonw/llm": {
+        "Aider-AI/aider": {
           "components": [
             {
-              "name": "llm (root modules)",
-              "responsibility": "Plugin host: a pluggy PluginManager loads default plugins and setuptools entry points in group 'llm' and exposes hook specs for models, commands, tools and template loaders.",
+              "name": "aider.main",
+              "responsibility": "Command-line entry: parses arguments and config files, selects the model, builds a Coder and runs it once or interactively.",
               "confidence": 0.85
             }
           ],
           "implementations": [],
           "evidence": [
-            "simonw/llm@fe283cb9b4d9#EV-0044",
-            "simonw/llm@fe283cb9b4d9#EV-0036",
-            "simonw/llm@fe283cb9b4d9#EV-0034"
+            "Aider-AI/aider@5dc9490bb35f#EV-0289"
           ],
           "status": "INFERRED"
         },
-        "zylon-ai/private-gpt": {
+        "HKUDS/LightRAG": {
           "components": [
             {
-              "name": "private_gpt.settings",
-              "responsibility": "Pydantic settings models (CORS, auth, UI, proxy, SSL, model and store selection).",
-              "confidence": 0.8
+              "name": "lightrag_cli",
+              "responsibility": "Client for a running server, including an MCP adapter that exposes it as tools.",
+              "confidence": 0.75
             }
           ],
           "implementations": [],
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0181"
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0271",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230"
           ],
           "status": "INFERRED"
-        }
-      },
-      "in_repos": 2,
-      "differs": false,
-      "status": "INFERRED",
-      "definition": "Settings, environment handling, dependency injection.",
-      "claim": "2 repositories have a configuration component"
-    },
-    {
-      "role": "interface-cli",
-      "repos": {
+        },
+        "huggingface/smolagents": {
+          "components": [
+            {
+              "name": "smolagents.cli",
+              "responsibility": "Command-line entry that builds a model, tools and an agent and runs one prompt.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0095"
+          ],
+          "status": "INFERRED"
+        },
         "microsoft/graphrag": {
           "components": [
             {
@@ -1194,78 +4922,127 @@
           "status": "INFERRED"
         }
       },
-      "in_repos": 2,
+      "in_repos": 5,
+      "comparison": "UNDETERMINED",
       "differs": false,
+      "detected_in": [],
+      "undetected_in": [
+        "Aider-AI/aider",
+        "HKUDS/LightRAG",
+        "huggingface/smolagents",
+        "microsoft/graphrag",
+        "simonw/llm"
+      ],
       "status": "INFERRED",
       "definition": "Command-line entry surface; parses arguments and dispatches to the rest of the system.",
-      "claim": "2 repositories have a interface-cli component"
+      "claim": "5 repositories have a interface-cli component; too few implementations were detected to compare them; no implementation detected in Aider-AI/aider, HKUDS/LightRAG, huggingface/smolagents, microsoft/graphrag, simonw/llm"
     },
     {
-      "role": "orchestration",
+      "role": "tool-execution",
       "repos": {
-        "microsoft/graphrag": {
+        "HKUDS/LightRAG": {
           "components": [
             {
-              "name": "graphrag.index",
-              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM, cluster it into communities, write community reports and embed text.",
-              "confidence": 0.85
+              "name": "lightrag_cli",
+              "responsibility": "Client for a running server, including an MCP adapter that exposes it as tools.",
+              "confidence": 0.75
+            }
+          ],
+          "implementations": [
+            "mcp (tool-calling-protocol)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0271",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0230"
+          ],
+          "status": "INFERRED"
+        },
+        "deepset-ai/haystack": {
+          "components": [
+            {
+              "name": "haystack.components.agents",
+              "responsibility": "Agent component that calls a chat model and runs its tool calls until an exit condition or step limit.",
+              "confidence": 0.9
+            },
+            {
+              "name": "haystack.tools",
+              "responsibility": "Tool definition with a JSON schema that agents can call.",
+              "confidence": 0.8
+            },
+            {
+              "name": "haystack.hooks",
+              "responsibility": "Extension points around each agent step, such as compaction of long conversations.",
+              "confidence": 0.6
             }
           ],
           "implementations": [],
           "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0129",
-            "microsoft/graphrag@5faaaf4f5685#EV-0111"
+            "deepset-ai/haystack@239098158f1d#EV-0130",
+            "deepset-ai/haystack@239098158f1d#EV-0129",
+            "deepset-ai/haystack@239098158f1d#EV-0124"
           ],
           "status": "INFERRED"
         },
-        "zylon-ai/private-gpt": {
+        "huggingface/smolagents": {
           "components": [
             {
-              "name": "private_gpt.components.engines",
-              "responsibility": "Chat engine running an iterative tool-calling loop (max_iterations, parallel tool calls, checkpoints, interceptors).",
-              "confidence": 0.85
-            }
-          ],
-          "implementations": [
-            "llama-index (retrieval-augmented-generation)"
-          ],
-          "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0175"
-          ],
-          "status": "INFERRED"
-        }
-      },
-      "in_repos": 2,
-      "differs": true,
-      "status": "INFERRED",
-      "definition": "Coordinates multi-step workflows, pipelines or agent loops across other components.",
-      "claim": "2 repositories have a orchestration component; their implementations differ"
-    },
-    {
-      "role": "retrieval",
-      "repos": {
-        "microsoft/graphrag": {
-          "components": [
-            {
-              "name": "graphrag.query",
-              "responsibility": "Query engines (basic, local, global, DRIFT) that build context from the graph, reports and vectors and generate answers.",
+              "name": "smolagents.tools",
+              "responsibility": "Tool base class, validation, and loaders from functions, the Hub, Spaces, LangChain and MCP servers.",
               "confidence": 0.8
             },
             {
-              "name": "graphrag_vectors",
-              "responsibility": "Vector store adapters: LanceDB, Azure AI Search, Cosmos DB behind one factory.",
+              "name": "smolagents.local_python_executor",
+              "responsibility": "Interprets model-written Python by walking its syntax tree with an import allow-list.",
+              "confidence": 0.85
+            },
+            {
+              "name": "smolagents.remote_executors",
+              "responsibility": "Runs model-written code in E2B, Docker, Modal or Blaxel sandboxes and returns results.",
+              "confidence": 0.85
+            },
+            {
+              "name": "smolagents.mcp_client",
+              "responsibility": "Connects to MCP servers and exposes their tools to agents.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [
+            "builtins (dynamic-code-execution)",
+            "mcp (tool-calling-protocol)"
+          ],
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0087",
+            "huggingface/smolagents@536e43b8d73c#EV-0067",
+            "huggingface/smolagents@536e43b8d73c#EV-0086",
+            "huggingface/smolagents@536e43b8d73c#EV-0088",
+            "huggingface/smolagents@536e43b8d73c#EV-0071",
+            "huggingface/smolagents@536e43b8d73c#EV-0100"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.processor.operator",
+              "responsibility": "Computer and browser operator: a vision model proposes actions, the environment executes them, and the loop repeats.",
+              "confidence": 0.8
+            },
+            {
+              "name": "khoj.processor.tools",
+              "responsibility": "Web search, page reading, sandboxed code execution and MCP clients used by the research loop.",
               "confidence": 0.85
             }
           ],
           "implementations": [
-            "azure-search-documents (approximate-nearest-neighbor)",
-            "lancedb (approximate-nearest-neighbor)"
+            "mcp (tool-calling-protocol)",
+            "playwright / selenium (browser-automation)",
+            "subprocess / os (subprocess-execution)"
           ],
           "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0131",
-            "microsoft/graphrag@5faaaf4f5685#EV-0133",
-            "microsoft/graphrag@5faaaf4f5685#EV-0115",
-            "microsoft/graphrag@5faaaf4f5685#EV-0120"
+            "khoj-ai/khoj@df727c9994da#EV-0165",
+            "khoj-ai/khoj@df727c9994da#EV-0157",
+            "khoj-ai/khoj@df727c9994da#EV-0169",
+            "khoj-ai/khoj@df727c9994da#EV-0144"
           ],
           "status": "INFERRED"
         },
@@ -1273,71 +5050,147 @@
           "components": [
             {
               "name": "private_gpt.components.tools",
-              "responsibility": "Tool pipeline, scheduler and processors (including semantic search) executed on behalf of the model.",
+              "responsibility": "Tool builders, processors (including semantic search) and schedulers that run tool calls in-process or on a Celery worker.",
               "confidence": 0.8
-            },
-            {
-              "name": "private_gpt.components (other)",
-              "responsibility": "Merged bucket of smaller components, including the Qdrant-backed vector store, embeddings and storage.",
-              "confidence": 0.5
             }
           ],
-          "implementations": [
-            "llama-index (retrieval-augmented-generation)",
-            "qdrant-client (approximate-nearest-neighbor)"
-          ],
+          "implementations": [],
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0172",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177"
           ],
           "status": "INFERRED"
         }
       },
-      "in_repos": 2,
+      "in_repos": 5,
+      "comparison": "DIFFERENT",
       "differs": true,
+      "detected_in": [
+        "HKUDS/LightRAG",
+        "huggingface/smolagents",
+        "khoj-ai/khoj"
+      ],
+      "undetected_in": [
+        "deepset-ai/haystack",
+        "zylon-ai/private-gpt"
+      ],
       "status": "INFERRED",
-      "definition": "Finds relevant items for a query (vector, lexical, graph or hybrid search).",
-      "claim": "2 repositories have a retrieval component; their implementations differ"
+      "definition": "Defines, sandboxes or executes tools/functions on behalf of a model.",
+      "claim": "5 repositories have a tool-execution component; the implementations detected in 3 of them differ; no implementation detected in deepset-ai/haystack, zylon-ai/private-gpt"
     },
     {
-      "role": "background-jobs",
+      "role": "configuration",
       "repos": {
+        "Aider-AI/aider": {
+          "components": [
+            {
+              "name": "aider.main",
+              "responsibility": "Command-line entry: parses arguments and config files, selects the model, builds a Coder and runs it once or interactively.",
+              "confidence": 0.85
+            },
+            {
+              "name": "aider.models",
+              "responsibility": "Model settings and metadata, and the call that sends every completion through litellm.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0289",
+            "Aider-AI/aider@5dc9490bb35f#EV-0288"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj (root modules)",
+              "responsibility": "Server start-up: configures models, routes, middleware and the background scheduler.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0170"
+          ],
+          "status": "INFERRED"
+        },
+        "simonw/llm": {
+          "components": [
+            {
+              "name": "llm (root modules)",
+              "responsibility": "Plugin host: a pluggy PluginManager loads default plugins and setuptools entry points in group 'llm' and exposes hook specs for models, commands, tools and template loaders.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "simonw/llm@fe283cb9b4d9#EV-0044",
+            "simonw/llm@fe283cb9b4d9#EV-0036",
+            "simonw/llm@fe283cb9b4d9#EV-0034"
+          ],
+          "status": "INFERRED"
+        },
         "zylon-ai/private-gpt": {
           "components": [
             {
-              "name": "private_gpt.celery",
-              "responsibility": "Celery workers and health endpoint for background jobs.",
-              "confidence": 0.75
-            },
-            {
-              "name": "private_gpt.arq",
-              "responsibility": "arq-based workers on Redis for background jobs.",
-              "confidence": 0.7
+              "name": "private_gpt.settings",
+              "responsibility": "Pydantic settings models (CORS, auth, UI, proxy, SSL, schedulers, model and store selection).",
+              "confidence": 0.8
             }
           ],
-          "implementations": [
-            "celery / rq / dramatiq (background-task-queue)",
-            "redis (key-value-store)"
-          ],
+          "implementations": [],
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0185",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0165",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0188",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0152"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0181"
           ],
           "status": "INFERRED"
         }
       },
-      "in_repos": 1,
+      "in_repos": 4,
+      "comparison": "UNDETERMINED",
       "differs": false,
+      "detected_in": [],
+      "undetected_in": [
+        "Aider-AI/aider",
+        "khoj-ai/khoj",
+        "simonw/llm",
+        "zylon-ai/private-gpt"
+      ],
       "status": "INFERRED",
-      "definition": "Workers, queues and scheduled tasks.",
-      "claim": "1 repositories have a background-jobs component"
+      "definition": "Settings, environment handling, dependency injection.",
+      "claim": "4 repositories have a configuration component; too few implementations were detected to compare them; no implementation detected in Aider-AI/aider, khoj-ai/khoj, simonw/llm, zylon-ai/private-gpt"
     },
     {
       "role": "domain-model",
       "repos": {
+        "deepset-ai/haystack": {
+          "components": [
+            {
+              "name": "haystack.tools",
+              "responsibility": "Tool definition with a JSON schema that agents can call.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0129"
+          ],
+          "status": "INFERRED"
+        },
+        "huggingface/smolagents": {
+          "components": [
+            {
+              "name": "smolagents.tools",
+              "responsibility": "Tool base class, validation, and loaders from functions, the Hub, Spaces, LangChain and MCP servers.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0087",
+            "huggingface/smolagents@536e43b8d73c#EV-0067"
+          ],
+          "status": "INFERRED"
+        },
         "simonw/llm": {
           "components": [
             {
@@ -1353,25 +5206,65 @@
           "status": "INFERRED"
         }
       },
-      "in_repos": 1,
+      "in_repos": 3,
+      "comparison": "UNDETERMINED",
       "differs": false,
+      "detected_in": [],
+      "undetected_in": [
+        "deepset-ai/haystack",
+        "huggingface/smolagents",
+        "simonw/llm"
+      ],
       "status": "INFERRED",
       "definition": "Core data types and abstractions other components build on.",
-      "claim": "1 repositories have a domain-model component"
+      "claim": "3 repositories have a domain-model component; too few implementations were detected to compare them; no implementation detected in deepset-ai/haystack, huggingface/smolagents, simonw/llm"
     },
     {
       "role": "ingestion",
       "repos": {
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag.parser",
+              "responsibility": "Registry of document parsers, imported only when a document needs one.",
+              "confidence": 0.75
+            }
+          ],
+          "implementations": [
+            "requests / httpx / aiohttp / urllib (outbound-http)",
+            "spacy (linguistic-parsing)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0264"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.processor.content",
+              "responsibility": "Turns user files into entries and splits them into chunks for embedding.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [
+            "requests / httpx / aiohttp / urllib (outbound-http)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0167"
+          ],
+          "status": "INFERRED"
+        },
         "zylon-ai/private-gpt": {
           "components": [
             {
               "name": "private_gpt.components.ingest",
-              "responsibility": "Document ingestion: parsing, page splitting, transformations and progress tracking into the index.",
-              "confidence": 0.8
+              "responsibility": "Document ingestion: validation, parsing into nodes, reuse of already ingested files and progress tracking.",
+              "confidence": 0.75
             },
             {
               "name": "private_gpt.components.readers",
-              "responsibility": "Format readers (docling, markitdown, PDF inspection, pptx, vision) producing nodes for ingestion.",
+              "responsibility": "Format readers (docling, markitdown, PDF inspection, pptx, vision) chosen by file extension with fallback, producing nodes for ingestion.",
               "confidence": 0.8
             }
           ],
@@ -1387,15 +5280,56 @@
           "status": "INFERRED"
         }
       },
-      "in_repos": 1,
-      "differs": false,
+      "in_repos": 3,
+      "comparison": "DIFFERENT",
+      "differs": true,
+      "detected_in": [
+        "HKUDS/LightRAG",
+        "khoj-ai/khoj",
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [],
       "status": "INFERRED",
       "definition": "Reads and parses external sources (files, web, databases) into internal documents.",
-      "claim": "1 repositories have a ingestion component"
+      "claim": "3 repositories have a ingestion component; the implementations detected in 3 of them differ"
     },
     {
       "role": "interface-http-api",
       "repos": {
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag.api",
+              "responsibility": "FastAPI server with document, query and graph routes and Ollama- and OpenAI-compatible endpoints.",
+              "confidence": 0.9
+            }
+          ],
+          "implementations": [
+            "web frameworks (inbound-http)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0265",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0248"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.routers",
+              "responsibility": "FastAPI routes for chat, content, agents and automations, plus the research loop that lets the model pick tools.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "web frameworks (inbound-http)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0152"
+          ],
+          "status": "INFERRED"
+        },
         "zylon-ai/private-gpt": {
           "components": [
             {
@@ -1409,49 +5343,69 @@
           ],
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0173",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0158"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0159"
           ],
           "status": "INFERRED"
         }
       },
-      "in_repos": 1,
+      "in_repos": 3,
+      "comparison": "SAME",
       "differs": false,
+      "detected_in": [
+        "HKUDS/LightRAG",
+        "khoj-ai/khoj",
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [],
       "status": "INFERRED",
       "definition": "HTTP/RPC API surface (routes, request/response models).",
-      "claim": "1 repositories have a interface-http-api component"
-    },
-    {
-      "role": "interface-ui",
-      "repos": {
-        "microsoft/graphrag": {
-          "components": [
-            {
-              "name": "app",
-              "responsibility": "Experimental Streamlit demo for comparing search methods side by side; documented as unsupported.",
-              "confidence": 0.75
-            }
-          ],
-          "implementations": [],
-          "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0134"
-          ],
-          "status": "INFERRED"
-        }
-      },
-      "in_repos": 1,
-      "differs": false,
-      "status": "INFERRED",
-      "definition": "Graphical or web user interface rendered for humans.",
-      "claim": "1 repositories have a interface-ui component"
+      "claim": "3 repositories have a interface-http-api component; the implementations detected in 3 of them match"
     },
     {
       "role": "knowledge-graph",
       "repos": {
+        "Aider-AI/aider": {
+          "components": [
+            {
+              "name": "aider (root modules)",
+              "responsibility": "Mixed bucket: the repository map that ranks code symbols with PageRank, the lazy litellm loader, and a llama-index search over Aider's own help pages.",
+              "confidence": 0.65
+            }
+          ],
+          "implementations": [
+            "networkx (graph-processing)"
+          ],
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0283",
+            "Aider-AI/aider@5dc9490bb35f#EV-0261",
+            "Aider-AI/aider@5dc9490bb35f#EV-0259",
+            "Aider-AI/aider@5dc9490bb35f#EV-0255"
+          ],
+          "status": "INFERRED"
+        },
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag (root modules)",
+              "responsibility": "Core operations: extract entities and relations with a model, merge them into a graph, search graph and vectors, and generate the answer.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [
+            "networkx (graph-processing)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0229"
+          ],
+          "status": "INFERRED"
+        },
         "microsoft/graphrag": {
           "components": [
             {
               "name": "graphrag.index",
-              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM, cluster it into communities, write community reports and embed text.",
+              "responsibility": "Indexing pipeline: sequential workflows that load documents, extract an entity graph with an LLM (or NLP in the fast method), cluster it into communities, write community reports and embed text.",
               "confidence": 0.85
             },
             {
@@ -1473,15 +5427,194 @@
           "status": "INFERRED"
         }
       },
-      "in_repos": 1,
-      "differs": false,
+      "in_repos": 3,
+      "comparison": "DIFFERENT",
+      "differs": true,
+      "detected_in": [
+        "Aider-AI/aider",
+        "HKUDS/LightRAG",
+        "microsoft/graphrag"
+      ],
+      "undetected_in": [],
       "status": "INFERRED",
       "definition": "Builds or analyzes an explicit graph of entities and relations.",
-      "claim": "1 repositories have a knowledge-graph component"
+      "claim": "3 repositories have a knowledge-graph component; the implementations detected in 3 of them differ"
+    },
+    {
+      "role": "background-jobs",
+      "repos": {
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj (root modules)",
+              "responsibility": "Server start-up: configures models, routes, middleware and the background scheduler.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0170"
+          ],
+          "status": "INFERRED"
+        },
+        "zylon-ai/private-gpt": {
+          "components": [
+            {
+              "name": "private_gpt.celery",
+              "responsibility": "Celery app, dispatch and tasks for ingestion and tool calls.",
+              "confidence": 0.8
+            },
+            {
+              "name": "private_gpt.arq",
+              "responsibility": "arq jobs on Redis that run chat turns outside the API process.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [
+            "celery / rq / dramatiq (background-task-queue)",
+            "redis (key-value-store)"
+          ],
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0185",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0165",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0188",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153"
+          ],
+          "status": "INFERRED"
+        }
+      },
+      "in_repos": 2,
+      "comparison": "UNDETERMINED",
+      "differs": false,
+      "detected_in": [
+        "zylon-ai/private-gpt"
+      ],
+      "undetected_in": [
+        "khoj-ai/khoj"
+      ],
+      "status": "INFERRED",
+      "definition": "Workers, queues and scheduled tasks.",
+      "claim": "2 repositories have a background-jobs component; too few implementations were detected to compare them; no implementation detected in khoj-ai/khoj"
+    },
+    {
+      "role": "interface-ui",
+      "repos": {
+        "huggingface/smolagents": {
+          "components": [
+            {
+              "name": "smolagents.gradio_ui",
+              "responsibility": "Gradio chat interface that streams an agent's steps.",
+              "confidence": 0.85
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0092"
+          ],
+          "status": "INFERRED"
+        },
+        "microsoft/graphrag": {
+          "components": [
+            {
+              "name": "app",
+              "responsibility": "Streamlit demo for comparing search methods side by side; its README calls it experimental and unsupported.",
+              "confidence": 0.75
+            }
+          ],
+          "implementations": [],
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0134"
+          ],
+          "status": "INFERRED"
+        }
+      },
+      "in_repos": 2,
+      "comparison": "UNDETERMINED",
+      "differs": false,
+      "detected_in": [],
+      "undetected_in": [
+        "huggingface/smolagents",
+        "microsoft/graphrag"
+      ],
+      "status": "INFERRED",
+      "definition": "Graphical or web user interface rendered for humans.",
+      "claim": "2 repositories have a interface-ui component; too few implementations were detected to compare them; no implementation detected in huggingface/smolagents, microsoft/graphrag"
+    },
+    {
+      "role": "model-runtime",
+      "repos": {
+        "huggingface/smolagents": {
+          "components": [
+            {
+              "name": "smolagents.models",
+              "responsibility": "One Model interface over hosted APIs (OpenAI, LiteLLM, Bedrock, Hugging Face) and local engines (transformers, vLLM, MLX).",
+              "confidence": 0.9
+            }
+          ],
+          "implementations": [
+            "pytorch (tensor-computation-autodiff)",
+            "transformers (neural-network-inference)",
+            "vllm (local-llm-inference)"
+          ],
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0084",
+            "huggingface/smolagents@536e43b8d73c#EV-0060",
+            "huggingface/smolagents@536e43b8d73c#EV-0058",
+            "huggingface/smolagents@536e43b8d73c#EV-0059",
+            "huggingface/smolagents@536e43b8d73c#EV-0062",
+            "huggingface/smolagents@536e43b8d73c#EV-0061"
+          ],
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "components": [
+            {
+              "name": "khoj.processor (other)",
+              "responsibility": "Embedding and cross-encoder model wrappers, local or behind an inference endpoint.",
+              "confidence": 0.8
+            }
+          ],
+          "implementations": [
+            "pytorch (tensor-computation-autodiff)"
+          ],
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0175",
+            "khoj-ai/khoj@df727c9994da#EV-0139"
+          ],
+          "status": "INFERRED"
+        }
+      },
+      "in_repos": 2,
+      "comparison": "DIFFERENT",
+      "differs": true,
+      "detected_in": [
+        "huggingface/smolagents",
+        "khoj-ai/khoj"
+      ],
+      "undetected_in": [],
+      "status": "INFERRED",
+      "definition": "Runs models locally (inference engines, tensor frameworks).",
+      "claim": "2 repositories have a model-runtime component; the implementations detected in 2 of them differ"
     },
     {
       "role": "plugin-host",
       "repos": {
+        "HKUDS/LightRAG": {
+          "components": [
+            {
+              "name": "lightrag.chunker",
+              "responsibility": "Built-in chunking strategies plus chunkers supplied by installed plugins.",
+              "confidence": 0.75
+            }
+          ],
+          "implementations": [
+            "importlib (dynamic-import)"
+          ],
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0269"
+          ],
+          "status": "INFERRED"
+        },
         "simonw/llm": {
           "components": [
             {
@@ -1502,41 +5635,232 @@
           "status": "INFERRED"
         }
       },
-      "in_repos": 1,
-      "differs": false,
+      "in_repos": 2,
+      "comparison": "DIFFERENT",
+      "differs": true,
+      "detected_in": [
+        "HKUDS/LightRAG",
+        "simonw/llm"
+      ],
+      "undetected_in": [],
       "status": "INFERRED",
       "definition": "Discovers, loads and registers extensions.",
-      "claim": "1 repositories have a plugin-host component"
+      "claim": "2 repositories have a plugin-host component; the implementations detected in 2 of them differ"
     },
     {
-      "role": "tool-execution",
+      "role": "utilities",
       "repos": {
-        "zylon-ai/private-gpt": {
+        "deepset-ai/haystack": {
           "components": [
             {
-              "name": "private_gpt.components.tools",
-              "responsibility": "Tool pipeline, scheduler and processors (including semantic search) executed on behalf of the model.",
-              "confidence": 0.8
+              "name": "haystack.components.evaluators",
+              "responsibility": "Metrics that score retrieval and answers, some with models.",
+              "confidence": 0.65
             }
           ],
           "implementations": [],
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177"
+            "deepset-ai/haystack@239098158f1d#EV-0132",
+            "deepset-ai/haystack@239098158f1d#EV-0101"
           ],
           "status": "INFERRED"
         }
       },
       "in_repos": 1,
+      "comparison": "SINGLE_REPOSITORY",
       "differs": false,
+      "detected_in": [],
+      "undetected_in": [
+        "deepset-ai/haystack"
+      ],
       "status": "INFERRED",
-      "definition": "Defines, sandboxes or executes tools/functions on behalf of a model.",
-      "claim": "1 repositories have a tool-execution component"
+      "definition": "Shared helpers with no domain responsibility.",
+      "claim": "1 repository has a utilities component; no implementation detected in deepset-ai/haystack"
     }
   ],
   "patterns": [
     {
+      "pattern": "agent-loop",
+      "repos": {
+        "Aider-AI/aider": {
+          "confidence": 0.55,
+          "status": "INFERRED",
+          "claim": "After each reply the coder feeds edit, lint and test failures back to the model until none remain or three reflections are used.",
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0284"
+          ],
+          "counter_notes": [
+            "the model does not choose among tools; it returns edits, and fixed code decides whether to re-prompt, so this is a bounded repair loop and a weak form of the pattern"
+          ]
+        },
+        "deepset-ai/haystack": {
+          "confidence": 0.92,
+          "status": "SUPPORTED",
+          "claim": "The Agent component loops over model call and tool execution until an exit condition or max_agent_steps.",
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0130",
+            "deepset-ai/haystack@239098158f1d#EV-0129"
+          ],
+          "counter_notes": [
+            "the agent is one optional component; pipelines run without it"
+          ]
+        },
+        "huggingface/smolagents": {
+          "confidence": 0.95,
+          "status": "SUPPORTED",
+          "claim": "MultiStepAgent repeatedly asks the model for an action, executes it and records the observation until a final answer or max_steps.",
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0085",
+            "huggingface/smolagents@536e43b8d73c#EV-0086",
+            "huggingface/smolagents@536e43b8d73c#EV-0087"
+          ],
+          "counter_notes": [
+            "searched _run_stream for a single-shot path: none, every run goes through the step loop"
+          ]
+        },
+        "khoj-ai/khoj": {
+          "confidence": 0.88,
+          "status": "SUPPORTED",
+          "claim": "In research mode the model picks tools (document search, web, code, operator, MCP), sees the results and repeats up to an iteration limit.",
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0163",
+            "khoj-ai/khoj@df727c9994da#EV-0169",
+            "khoj-ai/khoj@df727c9994da#EV-0144"
+          ],
+          "counter_notes": [
+            "the loop applies to research mode; ordinary chat takes a shorter path"
+          ]
+        },
+        "zylon-ai/private-gpt": {
+          "confidence": 0.8,
+          "status": "SUPPORTED",
+          "claim": "The chat engine iterates model -> tool calls -> results until a turn completes or max_iterations is reached; semantic search is one of the tools.",
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0175",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177"
+          ],
+          "counter_notes": [
+            "max_iterations defaults to None, so the loop bound is configuration",
+            "searched the two chat engines for a fixed retrieve-then-generate step: none found; retrieval appears as a tool"
+          ]
+        }
+      },
+      "in_repos": 5,
+      "status": "INFERRED",
+      "definition": "A model iteratively chooses tools/actions until a goal is reached.",
+      "family": "agent-loop"
+    },
+    {
+      "pattern": "client-server",
+      "repos": {
+        "HKUDS/LightRAG": {
+          "confidence": 0.85,
+          "status": "SUPPORTED",
+          "claim": "A FastAPI server exposes documents, queries and the graph to separate clients.",
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0248",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0265",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0271"
+          ],
+          "counter_notes": [
+            "the core class can also be used as a library without the server"
+          ]
+        },
+        "khoj-ai/khoj": {
+          "confidence": 0.9,
+          "status": "SUPPORTED",
+          "claim": "A FastAPI server exposes chat, content and agent endpoints to separate clients.",
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0152",
+            "khoj-ai/khoj@df727c9994da#EV-0163"
+          ],
+          "counter_notes": [
+            "searched for a mode that answers without the server: none found in main.py"
+          ]
+        },
+        "zylon-ai/private-gpt": {
+          "confidence": 0.8,
+          "status": "SUPPORTED",
+          "claim": "A FastAPI server exposes chat, ingest and tool endpoints to separate clients.",
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0173",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0159",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0122"
+          ],
+          "counter_notes": [
+            "searched for a bundled UI: launcher.py mounts the static page in ui/, on by default in settings.yaml; it is a browser client of the same API, not server-rendered"
+          ]
+        }
+      },
+      "in_repos": 3,
+      "status": "SUPPORTED",
+      "definition": "A long-running server exposes an API to separate clients.",
+      "family": "client-server"
+    },
+    {
+      "pattern": "pipeline",
+      "repos": {
+        "HKUDS/LightRAG": {
+          "confidence": 0.88,
+          "status": "SUPPORTED",
+          "claim": "Documents move through parse, analyze and process queues, each with its own workers.",
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0264",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0269"
+          ],
+          "counter_notes": [
+            "the query path is separate and does not use these queues"
+          ]
+        },
+        "deepset-ai/haystack": {
+          "confidence": 0.95,
+          "status": "SUPPORTED",
+          "claim": "Applications are graphs of components joined by typed connections and run by one scheduler.",
+          "evidence": [
+            "deepset-ai/haystack@239098158f1d#EV-0105",
+            "deepset-ai/haystack@239098158f1d#EV-0123"
+          ],
+          "counter_notes": [
+            "the graph may contain loops, so it is more general than a linear pipeline"
+          ]
+        },
+        "microsoft/graphrag": {
+          "confidence": 0.85,
+          "status": "SUPPORTED",
+          "claim": "Indexing is a staged pipeline of named workflows (load -> extract graph -> communities -> reports -> embeddings) whose outputs are tables.",
+          "evidence": [
+            "microsoft/graphrag@5faaaf4f5685#EV-0129",
+            "microsoft/graphrag@5faaaf4f5685#EV-0117",
+            "microsoft/graphrag@5faaaf4f5685#EV-0116"
+          ],
+          "counter_notes": [
+            "workflows share a run context and storage, so stages are coupled through tables rather than strictly isolated",
+            "graphrag.index is one of 8 components in a dependency cycle (EV-0127): the pipeline is sequential at run time, not a one-way chain of components"
+          ]
+        }
+      },
+      "in_repos": 3,
+      "status": "SUPPORTED",
+      "definition": "Data flows through sequential stages (ingest -> transform -> index -> serve).",
+      "family": "pipeline"
+    },
+    {
       "pattern": "plugin",
       "repos": {
+        "HKUDS/LightRAG": {
+          "confidence": 0.7,
+          "status": "INFERRED",
+          "claim": "Storage backends are chosen by name and imported on demand; parsers and chunkers can also come from installed entry points.",
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0252",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0262",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0269"
+          ],
+          "counter_notes": [
+            "storage backends come from a fixed table in the package, a weaker form of plugin than entry points"
+          ]
+        },
         "microsoft/graphrag": {
           "confidence": 0.6,
           "status": "INFERRED",
@@ -1546,76 +5870,101 @@
             "microsoft/graphrag@5faaaf4f5685#EV-0130"
           ],
           "counter_notes": [
-            "no entry-point plugin loading was observed; extensibility is via factories registered in code, a weaker form of plugin"
+            "searched the packages for importlib and entry_points use: none, so extensibility is via factories registered in code, a weaker form of plugin"
           ]
         },
         "simonw/llm": {
-          "confidence": 0.85,
+          "confidence": 0.92,
           "status": "SUPPORTED",
-          "claim": "Model providers are plugins: the core defines pluggy hook specs and loads providers dynamically; OpenAI support is itself a default plugin.",
+          "claim": "Model providers are plugins: the core defines pluggy hook specs and loads providers dynamically; OpenAI support is itself a default plugin, observed loaded at runtime with no static importer.",
           "evidence": [
             "simonw/llm@fe283cb9b4d9#EV-0036",
             "simonw/llm@fe283cb9b4d9#EV-0034",
             "simonw/llm@fe283cb9b4d9#EV-0030",
-            "simonw/llm@fe283cb9b4d9#EV-0043"
+            "simonw/llm@fe283cb9b4d9#EV-0043",
+            "simonw/llm@fe283cb9b4d9#EV-0113",
+            "simonw/llm@fe283cb9b4d9#EV-0114",
+            "simonw/llm@fe283cb9b4d9#EV-0115",
+            "simonw/llm@fe283cb9b4d9#EV-0118"
           ],
           "counter_notes": [
-            "searched core components (llm.cli, llm.models, llm.logs) for direct openai imports: none; the openai signal is confined to llm.default_plugins and is not statically reachable from any entry point"
+            "searched core components (llm.cli, llm.models, llm.logs) for direct openai imports: none",
+            "the runtime observation covers one entry probe (llm --help) and the test suite, not all invocations"
           ]
         }
       },
-      "in_repos": 2,
+      "in_repos": 3,
       "status": "INFERRED",
       "definition": "A host loads extensions through a registry or entry points; features live in plugins.",
       "family": "plugin"
     },
     {
-      "pattern": "agent-loop",
+      "pattern": "rag",
       "repos": {
-        "zylon-ai/private-gpt": {
-          "confidence": 0.8,
-          "status": "SUPPORTED",
-          "claim": "The chat engine iterates model -> tool calls -> results until stopped or max_iterations, with tools (including semantic search) scheduled in parallel.",
+        "deepset-ai/haystack": {
+          "confidence": 0.7,
+          "status": "INFERRED",
+          "claim": "The library supplies splitting, embedding, retrieval and generation components for retrieval-augmented generation.",
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0175",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0146"
+            "deepset-ai/haystack@239098158f1d#EV-0133",
+            "deepset-ai/haystack@239098158f1d#EV-0135",
+            "deepset-ai/haystack@239098158f1d#EV-0126"
           ],
           "counter_notes": [
-            "searched for a single-shot retrieve-then-generate path in engines: none found; retrieval appears as a tool processor"
+            "the framework offers the parts; no fixed retrieve-then-generate path exists until a user assembles one"
+          ]
+        },
+        "khoj-ai/khoj": {
+          "confidence": 0.9,
+          "status": "SUPPORTED",
+          "claim": "Notes and files are embedded, retrieved with pgvector distance search and passed to a chat model as references.",
+          "evidence": [
+            "khoj-ai/khoj@df727c9994da#EV-0148",
+            "khoj-ai/khoj@df727c9994da#EV-0139",
+            "khoj-ai/khoj@df727c9994da#EV-0174",
+            "khoj-ai/khoj@df727c9994da#EV-0167"
+          ],
+          "counter_notes": [
+            "retrieval is one tool among several in research mode, so not every answer uses it"
+          ]
+        },
+        "zylon-ai/private-gpt": {
+          "confidence": 0.7,
+          "status": "INFERRED",
+          "claim": "Retrieval-augmented generation is implemented as a semantic-search tool over a Qdrant vector store, invoked by the agent loop.",
+          "evidence": [
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0154",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0145",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177"
+          ],
+          "counter_notes": [
+            "vector store lives in a merged bucket, so the exact component boundary is uncertain",
+            "retrieval only happens when the request carries the tool with an ingested artifact: a chat can run without it"
           ]
         }
       },
-      "in_repos": 1,
-      "status": "SUPPORTED",
-      "definition": "A model iteratively chooses tools/actions until a goal is reached.",
-      "family": "agent-loop"
-    },
-    {
-      "pattern": "client-server",
-      "repos": {
-        "zylon-ai/private-gpt": {
-          "confidence": 0.85,
-          "status": "SUPPORTED",
-          "claim": "A FastAPI server exposes chat, ingest and tool endpoints to separate clients.",
-          "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0173",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0158",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0111"
-          ],
-          "counter_notes": [
-            "searched for a bundled UI: none in production code"
-          ]
-        }
-      },
-      "in_repos": 1,
-      "status": "SUPPORTED",
-      "definition": "A long-running server exposes an API to separate clients.",
-      "family": "client-server"
+      "in_repos": 3,
+      "status": "INFERRED",
+      "definition": "Retrieval-augmented generation: retrieve context, then generate with a model.",
+      "family": "rag"
     },
     {
       "pattern": "graph-rag",
       "repos": {
+        "HKUDS/LightRAG": {
+          "confidence": 0.93,
+          "status": "SUPPORTED",
+          "claim": "Answers use entities and relations that a model extracted into a graph, found by vector search and optionally combined with text chunks.",
+          "evidence": [
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0233",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0263",
+            "HKUDS/LightRAG@b0ca8a0e2af9#EV-0262"
+          ],
+          "counter_notes": [
+            "searched for community detection (Leiden, Louvain, community reports): none, so unlike microsoft/graphrag there are no pre-computed community summaries",
+            "a 'naive' chunk-only mode also exists, so graph use is optional per query"
+          ]
+        },
         "microsoft/graphrag": {
           "confidence": 0.9,
           "status": "SUPPORTED",
@@ -1627,11 +5976,11 @@
             "microsoft/graphrag@5faaaf4f5685#EV-0115"
           ],
           "counter_notes": [
-            "searched for a plain chunk-only path: a 'basic' search exists alongside local/global/DRIFT, so graph use is optional per query, not universal"
+            "searched for a plain chunk-only path: basic search builds its context from vector-matched text units only, so graph use is chosen per query, not universal"
           ]
         }
       },
-      "in_repos": 1,
+      "in_repos": 2,
       "status": "SUPPORTED",
       "definition": "RAG over an extracted knowledge graph (entities, communities, summaries).",
       "family": "rag"
@@ -1639,6 +5988,19 @@
     {
       "pattern": "layered",
       "repos": {
+        "Aider-AI/aider": {
+          "confidence": 0.5,
+          "status": "INFERRED",
+          "claim": "The CLI builds coders, which use models and the repository map.",
+          "evidence": [
+            "Aider-AI/aider@5dc9490bb35f#EV-0289",
+            "Aider-AI/aider@5dc9490bb35f#EV-0284",
+            "Aider-AI/aider@5dc9490bb35f#EV-0288"
+          ],
+          "counter_notes": [
+            "all five main components form one import-time cycle, so layers are not strictly ordered"
+          ]
+        },
         "simonw/llm": {
           "confidence": 0.3,
           "status": "INFERRED",
@@ -1653,54 +6015,43 @@
           ]
         }
       },
-      "in_repos": 1,
+      "in_repos": 2,
       "status": "INFERRED",
       "definition": "Components ordered in layers; dependencies point one way (downwards).",
       "family": "layered"
     },
     {
-      "pattern": "pipeline",
+      "pattern": "library-facade",
       "repos": {
-        "microsoft/graphrag": {
-          "confidence": 0.85,
-          "status": "SUPPORTED",
-          "claim": "Indexing is a staged pipeline of named workflows (load -> extract graph -> communities -> reports -> embeddings) whose outputs are tables.",
-          "evidence": [
-            "microsoft/graphrag@5faaaf4f5685#EV-0129",
-            "microsoft/graphrag@5faaaf4f5685#EV-0117",
-            "microsoft/graphrag@5faaaf4f5685#EV-0116"
-          ],
-          "counter_notes": [
-            "workflows share a run context and storage, so stages are coupled through tables rather than strictly isolated"
-          ]
-        }
-      },
-      "in_repos": 1,
-      "status": "SUPPORTED",
-      "definition": "Data flows through sequential stages (ingest -> transform -> index -> serve).",
-      "family": "pipeline"
-    },
-    {
-      "pattern": "rag",
-      "repos": {
-        "zylon-ai/private-gpt": {
-          "confidence": 0.7,
+        "deepset-ai/haystack": {
+          "confidence": 0.6,
           "status": "INFERRED",
-          "claim": "Retrieval-augmented generation is implemented as a semantic-search tool over a Qdrant vector store, invoked by the agent loop.",
+          "claim": "It is imported as a library; no server is started by the package.",
           "evidence": [
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0153",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0144",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0177"
+            "deepset-ai/haystack@239098158f1d#EV-0137",
+            "deepset-ai/haystack@239098158f1d#EV-0123"
           ],
           "counter_notes": [
-            "vector store lives in a merged bucket, so the exact component boundary is uncertain"
+            "searched entry points for an HTTP server: none; the command-line scripts found are repository maintenance tools"
+          ]
+        },
+        "huggingface/smolagents": {
+          "confidence": 0.65,
+          "status": "INFERRED",
+          "claim": "The package is mainly imported: a small public API over agents, tools, models and executors, with a thin CLI on top.",
+          "evidence": [
+            "huggingface/smolagents@536e43b8d73c#EV-0101",
+            "huggingface/smolagents@536e43b8d73c#EV-0085"
+          ],
+          "counter_notes": [
+            "a CLI and a web UI also ship in the package"
           ]
         }
       },
-      "in_repos": 1,
+      "in_repos": 2,
       "status": "INFERRED",
-      "definition": "Retrieval-augmented generation: retrieve context, then generate with a model.",
-      "family": "rag"
+      "definition": "A thin public API over internal machinery; primarily used as a library.",
+      "family": "library-facade"
     },
     {
       "pattern": "worker-queue",
@@ -1708,14 +6059,16 @@
         "zylon-ai/private-gpt": {
           "confidence": 0.75,
           "status": "SUPPORTED",
-          "claim": "Long-running work (ingestion, tools) is offloaded to Celery and arq workers.",
+          "claim": "Long-running work can be offloaded to workers: ingestion and tool calls to Celery, chat turns to arq.",
           "evidence": [
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0185",
             "zylon-ai/private-gpt@3cefd532cb6c#EV-0188",
-            "zylon-ai/private-gpt@3cefd532cb6c#EV-0165"
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0165",
+            "zylon-ai/private-gpt@3cefd532cb6c#EV-0116"
           ],
           "counter_notes": [
-            "two queue systems coexist; which one is used in a given deployment is configuration"
+            "the shipped settings default all three schedulers to 'local' (in-process); the queues are opt-in",
+            "arq, Celery and the chat code sit in one 40-module import cycle (EV-0010)"
           ]
         }
       },
@@ -1733,8 +6086,23 @@
         "rag"
       ],
       "repos": {
+        "HKUDS/LightRAG": {
+          "pattern": "graph-rag",
+          "confidence": 0.93,
+          "status": "SUPPORTED"
+        },
         "microsoft/graphrag": {
           "pattern": "graph-rag",
+          "confidence": 0.9,
+          "status": "SUPPORTED"
+        },
+        "deepset-ai/haystack": {
+          "pattern": "rag",
+          "confidence": 0.7,
+          "status": "INFERRED"
+        },
+        "khoj-ai/khoj": {
+          "pattern": "rag",
           "confidence": 0.9,
           "status": "SUPPORTED"
         },
@@ -1744,10 +6112,10 @@
           "status": "INFERRED"
         }
       },
-      "in_repos": 2,
+      "in_repos": 5,
       "status": "INFERRED"
     }
   ],
-  "facts": 361,
+  "facts": 1081,
   "rule": "A cross-repository statement takes the weakest status of its inputs."
 }

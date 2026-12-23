@@ -1,0 +1,295 @@
+{
+  "schema_version": "0.2.0",
+  "commit_sha": "239098158f1d427bb817b5cf3aad318733cc54e2",
+  "evidence_digest": "sha256:22bd1c1b2673fedefd3d18ada9a34f85",
+  "components": [
+    {
+      "name": "haystack.core",
+      "responsibility": "Pipeline engine: components are nodes in a directed multigraph, and a priority queue runs each one when its inputs are ready.",
+      "roles": [
+        "orchestration"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0123",
+        "EV-0105",
+        "EV-0108"
+      ],
+      "files_read": [
+        "haystack/core/pipeline/pipeline.py",
+        "haystack/core/pipeline/base.py"
+      ]
+    },
+    {
+      "name": "haystack.components.agents",
+      "responsibility": "Agent component that calls a chat model and runs its tool calls until an exit condition or step limit.",
+      "roles": [
+        "orchestration",
+        "tool-execution"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "EV-0130"
+      ],
+      "files_read": [
+        "haystack/components/agents/agent.py"
+      ]
+    },
+    {
+      "name": "haystack.components.generators",
+      "responsibility": "Chat and image generators for OpenAI and Azure OpenAI.",
+      "roles": [
+        "llm-provider-adapter",
+        "generation"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0126",
+        "EV-0099"
+      ],
+      "files_read": [
+        "haystack/components/generators/chat/openai.py"
+      ]
+    },
+    {
+      "name": "haystack.components.preprocessors",
+      "responsibility": "Document cleaning and splitting components.",
+      "roles": [
+        "chunking-indexing"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0125"
+      ],
+      "files_read": [
+        "haystack/components/preprocessors/document_splitter.py"
+      ]
+    },
+    {
+      "name": "haystack.components.retrievers",
+      "responsibility": "Retriever components that query a document store by embedding, keywords or filters.",
+      "roles": [
+        "retrieval"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0133"
+      ],
+      "files_read": [
+        "haystack/components/retrievers/in_memory/embedding_retriever.py"
+      ]
+    },
+    {
+      "name": "haystack.document_stores",
+      "responsibility": "Document store protocol and an in-memory store with its own BM25 and embedding search.",
+      "roles": [
+        "persistence",
+        "retrieval"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "EV-0135",
+        "EV-0107"
+      ],
+      "files_read": [
+        "haystack/document_stores/in_memory/document_store.py"
+      ]
+    },
+    {
+      "name": "haystack.components.routers",
+      "responsibility": "Components that send data down different pipeline branches by condition.",
+      "roles": [
+        "orchestration"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.75,
+      "evidence_ids": [
+        "EV-0134"
+      ],
+      "files_read": [
+        "haystack/components/routers/conditional_router.py"
+      ]
+    },
+    {
+      "name": "haystack.components.evaluators",
+      "responsibility": "Metrics that score retrieval and answers, some with models.",
+      "roles": [
+        "utilities"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.65,
+      "evidence_ids": [
+        "EV-0132",
+        "EV-0101"
+      ],
+      "files_read": [
+        "haystack/components/evaluators/sas_evaluator.py"
+      ]
+    },
+    {
+      "name": "haystack.tools",
+      "responsibility": "Tool definition with a JSON schema that agents can call.",
+      "roles": [
+        "tool-execution",
+        "domain-model"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.8,
+      "evidence_ids": [
+        "EV-0129"
+      ],
+      "files_read": [
+        "haystack/tools/tool.py"
+      ]
+    },
+    {
+      "name": "haystack.hooks",
+      "responsibility": "Extension points around each agent step, such as compaction of long conversations.",
+      "roles": [
+        "tool-execution",
+        "orchestration"
+      ],
+      "status": "INFERRED",
+      "confidence": 0.6,
+      "evidence_ids": [
+        "EV-0124"
+      ],
+      "files_read": [
+        "haystack/hooks/protocol.py",
+        "haystack/hooks/compaction/hooks.py"
+      ]
+    }
+  ],
+  "architecture_hypotheses": [
+    {
+      "id": "HY-01",
+      "pattern_id": "pipeline",
+      "pattern": "pipeline",
+      "claim": "Applications are graphs of components joined by typed connections and run by one scheduler.",
+      "status": "SUPPORTED",
+      "confidence": 0.95,
+      "evidence_ids": [
+        "EV-0105",
+        "EV-0123"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "the graph may contain loops, so it is more general than a linear pipeline"
+      ],
+      "how_to_falsify": "Show that Pipeline.run does not schedule components from the graph."
+    },
+    {
+      "id": "HY-02",
+      "pattern_id": "rag",
+      "pattern": "rag",
+      "claim": "The library supplies splitting, embedding, retrieval and generation components for retrieval-augmented generation.",
+      "status": "INFERRED",
+      "confidence": 0.7,
+      "evidence_ids": [
+        "EV-0133",
+        "EV-0135",
+        "EV-0126"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "the framework offers the parts; no fixed retrieve-then-generate path exists until a user assembles one"
+      ],
+      "how_to_falsify": "Show that no shipped retriever output can connect to a prompt builder and generator."
+    },
+    {
+      "id": "HY-03",
+      "pattern_id": "agent-loop",
+      "pattern": "agent-loop",
+      "claim": "The Agent component loops over model call and tool execution until an exit condition or max_agent_steps.",
+      "status": "SUPPORTED",
+      "confidence": 0.92,
+      "evidence_ids": [
+        "EV-0130",
+        "EV-0129"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "the agent is one optional component; pipelines run without it"
+      ],
+      "how_to_falsify": "Show that Agent.run executes at most one model call."
+    },
+    {
+      "id": "HY-04",
+      "pattern_id": "library-facade",
+      "pattern": "library-facade",
+      "claim": "It is imported as a library; no server is started by the package.",
+      "status": "INFERRED",
+      "confidence": 0.6,
+      "evidence_ids": [
+        "EV-0137",
+        "EV-0123"
+      ],
+      "counter_evidence_ids": [],
+      "counter_evidence_notes": [
+        "searched entry points for an HTTP server: none; the command-line scripts found are repository maintenance tools"
+      ],
+      "how_to_falsify": "Find a product entry point that serves requests."
+    }
+  ],
+  "primitive_roles": [
+    {
+      "signature": "networkx",
+      "role": "CENTRAL",
+      "evidence_ids": [
+        "EV-0105"
+      ],
+      "rationale": "Holds the pipeline graph and gives the topological order used in scheduling."
+    },
+    {
+      "signature": "openai",
+      "role": "UNKNOWN",
+      "evidence_ids": [
+        "EV-0099"
+      ],
+      "rationale": "The only hosted provider in the core package; whether it is used depends on the pipeline a user builds."
+    },
+    {
+      "signature": "sentence-transformers",
+      "role": "INCIDENTAL",
+      "evidence_ids": [
+        "EV-0101"
+      ],
+      "rationale": "Used in one evaluator, not in retrieval."
+    },
+    {
+      "signature": "numpy-linalg",
+      "role": "SUPPORTING",
+      "evidence_ids": [
+        "EV-0107"
+      ],
+      "rationale": "Vector similarity in the in-memory store and splitter."
+    }
+  ],
+  "ai_assessment": {
+    "classification": "AI_CORE",
+    "deterministic_core": [
+      "pipeline scheduling",
+      "BM25 and embedding search in memory",
+      "document conversion and splitting",
+      "routing"
+    ],
+    "evidence_ids": [
+      "EV-0099",
+      "EV-0126",
+      "EV-0130"
+    ],
+    "rationale": "It exists to build model applications, though its engine and many components are deterministic."
+  },
+  "unknowns": [
+    {
+      "question": "Which vector stores and providers do users combine it with?",
+      "reason": "Most integrations live in separate packages outside this repository."
+    }
+  ]
+}

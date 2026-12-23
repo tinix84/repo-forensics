@@ -12,6 +12,12 @@
   primitive: relational-store
   modules: [sqlalchemy, sqlmodel]
   distributions: [sqlalchemy, sqlmodel]
+- id: django-orm
+  library: django (ORM)
+  category: storage
+  subcategory: orm
+  primitive: relational-store
+  modules: [django.db]
 - id: postgres
   library: psycopg / asyncpg
   category: storage
@@ -108,8 +114,10 @@
   category: storage
   subcategory: object-store
   primitive: object-store
-  modules: [boto3, botocore, aioboto3]
-  distributions: [boto3, botocore, aioboto3]
+  # boto3 is one SDK for every AWS service: only clients for these services count (see aws-model-inference)
+  modules: [boto3, botocore, aioboto3, aiobotocore]
+  distributions: [boto3, botocore, aioboto3, aiobotocore]
+  services: [s3]
 - id: gcs
   library: google-cloud-storage
   category: storage

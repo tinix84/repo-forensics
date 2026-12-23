@@ -1,0 +1,7892 @@
+[
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "compute_hex_threshold",
+  "line": 18,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "is_uuid_in_percentage",
+  "line": 30,
+  "cc": 4,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "__init__",
+  "line": 73,
+  "cc": 4,
+  "nloc": 13,
+  "params": 5
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "enable",
+  "line": 88,
+  "cc": 6,
+  "nloc": 17,
+  "params": 1
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "disable",
+  "line": 110,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "need_to_ask",
+  "line": 119,
+  "cc": 6,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "get_data_file_path",
+  "line": 137,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "get_or_create_uuid",
+  "line": 147,
+  "cc": 2,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "load_data",
+  "line": 155,
+  "cc": 4,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "save_data",
+  "line": 169,
+  "cc": 3,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "get_system_info",
+  "line": 186,
+  "cc": 1,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "_redact_model_name",
+  "line": 195,
+  "cc": 4,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "posthog_error",
+  "line": 206,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.analytics",
+  "component": "aider (root modules)",
+  "file": "aider/analytics.py",
+  "function": "event",
+  "line": 213,
+  "cc": 12,
+  "nloc": 34,
+  "params": 4
+ },
+ {
+  "module": "aider.args",
+  "component": "aider (root modules)",
+  "file": "aider/args.py",
+  "function": "resolve_aiderignore_path",
+  "line": 22,
+  "cc": 3,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.args",
+  "component": "aider (root modules)",
+  "file": "aider/args.py",
+  "function": "default_env_file",
+  "line": 31,
+  "cc": 2,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.args",
+  "component": "aider (root modules)",
+  "file": "aider/args.py",
+  "function": "get_parser",
+  "line": 35,
+  "cc": 7,
+  "nloc": 801,
+  "params": 2
+ },
+ {
+  "module": "aider.args",
+  "component": "aider (root modules)",
+  "file": "aider/args.py",
+  "function": "get_md_help",
+  "line": 872,
+  "cc": 1,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "aider.args",
+  "component": "aider (root modules)",
+  "file": "aider/args.py",
+  "function": "get_sample_yaml",
+  "line": 885,
+  "cc": 1,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "aider.args",
+  "component": "aider (root modules)",
+  "file": "aider/args.py",
+  "function": "get_sample_dotenv",
+  "line": 898,
+  "cc": 1,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "aider.args",
+  "component": "aider (root modules)",
+  "file": "aider/args.py",
+  "function": "main",
+  "line": 911,
+  "cc": 8,
+  "nloc": 28,
+  "params": 0
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "start_section",
+  "line": 9,
+  "cc": 1,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_usage",
+  "line": 15,
+  "cc": 1,
+  "nloc": 2,
+  "params": 5
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_text",
+  "line": 18,
+  "cc": 1,
+  "nloc": 22,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_action",
+  "line": 41,
+  "cc": 12,
+  "nloc": 26,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_action_invocation",
+  "line": 74,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_args",
+  "line": 77,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "start_section",
+  "line": 82,
+  "cc": 1,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_usage",
+  "line": 88,
+  "cc": 1,
+  "nloc": 2,
+  "params": 5
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_text",
+  "line": 91,
+  "cc": 1,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_action",
+  "line": 105,
+  "cc": 22,
+  "nloc": 50,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_action_invocation",
+  "line": 168,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_args",
+  "line": 171,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "start_section",
+  "line": 176,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_usage",
+  "line": 179,
+  "cc": 1,
+  "nloc": 4,
+  "params": 5
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_text",
+  "line": 184,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_action",
+  "line": 187,
+  "cc": 13,
+  "nloc": 28,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_action_invocation",
+  "line": 224,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.args_formatter",
+  "component": "aider (root modules)",
+  "file": "aider/args_formatter.py",
+  "function": "_format_args",
+  "line": 227,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.architect_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/architect_coder.py",
+  "function": "reply_completed",
+  "line": 11,
+  "cc": 7,
+  "nloc": 27,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "__init__",
+  "line": 57,
+  "cc": 1,
+  "nloc": 6,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "wrap_fence",
+  "line": 73,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "create",
+  "line": 125,
+  "cc": 19,
+  "nloc": 62,
+  "params": 7
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "clone",
+  "line": 203,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_announcements",
+  "line": 207,
+  "cc": 18,
+  "nloc": 66,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "__init__",
+  "line": 299,
+  "cc": 45,
+  "nloc": 195,
+  "params": 41
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "setup_lint_cmds",
+  "line": 544,
+  "cc": 3,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "show_announcements",
+  "line": 550,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "add_rel_fname",
+  "line": 556,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "drop_rel_fname",
+  "line": 560,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "abs_root_path",
+  "line": 566,
+  "cc": 2,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "show_pretty",
+  "line": 579,
+  "cc": 3,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "_stop_waiting_spinner",
+  "line": 589,
+  "cc": 3,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_abs_fnames_content",
+  "line": 598,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "choose_fence",
+  "line": 609,
+  "cc": 9,
+  "nloc": 24,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_files_content",
+  "line": 637,
+  "cc": 4,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_read_only_files_content",
+  "line": 659,
+  "cc": 4,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_cur_message_text",
+  "line": 672,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_ident_mentions",
+  "line": 678,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_ident_filename_matches",
+  "line": 684,
+  "cc": 8,
+  "nloc": 18,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_repo_map",
+  "line": 709,
+  "cc": 4,
+  "nloc": 31,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_repo_messages",
+  "line": 750,
+  "cc": 2,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_readonly_files_messages",
+  "line": 763,
+  "cc": 3,
+  "nloc": 20,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_chat_files_messages",
+  "line": 789,
+  "cc": 6,
+  "nloc": 24,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_images_message",
+  "line": 817,
+  "cc": 13,
+  "nloc": 32,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "run_stream",
+  "line": 859,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "init_before_message",
+  "line": 864,
+  "cc": 2,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "run",
+  "line": 876,
+  "cc": 6,
+  "nloc": 17,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "copy_context",
+  "line": 894,
+  "cc": 2,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_input",
+  "line": 898,
+  "cc": 3,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "preproc_user_input",
+  "line": 912,
+  "cc": 3,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "run_one",
+  "line": 924,
+  "cc": 5,
+  "nloc": 16,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "check_and_open_urls",
+  "line": 946,
+  "cc": 3,
+  "nloc": 13,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "check_for_urls",
+  "line": 964,
+  "cc": 5,
+  "nloc": 17,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "keyboard_interrupt",
+  "line": 986,
+  "cc": 3,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "summarize_start",
+  "line": 1002,
+  "cc": 3,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "summarize_worker",
+  "line": 1014,
+  "cc": 3,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "summarize_end",
+  "line": 1024,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "move_back_cur_messages",
+  "line": 1036,
+  "cc": 2,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "normalize_language",
+  "line": 1048,
+  "cc": 9,
+  "nloc": 32,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_user_language",
+  "line": 1094,
+  "cc": 7,
+  "nloc": 17,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_platform_info",
+  "line": 1127,
+  "cc": 11,
+  "nloc": 38,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "fmt_system_prompt",
+  "line": 1174,
+  "cc": 7,
+  "nloc": 43,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "format_chat_chunks",
+  "line": 1226,
+  "cc": 20,
+  "nloc": 88,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "format_messages",
+  "line": 1333,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "warm_cache.warm_cache_worker",
+  "line": 1357,
+  "cc": 8,
+  "nloc": 27,
+  "params": 0
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "warm_cache",
+  "line": 1340,
+  "cc": 5,
+  "nloc": 19,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "check_tokens",
+  "line": 1396,
+  "cc": 5,
+  "nloc": 19,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "send_message",
+  "line": 1419,
+  "cc": 47,
+  "nloc": 163,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "reply_completed",
+  "line": 1625,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "show_exhausted_error",
+  "line": 1628,
+  "cc": 12,
+  "nloc": 42,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "lint_edited",
+  "line": 1681,
+  "cc": 5,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "__del__",
+  "line": 1698,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "add_assistant_reply_to_cur_messages",
+  "line": 1702,
+  "cc": 3,
+  "nloc": 11,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_file_mentions",
+  "line": 1714,
+  "cc": 20,
+  "nloc": 31,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "check_for_file_mentions",
+  "line": 1761,
+  "cc": 5,
+  "nloc": 17,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "send",
+  "line": 1783,
+  "cc": 10,
+  "nloc": 41,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "show_send_output",
+  "line": 1836,
+  "cc": 14,
+  "nloc": 50,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "show_send_output_stream",
+  "line": 1900,
+  "cc": 21,
+  "nloc": 62,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "live_incremental_response",
+  "line": 1977,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "render_incremental_response",
+  "line": 1983,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "remove_reasoning_content",
+  "line": 1986,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "calculate_and_show_tokens_and_cost.format_cost",
+  "line": 2049,
+  "cc": 3,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "calculate_and_show_tokens_and_cost",
+  "line": 1994,
+  "cc": 14,
+  "nloc": 53,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "compute_costs_from_tokens",
+  "line": 2070,
+  "cc": 5,
+  "nloc": 18,
+  "params": 5
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "show_usage_report",
+  "line": 2102,
+  "cc": 2,
+  "nloc": 21,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_multi_response_content_in_progress",
+  "line": 2128,
+  "cc": 5,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_rel_fname",
+  "line": 2137,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_inchat_relative_files",
+  "line": 2143,
+  "cc": 2,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "is_file_safe",
+  "line": 2147,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_all_relative_files",
+  "line": 2153,
+  "cc": 2,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_all_abs_files",
+  "line": 2164,
+  "cc": 2,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_addable_relative_files",
+  "line": 2169,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "check_for_dirty_commit",
+  "line": 2175,
+  "cc": 4,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "allowed_to_edit",
+  "line": 2191,
+  "cc": 14,
+  "nloc": 37,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "check_added_files",
+  "line": 2244,
+  "cc": 6,
+  "nloc": 19,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "prepare_to_edit",
+  "line": 2269,
+  "cc": 6,
+  "nloc": 21,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "apply_updates",
+  "line": 2296,
+  "cc": 7,
+  "nloc": 32,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "parse_partial_args",
+  "line": 2338,
+  "cc": 6,
+  "nloc": 20,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_context_from_history",
+  "line": 2367,
+  "cc": 3,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "auto_commit",
+  "line": 2375,
+  "cc": 7,
+  "nloc": 18,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "show_auto_commit_outcome",
+  "line": 2397,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "show_undo_hint",
+  "line": 2405,
+  "cc": 3,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "dirty_commit",
+  "line": 2411,
+  "cc": 4,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "get_edits",
+  "line": 2425,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "apply_edits",
+  "line": 2428,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "apply_edits_dry_run",
+  "line": 2431,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "run_shell_commands",
+  "line": 2434,
+  "cc": 5,
+  "nloc": 14,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.base_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/base_coder.py",
+  "function": "handle_shell_commands",
+  "line": 2450,
+  "cc": 13,
+  "nloc": 32,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.chat_chunks",
+  "component": "aider.coders",
+  "file": "aider/coders/chat_chunks.py",
+  "function": "all_messages",
+  "line": 16,
+  "cc": 1,
+  "nloc": 11,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.chat_chunks",
+  "component": "aider.coders",
+  "file": "aider/coders/chat_chunks.py",
+  "function": "add_cache_control_headers",
+  "line": 28,
+  "cc": 3,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.chat_chunks",
+  "component": "aider.coders",
+  "file": "aider/coders/chat_chunks.py",
+  "function": "add_cache_control",
+  "line": 43,
+  "cc": 3,
+  "nloc": 11,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.chat_chunks",
+  "component": "aider.coders",
+  "file": "aider/coders/chat_chunks.py",
+  "function": "cacheable_messages",
+  "line": 57,
+  "cc": 4,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.context_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/context_coder.py",
+  "function": "__init__",
+  "line": 11,
+  "cc": 2,
+  "nloc": 7,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.context_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/context_coder.py",
+  "function": "reply_completed",
+  "line": 21,
+  "cc": 6,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.context_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/context_coder.py",
+  "function": "check_for_file_mentions",
+  "line": 52,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "get_edits",
+  "line": 21,
+  "cc": 5,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "apply_edits_dry_run",
+  "line": 38,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "apply_edits",
+  "line": 41,
+  "cc": 18,
+  "nloc": 68,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "prep",
+  "line": 127,
+  "cc": 3,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "perfect_or_whitespace",
+  "line": 134,
+  "cc": 3,
+  "nloc": 7,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "perfect_replace",
+  "line": 146,
+  "cc": 3,
+  "nloc": 8,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "replace_most_similar_chunk",
+  "line": 157,
+  "cc": 8,
+  "nloc": 22,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "try_dotdotdots",
+  "line": 190,
+  "cc": 15,
+  "nloc": 28,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "replace_part_with_missing_leading_whitespace",
+  "line": 243,
+  "cc": 15,
+  "nloc": 19,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "match_but_for_leading_whitespace",
+  "line": 276,
+  "cc": 6,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "replace_closest_edit_distance",
+  "line": 296,
+  "cc": 6,
+  "nloc": 26,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "strip_quoted_wrapping",
+  "line": 335,
+  "cc": 8,
+  "nloc": 12,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "do_replace",
+  "line": 364,
+  "cc": 5,
+  "nloc": 14,
+  "params": 5
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "strip_filename",
+  "line": 408,
+  "cc": 10,
+  "nloc": 21,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "find_original_update_blocks",
+  "line": 439,
+  "cc": 28,
+  "nloc": 77,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "find_filename",
+  "line": 538,
+  "cc": 17,
+  "nloc": 30,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "find_similar_lines",
+  "line": 602,
+  "cc": 6,
+  "nloc": 21,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.editblock_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_coder.py",
+  "function": "main",
+  "line": 631,
+  "cc": 4,
+  "nloc": 19,
+  "params": 0
+ },
+ {
+  "module": "aider.coders.editblock_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_func_coder.py",
+  "function": "__init__",
+  "line": 60,
+  "cc": 2,
+  "nloc": 23,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.editblock_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_func_coder.py",
+  "function": "render_incremental_response",
+  "line": 87,
+  "cc": 2,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.editblock_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_func_coder.py",
+  "function": "_update_files",
+  "line": 95,
+  "cc": 15,
+  "nloc": 32,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.editblock_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/editblock_func_coder.py",
+  "function": "get_arg",
+  "line": 138,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.help_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/help_coder.py",
+  "function": "get_edits",
+  "line": 12,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.help_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/help_coder.py",
+  "function": "apply_edits",
+  "line": 15,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "_norm",
+  "line": 54,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "find_context_core",
+  "line": 59,
+  "cc": 12,
+  "nloc": 15,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "find_context",
+  "line": 81,
+  "cc": 4,
+  "nloc": 9,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "peek_next_section",
+  "line": 96,
+  "cc": 22,
+  "nloc": 73,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "identify_files_needed",
+  "line": 194,
+  "cc": 4,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "get_edits",
+  "line": 220,
+  "cc": 14,
+  "nloc": 49,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "_parse_patch_text",
+  "line": 290,
+  "cc": 23,
+  "nloc": 83,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "_parse_update_file_sections",
+  "line": 412,
+  "cc": 22,
+  "nloc": 77,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "_parse_add_file_content",
+  "line": 516,
+  "cc": 5,
+  "nloc": 24,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "apply_edits",
+  "line": 549,
+  "cc": 20,
+  "nloc": 60,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.patch_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/patch_coder.py",
+  "function": "_apply_update",
+  "line": 642,
+  "cc": 11,
+  "nloc": 34,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "__init__",
+  "line": 83,
+  "cc": 3,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "select_unique_marker",
+  "line": 98,
+  "cc": 3,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "make_relative",
+  "line": 106,
+  "cc": 5,
+  "nloc": 22,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "make_absolute",
+  "line": 140,
+  "cc": 5,
+  "nloc": 22,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "map_patches",
+  "line": 193,
+  "cc": 4,
+  "nloc": 22,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "relative_indent",
+  "line": 239,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "line_pad",
+  "line": 249,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "line_unpad",
+  "line": 254,
+  "cc": 2,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "dmp_apply",
+  "line": 260,
+  "cc": 8,
+  "nloc": 42,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "lines_to_chars",
+  "line": 329,
+  "cc": 2,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "dmp_lines_apply",
+  "line": 338,
+  "cc": 6,
+  "nloc": 43,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "diff_lines",
+  "line": 406,
+  "cc": 5,
+  "nloc": 20,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "search_and_replace",
+  "line": 434,
+  "cc": 2,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "git_cherry_pick_osr_onto_o",
+  "line": 448,
+  "cc": 2,
+  "nloc": 23,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "git_cherry_pick_sr_onto_so",
+  "line": 485,
+  "cc": 2,
+  "nloc": 23,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "flexible_search_and_replace",
+  "line": 565,
+  "cc": 4,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "reverse_lines",
+  "line": 580,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "try_strategy",
+  "line": 586,
+  "cc": 9,
+  "nloc": 18,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "strip_blank_lines",
+  "line": 611,
+  "cc": 2,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "read_text",
+  "line": 617,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "proc",
+  "line": 622,
+  "cc": 13,
+  "nloc": 51,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "colorize_result",
+  "line": 693,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.search_replace",
+  "component": "aider.coders",
+  "file": "aider/coders/search_replace.py",
+  "function": "main",
+  "line": 702,
+  "cc": 14,
+  "nloc": 35,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.single_wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/single_wholefile_func_coder.py",
+  "function": "__init__",
+  "line": 37,
+  "cc": 1,
+  "nloc": 3,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.single_wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/single_wholefile_func_coder.py",
+  "function": "add_assistant_reply_to_cur_messages",
+  "line": 41,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.single_wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/single_wholefile_func_coder.py",
+  "function": "render_incremental_response",
+  "line": 49,
+  "cc": 4,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.single_wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/single_wholefile_func_coder.py",
+  "function": "live_diffs",
+  "line": 66,
+  "cc": 2,
+  "nloc": 15,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.single_wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/single_wholefile_func_coder.py",
+  "function": "get_edits",
+  "line": 87,
+  "cc": 2,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.single_wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/single_wholefile_func_coder.py",
+  "function": "apply_edits",
+  "line": 99,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "get_edits",
+  "line": 52,
+  "cc": 3,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "apply_edits",
+  "line": 69,
+  "cc": 9,
+  "nloc": 40,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "do_replace",
+  "line": 121,
+  "cc": 6,
+  "nloc": 15,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "collapse_repeats",
+  "line": 147,
+  "cc": 2,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "apply_hunk",
+  "line": 151,
+  "cc": 9,
+  "nloc": 36,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "flexi_just_search_and_replace",
+  "line": 201,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "make_new_lines_explicit",
+  "line": 209,
+  "cc": 6,
+  "nloc": 21,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "cleanup_pure_whitespace_lines",
+  "line": 243,
+  "cc": 3,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "normalize_hunk",
+  "line": 250,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "directly_apply_hunk",
+  "line": 261,
+  "cc": 6,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "apply_partial_hunk",
+  "line": 282,
+  "cc": 7,
+  "nloc": 20,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "find_diffs",
+  "line": 312,
+  "cc": 5,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "process_fenced_block",
+  "line": 337,
+  "cc": 16,
+  "nloc": 49,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.udiff_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/udiff_coder.py",
+  "function": "hunk_to_before_after",
+  "line": 403,
+  "cc": 7,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.wholefile_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_coder.py",
+  "function": "render_incremental_response",
+  "line": 16,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.wholefile_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_coder.py",
+  "function": "get_edits",
+  "line": 22,
+  "cc": 25,
+  "nloc": 74,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.wholefile_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_coder.py",
+  "function": "apply_edits",
+  "line": 124,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.wholefile_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_coder.py",
+  "function": "do_live_diff",
+  "line": 130,
+  "cc": 3,
+  "nloc": 13,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_func_coder.py",
+  "function": "__init__",
+  "line": 46,
+  "cc": 1,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "aider.coders.wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_func_coder.py",
+  "function": "add_assistant_reply_to_cur_messages",
+  "line": 52,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_func_coder.py",
+  "function": "render_incremental_response",
+  "line": 60,
+  "cc": 8,
+  "nloc": 21,
+  "params": 2
+ },
+ {
+  "module": "aider.coders.wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_func_coder.py",
+  "function": "live_diffs",
+  "line": 89,
+  "cc": 2,
+  "nloc": 15,
+  "params": 4
+ },
+ {
+  "module": "aider.coders.wholefile_func_coder",
+  "component": "aider.coders",
+  "file": "aider/coders/wholefile_func_coder.py",
+  "function": "_update_files",
+  "line": 110,
+  "cc": 8,
+  "nloc": 19,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "__init__",
+  "line": 31,
+  "cc": 1,
+  "nloc": 3,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "clone",
+  "line": 40,
+  "cc": 1,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "__init__",
+  "line": 53,
+  "cc": 3,
+  "nloc": 28,
+  "params": 12
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_model",
+  "line": 87,
+  "cc": 3,
+  "nloc": 19,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_editor_model",
+  "line": 114,
+  "cc": 1,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_weak_model",
+  "line": 126,
+  "cc": 1,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_chat_mode",
+  "line": 138,
+  "cc": 13,
+  "nloc": 56,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_model",
+  "line": 205,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_models",
+  "line": 209,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_web",
+  "line": 219,
+  "cc": 7,
+  "nloc": 29,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "is_command",
+  "line": 255,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "get_raw_completions",
+  "line": 258,
+  "cc": 1,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "get_completions",
+  "line": 266,
+  "cc": 2,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "get_commands",
+  "line": 276,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "do_run",
+  "line": 287,
+  "cc": 3,
+  "nloc": 11,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "matching_commands",
+  "line": 300,
+  "cc": 4,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "run",
+  "line": 312,
+  "cc": 6,
+  "nloc": 20,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_commit",
+  "line": 337,
+  "cc": 2,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "raw_cmd_commit",
+  "line": 344,
+  "cc": 4,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_lint",
+  "line": 356,
+  "cc": 17,
+  "nloc": 39,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_clear",
+  "line": 411,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "_drop_all_files",
+  "line": 417,
+  "cc": 5,
+  "nloc": 14,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "_clear_chat_history",
+  "line": 435,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_reset",
+  "line": 439,
+  "cc": 1,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_tokens.fmt",
+  "line": 516,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_tokens",
+  "line": 445,
+  "cc": 16,
+  "nloc": 81,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_undo",
+  "line": 553,
+  "cc": 2,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "raw_cmd_undo",
+  "line": 560,
+  "cc": 21,
+  "nloc": 78,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_diff",
+  "line": 657,
+  "cc": 2,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "raw_cmd_diff",
+  "line": 664,
+  "cc": 7,
+  "nloc": 25,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "quote_fname",
+  "line": 697,
+  "cc": 3,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_raw_read_only.get_paths",
+  "line": 712,
+  "cc": 2,
+  "nloc": 2,
+  "params": 0
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_raw_read_only",
+  "line": 702,
+  "cc": 5,
+  "nloc": 36,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_add",
+  "line": 759,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "glob_filtered_to_repo",
+  "line": 765,
+  "cc": 11,
+  "nloc": 27,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_add",
+  "line": 799,
+  "cc": 29,
+  "nloc": 90,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_drop",
+  "line": 905,
+  "cc": 3,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_drop",
+  "line": 912,
+  "cc": 16,
+  "nloc": 41,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_git",
+  "line": 967,
+  "cc": 3,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_test",
+  "line": 993,
+  "cc": 7,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_run",
+  "line": 1013,
+  "cc": 9,
+  "nloc": 30,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_exit",
+  "line": 1055,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_quit",
+  "line": 1060,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_ls",
+  "line": 1064,
+  "cc": 13,
+  "nloc": 30,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "basic_help",
+  "line": 1103,
+  "cc": 4,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_help",
+  "line": 1119,
+  "cc": 5,
+  "nloc": 42,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_ask",
+  "line": 1170,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_code",
+  "line": 1173,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_architect",
+  "line": 1176,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_context",
+  "line": 1179,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_ask",
+  "line": 1182,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_code",
+  "line": 1186,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_architect",
+  "line": 1190,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_context",
+  "line": 1194,
+  "cc": 2,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_ok",
+  "line": 1198,
+  "cc": 3,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "_generic_chat_command",
+  "line": 1206,
+  "cc": 2,
+  "nloc": 19,
+  "params": 4
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "get_help_md",
+  "line": 1232,
+  "cc": 3,
+  "nloc": 17,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_voice",
+  "line": 1252,
+  "cc": 7,
+  "nloc": 22,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_paste",
+  "line": 1278,
+  "cc": 10,
+  "nloc": 36,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_read_only",
+  "line": 1328,
+  "cc": 12,
+  "nloc": 37,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "_add_read_only_file",
+  "line": 1378,
+  "cc": 5,
+  "nloc": 19,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "_add_read_only_directory",
+  "line": 1399,
+  "cc": 6,
+  "nloc": 17,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_map",
+  "line": 1418,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_map_refresh",
+  "line": 1426,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_settings",
+  "line": 1432,
+  "cc": 7,
+  "nloc": 25,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_raw_load",
+  "line": 1462,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_load",
+  "line": 1465,
+  "cc": 8,
+  "nloc": 25,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "completions_raw_save",
+  "line": 1494,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_save",
+  "line": 1497,
+  "cc": 6,
+  "nloc": 20,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_multiline_mode",
+  "line": 1524,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_copy",
+  "line": 1528,
+  "cc": 7,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_report",
+  "line": 1555,
+  "cc": 2,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_editor",
+  "line": 1569,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_edit",
+  "line": 1576,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_think_tokens",
+  "line": 1580,
+  "cc": 4,
+  "nloc": 25,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_reasoning_effort",
+  "line": 1615,
+  "cc": 3,
+  "nloc": 17,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "cmd_copy_context",
+  "line": 1638,
+  "cc": 10,
+  "nloc": 32,
+  "params": 2
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "expand_subdir",
+  "line": 1683,
+  "cc": 5,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "parse_quoted_filenames",
+  "line": 1694,
+  "cc": 4,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "get_help_md",
+  "line": 1700,
+  "cc": 1,
+  "nloc": 3,
+  "params": 0
+ },
+ {
+  "module": "aider.commands",
+  "component": "aider.commands",
+  "file": "aider/commands.py",
+  "function": "main",
+  "line": 1705,
+  "cc": 1,
+  "nloc": 3,
+  "params": 0
+ },
+ {
+  "module": "aider.copypaste",
+  "component": "aider (root modules)",
+  "file": "aider/copypaste.py",
+  "function": "__init__",
+  "line": 10,
+  "cc": 1,
+  "nloc": 7,
+  "params": 3
+ },
+ {
+  "module": "aider.copypaste",
+  "component": "aider (root modules)",
+  "file": "aider/copypaste.py",
+  "function": "start.watch_clipboard",
+  "line": 23,
+  "cc": 6,
+  "nloc": 16,
+  "params": 0
+ },
+ {
+  "module": "aider.copypaste",
+  "component": "aider (root modules)",
+  "file": "aider/copypaste.py",
+  "function": "start",
+  "line": 18,
+  "cc": 1,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.copypaste",
+  "component": "aider (root modules)",
+  "file": "aider/copypaste.py",
+  "function": "stop",
+  "line": 45,
+  "cc": 3,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.copypaste",
+  "component": "aider (root modules)",
+  "file": "aider/copypaste.py",
+  "function": "main",
+  "line": 55,
+  "cc": 3,
+  "nloc": 11,
+  "params": 0
+ },
+ {
+  "module": "aider.deprecated",
+  "component": "aider (root modules)",
+  "file": "aider/deprecated.py",
+  "function": "add_deprecated_model_args",
+  "line": 1,
+  "cc": 1,
+  "nloc": 82,
+  "params": 2
+ },
+ {
+  "module": "aider.deprecated",
+  "component": "aider (root modules)",
+  "file": "aider/deprecated.py",
+  "function": "handle_deprecated_model_args",
+  "line": 86,
+  "cc": 7,
+  "nloc": 30,
+  "params": 2
+ },
+ {
+  "module": "aider.diffs",
+  "component": "aider (root modules)",
+  "file": "aider/diffs.py",
+  "function": "main",
+  "line": 7,
+  "cc": 3,
+  "nloc": 13,
+  "params": 0
+ },
+ {
+  "module": "aider.diffs",
+  "component": "aider (root modules)",
+  "file": "aider/diffs.py",
+  "function": "create_progress_bar",
+  "line": 26,
+  "cc": 1,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.diffs",
+  "component": "aider (root modules)",
+  "file": "aider/diffs.py",
+  "function": "assert_newlines",
+  "line": 36,
+  "cc": 4,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.diffs",
+  "component": "aider (root modules)",
+  "file": "aider/diffs.py",
+  "function": "diff_partial_update",
+  "line": 43,
+  "cc": 9,
+  "nloc": 34,
+  "params": 4
+ },
+ {
+  "module": "aider.diffs",
+  "component": "aider (root modules)",
+  "file": "aider/diffs.py",
+  "function": "find_last_non_deleted",
+  "line": 105,
+  "cc": 5,
+  "nloc": 14,
+  "params": 2
+ },
+ {
+  "module": "aider.dump",
+  "component": "aider (root modules)",
+  "file": "aider/dump.py",
+  "function": "cvt",
+  "line": 5,
+  "cc": 3,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.dump",
+  "component": "aider (root modules)",
+  "file": "aider/dump.py",
+  "function": "dump",
+  "line": 14,
+  "cc": 5,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.editor",
+  "component": "aider (root modules)",
+  "file": "aider/editor.py",
+  "function": "print_status_message",
+  "line": 27,
+  "cc": 3,
+  "nloc": 5,
+  "params": 3
+ },
+ {
+  "module": "aider.editor",
+  "component": "aider (root modules)",
+  "file": "aider/editor.py",
+  "function": "write_temp_file",
+  "line": 41,
+  "cc": 3,
+  "nloc": 17,
+  "params": 4
+ },
+ {
+  "module": "aider.editor",
+  "component": "aider (root modules)",
+  "file": "aider/editor.py",
+  "function": "get_environment_editor",
+  "line": 70,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.editor",
+  "component": "aider (root modules)",
+  "file": "aider/editor.py",
+  "function": "discover_editor",
+  "line": 89,
+  "cc": 4,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "aider.editor",
+  "component": "aider (root modules)",
+  "file": "aider/editor.py",
+  "function": "pipe_editor",
+  "line": 115,
+  "cc": 2,
+  "nloc": 18,
+  "params": 3
+ },
+ {
+  "module": "aider.exceptions",
+  "component": "aider (root modules)",
+  "file": "aider/exceptions.py",
+  "function": "__init__",
+  "line": 64,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.exceptions",
+  "component": "aider (root modules)",
+  "file": "aider/exceptions.py",
+  "function": "_load",
+  "line": 67,
+  "cc": 6,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.exceptions",
+  "component": "aider (root modules)",
+  "file": "aider/exceptions.py",
+  "function": "exceptions_tuple",
+  "line": 82,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.exceptions",
+  "component": "aider (root modules)",
+  "file": "aider/exceptions.py",
+  "function": "get_ex_info",
+  "line": 85,
+  "cc": 8,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "aider.format_settings",
+  "component": "aider (root modules)",
+  "file": "aider/format_settings.py",
+  "function": "scrub_sensitive_info",
+  "line": 1,
+  "cc": 5,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.format_settings",
+  "component": "aider (root modules)",
+  "file": "aider/format_settings.py",
+  "function": "format_settings",
+  "line": 12,
+  "cc": 4,
+  "nloc": 14,
+  "params": 2
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "tool_output",
+  "line": 20,
+  "cc": 2,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "tool_error",
+  "line": 25,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "tool_warning",
+  "line": 29,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "get_captured_lines",
+  "line": 33,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "search",
+  "line": 39,
+  "cc": 5,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "init",
+  "line": 55,
+  "cc": 2,
+  "nloc": 6,
+  "params": 3
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "get_state",
+  "line": 65,
+  "cc": 1,
+  "nloc": 2,
+  "params": 0
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "get_coder",
+  "line": 70,
+  "cc": 4,
+  "nloc": 16,
+  "params": 0
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "announce",
+  "line": 99,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "show_edit_info",
+  "line": 104,
+  "cc": 11,
+  "nloc": 29,
+  "params": 2
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "add_undo",
+  "line": 138,
+  "cc": 4,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_sidebar",
+  "line": 149,
+  "cc": 1,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_settings_tab",
+  "line": 166,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_recommended_actions",
+  "line": 169,
+  "cc": 1,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_add_to_chat",
+  "line": 182,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_add_files",
+  "line": 187,
+  "cc": 5,
+  "nloc": 20,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_add_web_page",
+  "line": 210,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_add_image",
+  "line": 214,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_run_shell",
+  "line": 219,
+  "cc": 1,
+  "nloc": 22,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_tokens_and_cost",
+  "line": 242,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_show_token_usage",
+  "line": 246,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_clear_chat_history",
+  "line": 250,
+  "cc": 2,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_show_metrics",
+  "line": 257,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_git",
+  "line": 262,
+  "cc": 1,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_recent_msgs",
+  "line": 280,
+  "cc": 4,
+  "nloc": 17,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_messages_container",
+  "line": 301,
+  "cc": 6,
+  "nloc": 19,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "initialize_state",
+  "line": 328,
+  "cc": 5,
+  "nloc": 19,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "button",
+  "line": 351,
+  "cc": 2,
+  "nloc": 5,
+  "params": 3
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "__init__",
+  "line": 360,
+  "cc": 8,
+  "nloc": 31,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "prompt_pending",
+  "line": 405,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "cost",
+  "line": 408,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "process_chat",
+  "line": 412,
+  "cc": 5,
+  "nloc": 34,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "info",
+  "line": 456,
+  "cc": 2,
+  "nloc": 5,
+  "params": 3
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_web",
+  "line": 464,
+  "cc": 7,
+  "nloc": 26,
+  "params": 1
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "do_undo",
+  "line": 498,
+  "cc": 4,
+  "nloc": 19,
+  "params": 2
+ },
+ {
+  "module": "aider.gui",
+  "component": "aider (root modules)",
+  "file": "aider/gui.py",
+  "function": "gui_main",
+  "line": 524,
+  "cc": 1,
+  "nloc": 12,
+  "params": 0
+ },
+ {
+  "module": "aider.help",
+  "component": "aider (root modules)",
+  "file": "aider/help.py",
+  "function": "install_help_extra",
+  "line": 18,
+  "cc": 1,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "aider.help",
+  "component": "aider (root modules)",
+  "file": "aider/help.py",
+  "function": "get_package_files",
+  "line": 33,
+  "cc": 5,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "aider.help",
+  "component": "aider (root modules)",
+  "file": "aider/help.py",
+  "function": "fname_to_url",
+  "line": 42,
+  "cc": 7,
+  "nloc": 21,
+  "params": 1
+ },
+ {
+  "module": "aider.help",
+  "component": "aider (root modules)",
+  "file": "aider/help.py",
+  "function": "get_index",
+  "line": 84,
+  "cc": 7,
+  "nloc": 40,
+  "params": 0
+ },
+ {
+  "module": "aider.help",
+  "component": "aider (root modules)",
+  "file": "aider/help.py",
+  "function": "__init__",
+  "line": 134,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.help",
+  "component": "aider (root modules)",
+  "file": "aider/help.py",
+  "function": "ask",
+  "line": 145,
+  "cc": 3,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "aider.history",
+  "component": "aider (root modules)",
+  "file": "aider/history.py",
+  "function": "__init__",
+  "line": 8,
+  "cc": 3,
+  "nloc": 6,
+  "params": 3
+ },
+ {
+  "module": "aider.history",
+  "component": "aider (root modules)",
+  "file": "aider/history.py",
+  "function": "too_big",
+  "line": 15,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.history",
+  "component": "aider (root modules)",
+  "file": "aider/history.py",
+  "function": "tokenize",
+  "line": 20,
+  "cc": 2,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.history",
+  "component": "aider (root modules)",
+  "file": "aider/history.py",
+  "function": "summarize",
+  "line": 27,
+  "cc": 3,
+  "nloc": 5,
+  "params": 3
+ },
+ {
+  "module": "aider.history",
+  "component": "aider (root modules)",
+  "file": "aider/history.py",
+  "function": "summarize_real",
+  "line": 33,
+  "cc": 17,
+  "nloc": 41,
+  "params": 3
+ },
+ {
+  "module": "aider.history",
+  "component": "aider (root modules)",
+  "file": "aider/history.py",
+  "function": "summarize_all",
+  "line": 98,
+  "cc": 7,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "aider.history",
+  "component": "aider (root modules)",
+  "file": "aider/history.py",
+  "function": "main",
+  "line": 126,
+  "cc": 2,
+  "nloc": 11,
+  "params": 0
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "ensure_hash_prefix",
+  "line": 46,
+  "cc": 8,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "restore_multiline.wrapper",
+  "line": 61,
+  "cc": 3,
+  "nloc": 9,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "restore_multiline",
+  "line": 57,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "__init__",
+  "line": 86,
+  "cc": 2,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "__init__",
+  "line": 92,
+  "cc": 9,
+  "nloc": 27,
+  "params": 7
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "tokenize",
+  "line": 127,
+  "cc": 7,
+  "nloc": 18,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_command_completions",
+  "line": 148,
+  "cc": 16,
+  "nloc": 30,
+  "params": 5
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_completions",
+  "line": 186,
+  "cc": 14,
+  "nloc": 30,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "__init__",
+  "line": 237,
+  "cc": 26,
+  "nloc": 120,
+  "params": 28
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "_validate_color_settings",
+  "line": 374,
+  "cc": 4,
+  "nloc": 23,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "_get_style",
+  "line": 400,
+  "cc": 9,
+  "nloc": 28,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "read_image",
+  "line": 435,
+  "cc": 5,
+  "nloc": 17,
+  "params": 2
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "read_text",
+  "line": 453,
+  "cc": 10,
+  "nloc": 23,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "write_text",
+  "line": 478,
+  "cc": 6,
+  "nloc": 21,
+  "params": 5
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "rule",
+  "line": 509,
+  "cc": 3,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "interrupt_input",
+  "line": 516,
+  "cc": 3,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input.suspend_to_bg",
+  "line": 571,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input._",
+  "line": 578,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input._",
+  "line": 583,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input._",
+  "line": 588,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input._",
+  "line": 593,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input._",
+  "line": 598,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input._",
+  "line": 613,
+  "cc": 4,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input._",
+  "line": 627,
+  "cc": 2,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input.get_continuation",
+  "line": 653,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input",
+  "line": 523,
+  "cc": 36,
+  "nloc": 139,
+  "params": 7
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "add_to_input_history",
+  "line": 736,
+  "cc": 5,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_input_history",
+  "line": 747,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "log_llm_history",
+  "line": 754,
+  "cc": 3,
+  "nloc": 12,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "display_user_input",
+  "line": 767,
+  "cc": 3,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "user_input",
+  "line": 775,
+  "cc": 3,
+  "nloc": 12,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "ai_output",
+  "line": 793,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "offer_url",
+  "line": 797,
+  "cc": 3,
+  "nloc": 7,
+  "params": 4
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "confirm_ask.is_valid_response",
+  "line": 861,
+  "cc": 2,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "confirm_ask",
+  "line": 807,
+  "cc": 35,
+  "nloc": 95,
+  "params": 7
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "prompt_ask",
+  "line": 928,
+  "cc": 7,
+  "nloc": 29,
+  "params": 4
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "_tool_message",
+  "line": 966,
+  "cc": 11,
+  "nloc": 19,
+  "params": 4
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "tool_error",
+  "line": 988,
+  "cc": 1,
+  "nloc": 3,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "tool_warning",
+  "line": 992,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "tool_output",
+  "line": 995,
+  "cc": 5,
+  "nloc": 15,
+  "params": 4
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_assistant_mdstream",
+  "line": 1014,
+  "cc": 1,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "assistant_output",
+  "line": 1023,
+  "cc": 5,
+  "nloc": 14,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "set_placeholder",
+  "line": 1043,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "print",
+  "line": 1047,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "llm_started",
+  "line": 1050,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_default_notification_command",
+  "line": 1054,
+  "cc": 9,
+  "nloc": 25,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "ring_bell",
+  "line": 1088,
+  "cc": 7,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "toggle_multiline_mode",
+  "line": 1105,
+  "cc": 2,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "append_chat_history",
+  "line": 1117,
+  "cc": 8,
+  "nloc": 20,
+  "params": 5
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "format_files_for_input",
+  "line": 1138,
+  "cc": 17,
+  "nloc": 37,
+  "params": 3
+ },
+ {
+  "module": "aider.io",
+  "component": "aider (root modules)",
+  "file": "aider/io.py",
+  "function": "get_rel_fname",
+  "line": 1187,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "__init__",
+  "line": 22,
+  "cc": 1,
+  "nloc": 7,
+  "params": 3
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "set_linter",
+  "line": 31,
+  "cc": 2,
+  "nloc": 5,
+  "params": 3
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "get_rel_fname",
+  "line": 38,
+  "cc": 3,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "run_cmd",
+  "line": 47,
+  "cc": 3,
+  "nloc": 19,
+  "params": 4
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "errors_to_lint_result",
+  "line": 70,
+  "cc": 4,
+  "nloc": 9,
+  "params": 3
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "lint",
+  "line": 82,
+  "cc": 9,
+  "nloc": 30,
+  "params": 3
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "py_lint",
+  "line": 118,
+  "cc": 6,
+  "nloc": 15,
+  "params": 4
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "flake8_lint",
+  "line": 136,
+  "cc": 3,
+  "nloc": 29,
+  "params": 2
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "lint_python_compile",
+  "line": 177,
+  "cc": 4,
+  "nloc": 18,
+  "params": 2
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "basic_lint",
+  "line": 201,
+  "cc": 6,
+  "nloc": 20,
+  "params": 2
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "tree_context",
+  "line": 234,
+  "cc": 2,
+  "nloc": 21,
+  "params": 3
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "traverse_tree",
+  "line": 260,
+  "cc": 4,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "find_filenames_and_linenums",
+  "line": 272,
+  "cc": 4,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "aider.linter",
+  "component": "aider (root modules)",
+  "file": "aider/linter.py",
+  "function": "main",
+  "line": 288,
+  "cc": 4,
+  "nloc": 9,
+  "params": 0
+ },
+ {
+  "module": "aider.llm",
+  "component": "aider (root modules)",
+  "file": "aider/llm.py",
+  "function": "__getattr__",
+  "line": 24,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.llm",
+  "component": "aider (root modules)",
+  "file": "aider/llm.py",
+  "function": "_load_litellm",
+  "line": 30,
+  "cc": 3,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "check_config_files_for_yes",
+  "line": 43,
+  "cc": 6,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "get_git_root",
+  "line": 60,
+  "cc": 2,
+  "nloc": 6,
+  "params": 0
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "guessed_wrong_repo",
+  "line": 69,
+  "cc": 4,
+  "nloc": 11,
+  "params": 4
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "make_new_repo",
+  "line": 88,
+  "cc": 2,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "setup_git",
+  "line": 101,
+  "cc": 17,
+  "nloc": 43,
+  "params": 2
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "check_gitignore",
+  "line": 155,
+  "cc": 15,
+  "nloc": 43,
+  "params": 3
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "check_streamlit_install",
+  "line": 208,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "write_streamlit_credentials",
+  "line": 217,
+  "cc": 2,
+  "nloc": 10,
+  "params": 0
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "launch_gui",
+  "line": 233,
+  "cc": 2,
+  "nloc": 24,
+  "params": 1
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "parse_lint_cmds",
+  "line": 278,
+  "cc": 5,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "generate_search_path_list",
+  "line": 305,
+  "cc": 7,
+  "nloc": 25,
+  "params": 3
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "register_models",
+  "line": 335,
+  "cc": 8,
+  "nloc": 21,
+  "params": 4
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "load_dotenv_files",
+  "line": 361,
+  "cc": 6,
+  "nloc": 21,
+  "params": 3
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "register_litellm_models",
+  "line": 390,
+  "cc": 5,
+  "nloc": 16,
+  "params": 4
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "sanity_check_repo",
+  "line": 412,
+  "cc": 8,
+  "nloc": 33,
+  "params": 2
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "main.get_io",
+  "line": 551,
+  "cc": 1,
+  "nloc": 28,
+  "params": 1
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "main",
+  "line": 451,
+  "cc": 161,
+  "nloc": 567,
+  "params": 5
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "is_first_run_of_new_version",
+  "line": 1183,
+  "cc": 9,
+  "nloc": 32,
+  "params": 2
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "check_and_load_imports",
+  "line": 1226,
+  "cc": 8,
+  "nloc": 26,
+  "params": 3
+ },
+ {
+  "module": "aider.main",
+  "component": "aider.main",
+  "file": "aider/main.py",
+  "function": "load_slow_imports",
+  "line": 1256,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "aider.mdstream",
+  "component": "aider (root modules)",
+  "file": "aider/mdstream.py",
+  "function": "__rich_console__",
+  "line": 55,
+  "cc": 1,
+  "nloc": 4,
+  "params": 3
+ },
+ {
+  "module": "aider.mdstream",
+  "component": "aider (root modules)",
+  "file": "aider/mdstream.py",
+  "function": "__rich_console__",
+  "line": 64,
+  "cc": 3,
+  "nloc": 13,
+  "params": 3
+ },
+ {
+  "module": "aider.mdstream",
+  "component": "aider (root modules)",
+  "file": "aider/mdstream.py",
+  "function": "__init__",
+  "line": 105,
+  "cc": 2,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.mdstream",
+  "component": "aider (root modules)",
+  "file": "aider/mdstream.py",
+  "function": "_render_markdown_to_lines",
+  "line": 122,
+  "cc": 1,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.mdstream",
+  "component": "aider (root modules)",
+  "file": "aider/mdstream.py",
+  "function": "__del__",
+  "line": 141,
+  "cc": 3,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.mdstream",
+  "component": "aider (root modules)",
+  "file": "aider/mdstream.py",
+  "function": "update",
+  "line": 149,
+  "cc": 9,
+  "nloc": 35,
+  "params": 3
+ },
+ {
+  "module": "aider.mdstream",
+  "component": "aider (root modules)",
+  "file": "aider/mdstream.py",
+  "function": "find_minimal_suffix",
+  "line": 225,
+  "cc": 1,
+  "nloc": 1,
+  "params": 3
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "__init__",
+  "line": 168,
+  "cc": 1,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "set_verify_ssl",
+  "line": 179,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "_load_cache",
+  "line": 184,
+  "cc": 6,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "_update_cache",
+  "line": 203,
+  "cc": 5,
+  "nloc": 16,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_model_from_cached_json_db",
+  "line": 223,
+  "cc": 8,
+  "nloc": 18,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_model_info",
+  "line": 249,
+  "cc": 10,
+  "nloc": 19,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "fetch_openrouter_model_info",
+  "line": 276,
+  "cc": 10,
+  "nloc": 39,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "__init__",
+  "line": 330,
+  "cc": 6,
+  "nloc": 27,
+  "params": 6
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_model_info",
+  "line": 371,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "_copy_fields",
+  "line": 374,
+  "cc": 4,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "configure_model_settings",
+  "line": 385,
+  "cc": 18,
+  "nloc": 35,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "apply_generic_model_settings",
+  "line": 437,
+  "cc": 50,
+  "nloc": 141,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "__str__",
+  "line": 600,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_weak_model",
+  "line": 603,
+  "cc": 4,
+  "nloc": 14,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "commit_message_models",
+  "line": 622,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_editor_model",
+  "line": 625,
+  "cc": 7,
+  "nloc": 17,
+  "params": 3
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "tokenizer",
+  "line": 647,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "token_count",
+  "line": 650,
+  "cc": 6,
+  "nloc": 18,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "token_count_for_image",
+  "line": 672,
+  "cc": 2,
+  "nloc": 16,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_image_size",
+  "line": 703,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "fast_validate_environment",
+  "line": 712,
+  "cc": 6,
+  "nloc": 25,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "validate_environment",
+  "line": 743,
+  "cc": 16,
+  "nloc": 30,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_repo_map_tokens",
+  "line": 782,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "set_reasoning_effort",
+  "line": 791,
+  "cc": 7,
+  "nloc": 14,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "parse_token_value",
+  "line": 807,
+  "cc": 5,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "set_thinking_tokens",
+  "line": 838,
+  "cc": 9,
+  "nloc": 20,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_raw_thinking_tokens",
+  "line": 866,
+  "cc": 8,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_thinking_tokens",
+  "line": 887,
+  "cc": 5,
+  "nloc": 16,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_reasoning_effort",
+  "line": 906,
+  "cc": 8,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "is_deepseek_r1",
+  "line": 925,
+  "cc": 3,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "is_ollama",
+  "line": 931,
+  "cc": 2,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "github_copilot_token_to_open_ai_key",
+  "line": 934,
+  "cc": 11,
+  "nloc": 37,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "send_completion",
+  "line": 985,
+  "cc": 14,
+  "nloc": 41,
+  "params": 5
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "simple_send_with_retries",
+  "line": 1039,
+  "cc": 13,
+  "nloc": 38,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "register_models",
+  "line": 1085,
+  "cc": 8,
+  "nloc": 18,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "register_litellm_models",
+  "line": 1112,
+  "cc": 6,
+  "nloc": 17,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "validate_variables",
+  "line": 1136,
+  "cc": 4,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "sanity_check_models",
+  "line": 1146,
+  "cc": 8,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "sanity_check_model",
+  "line": 1164,
+  "cc": 9,
+  "nloc": 29,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "check_for_dependencies",
+  "line": 1203,
+  "cc": 3,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "fuzzy_match_models",
+  "line": 1227,
+  "cc": 8,
+  "nloc": 26,
+  "params": 1
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "print_matching_models",
+  "line": 1272,
+  "cc": 3,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "get_model_settings_as_yaml",
+  "line": 1282,
+  "cc": 7,
+  "nloc": 23,
+  "params": 0
+ },
+ {
+  "module": "aider.models",
+  "component": "aider.models",
+  "file": "aider/models.py",
+  "function": "main",
+  "line": 1317,
+  "cc": 5,
+  "nloc": 16,
+  "params": 0
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "check_openrouter_tier",
+  "line": 18,
+  "cc": 2,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "try_to_select_default_model",
+  "line": 44,
+  "cc": 5,
+  "nloc": 20,
+  "params": 0
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "offer_openrouter_oauth",
+  "line": 79,
+  "cc": 3,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "select_default_model",
+  "line": 116,
+  "cc": 4,
+  "nloc": 15,
+  "params": 3
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "find_available_port",
+  "line": 153,
+  "cc": 3,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "generate_pkce_codes",
+  "line": 166,
+  "cc": 1,
+  "nloc": 6,
+  "params": 0
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "exchange_code_for_key",
+  "line": 175,
+  "cc": 6,
+  "nloc": 36,
+  "params": 3
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "start_openrouter_oauth_flow.do_GET",
+  "line": 230,
+  "cc": 3,
+  "nloc": 25,
+  "params": 1
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "start_openrouter_oauth_flow.log_message",
+  "line": 262,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "start_openrouter_oauth_flow.run_server",
+  "line": 266,
+  "cc": 3,
+  "nloc": 14,
+  "params": 0
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "start_openrouter_oauth_flow",
+  "line": 214,
+  "cc": 12,
+  "nloc": 88,
+  "params": 2
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "event",
+  "line": 388,
+  "cc": 1,
+  "nloc": 2,
+  "params": 3
+ },
+ {
+  "module": "aider.onboarding",
+  "component": "aider (root modules)",
+  "file": "aider/onboarding.py",
+  "function": "main",
+  "line": 393,
+  "cc": 3,
+  "nloc": 20,
+  "params": 0
+ },
+ {
+  "module": "aider.openrouter",
+  "component": "aider (root modules)",
+  "file": "aider/openrouter.py",
+  "function": "_cost_per_token",
+  "line": 19,
+  "cc": 4,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.openrouter",
+  "component": "aider (root modules)",
+  "file": "aider/openrouter.py",
+  "function": "__init__",
+  "line": 33,
+  "cc": 1,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.openrouter",
+  "component": "aider (root modules)",
+  "file": "aider/openrouter.py",
+  "function": "set_verify_ssl",
+  "line": 43,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.openrouter",
+  "component": "aider (root modules)",
+  "file": "aider/openrouter.py",
+  "function": "get_model_info",
+  "line": 47,
+  "cc": 9,
+  "nloc": 25,
+  "params": 2
+ },
+ {
+  "module": "aider.openrouter",
+  "component": "aider (root modules)",
+  "file": "aider/openrouter.py",
+  "function": "_strip_prefix",
+  "line": 88,
+  "cc": 2,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.openrouter",
+  "component": "aider (root modules)",
+  "file": "aider/openrouter.py",
+  "function": "_ensure_content",
+  "line": 91,
+  "cc": 2,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.openrouter",
+  "component": "aider (root modules)",
+  "file": "aider/openrouter.py",
+  "function": "_load_cache",
+  "line": 96,
+  "cc": 6,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.openrouter",
+  "component": "aider (root modules)",
+  "file": "aider/openrouter.py",
+  "function": "_update_cache",
+  "line": 114,
+  "cc": 5,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.reasoning_tags",
+  "component": "aider (root modules)",
+  "file": "aider/reasoning_tags.py",
+  "function": "remove_reasoning_content",
+  "line": 14,
+  "cc": 4,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "aider.reasoning_tags",
+  "component": "aider (root modules)",
+  "file": "aider/reasoning_tags.py",
+  "function": "replace_reasoning_tags",
+  "line": 43,
+  "cc": 2,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "aider.reasoning_tags",
+  "component": "aider (root modules)",
+  "file": "aider/reasoning_tags.py",
+  "function": "format_reasoning_content",
+  "line": 67,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "set_git_env",
+  "line": 40,
+  "cc": 4,
+  "nloc": 9,
+  "params": 3
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "__init__",
+  "line": 62,
+  "cc": 10,
+  "nloc": 57,
+  "params": 14
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "commit",
+  "line": 131,
+  "cc": 34,
+  "nloc": 86,
+  "params": 6
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "get_rel_repo_dir",
+  "line": 320,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "get_commit_message",
+  "line": 326,
+  "cc": 14,
+  "nloc": 37,
+  "params": 4
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "get_diffs",
+  "line": 375,
+  "cc": 8,
+  "nloc": 35,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "diff_commits",
+  "line": 419,
+  "cc": 2,
+  "nloc": 11,
+  "params": 4
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "get_tracked_files",
+  "line": 433,
+  "cc": 17,
+  "nloc": 48,
+  "params": 1
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "normalize_path",
+  "line": 490,
+  "cc": 2,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "refresh_aider_ignore",
+  "line": 500,
+  "cc": 5,
+  "nloc": 18,
+  "params": 1
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "git_ignored_file",
+  "line": 523,
+  "cc": 4,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "ignored_file",
+  "line": 532,
+  "cc": 2,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "ignored_file_raw",
+  "line": 542,
+  "cc": 8,
+  "nloc": 16,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "path_in_repo",
+  "line": 567,
+  "cc": 3,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "abs_root_path",
+  "line": 577,
+  "cc": 1,
+  "nloc": 3,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "get_dirty_files",
+  "line": 581,
+  "cc": 1,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "is_dirty",
+  "line": 598,
+  "cc": 3,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "get_head_commit",
+  "line": 604,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "get_head_commit_sha",
+  "line": 610,
+  "cc": 3,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.repo",
+  "component": "aider (root modules)",
+  "file": "aider/repo.py",
+  "function": "get_head_commit_message",
+  "line": 618,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "__init__",
+  "line": 47,
+  "cc": 3,
+  "nloc": 34,
+  "params": 10
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "token_count",
+  "line": 89,
+  "cc": 3,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_repo_map",
+  "line": 103,
+  "cc": 15,
+  "nloc": 55,
+  "params": 6
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_rel_fname",
+  "line": 169,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "tags_cache_error",
+  "line": 177,
+  "cc": 7,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "load_tags_cache",
+  "line": 217,
+  "cc": 2,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "save_tags_cache",
+  "line": 224,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_mtime",
+  "line": 227,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_tags",
+  "line": 233,
+  "cc": 7,
+  "nloc": 24,
+  "params": 3
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "_run_captures",
+  "line": 266,
+  "cc": 2,
+  "nloc": 6,
+  "params": 3
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_tags_raw",
+  "line": 279,
+  "cc": 19,
+  "nloc": 65,
+  "params": 3
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_ranked_tags",
+  "line": 365,
+  "cc": 59,
+  "nloc": 143,
+  "params": 6
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_ranked_tags_map",
+  "line": 576,
+  "cc": 14,
+  "nloc": 41,
+  "params": 7
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_ranked_tags_map_uncached",
+  "line": 629,
+  "cc": 18,
+  "nloc": 61,
+  "params": 6
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "render_tree",
+  "line": 710,
+  "cc": 6,
+  "nloc": 32,
+  "params": 4
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "to_tree",
+  "line": 748,
+  "cc": 10,
+  "nloc": 28,
+  "params": 3
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "find_src_files",
+  "line": 787,
+  "cc": 4,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_random_color",
+  "line": 798,
+  "cc": 2,
+  "nloc": 5,
+  "params": 0
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_scm_fname",
+  "line": 805,
+  "cc": 5,
+  "nloc": 22,
+  "params": 1
+ },
+ {
+  "module": "aider.repomap",
+  "component": "aider (root modules)",
+  "file": "aider/repomap.py",
+  "function": "get_supported_languages_md",
+  "line": 832,
+  "cc": 4,
+  "nloc": 14,
+  "params": 0
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "get_python_info",
+  "line": 16,
+  "cc": 2,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "get_os_info",
+  "line": 25,
+  "cc": 1,
+  "nloc": 2,
+  "params": 0
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "get_git_info",
+  "line": 29,
+  "cc": 2,
+  "nloc": 6,
+  "params": 0
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "report_github_issue",
+  "line": 37,
+  "cc": 8,
+  "nloc": 40,
+  "params": 3
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "exception_handler",
+  "line": 94,
+  "cc": 10,
+  "nloc": 37,
+  "params": 3
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "report_uncaught_exceptions",
+  "line": 157,
+  "cc": 1,
+  "nloc": 2,
+  "params": 0
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "dummy_function1.dummy_function2.dummy_function3",
+  "line": 166,
+  "cc": 1,
+  "nloc": 2,
+  "params": 0
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "dummy_function1.dummy_function2",
+  "line": 165,
+  "cc": 1,
+  "nloc": 3,
+  "params": 0
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "dummy_function1",
+  "line": 164,
+  "cc": 1,
+  "nloc": 3,
+  "params": 0
+ },
+ {
+  "module": "aider.report",
+  "component": "aider (root modules)",
+  "file": "aider/report.py",
+  "function": "main",
+  "line": 174,
+  "cc": 4,
+  "nloc": 17,
+  "params": 0
+ },
+ {
+  "module": "aider.run_cmd",
+  "component": "aider (root modules)",
+  "file": "aider/run_cmd.py",
+  "function": "run_cmd",
+  "line": 11,
+  "cc": 6,
+  "nloc": 12,
+  "params": 4
+ },
+ {
+  "module": "aider.run_cmd",
+  "component": "aider (root modules)",
+  "file": "aider/run_cmd.py",
+  "function": "get_windows_parent_process_name",
+  "line": 26,
+  "cc": 5,
+  "nloc": 14,
+  "params": 0
+ },
+ {
+  "module": "aider.run_cmd",
+  "component": "aider (root modules)",
+  "file": "aider/run_cmd.py",
+  "function": "run_cmd_subprocess",
+  "line": 42,
+  "cc": 9,
+  "nloc": 38,
+  "params": 4
+ },
+ {
+  "module": "aider.run_cmd",
+  "component": "aider (root modules)",
+  "file": "aider/run_cmd.py",
+  "function": "run_cmd_pexpect.output_callback",
+  "line": 102,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.run_cmd",
+  "component": "aider (root modules)",
+  "file": "aider/run_cmd.py",
+  "function": "run_cmd_pexpect",
+  "line": 89,
+  "cc": 7,
+  "nloc": 23,
+  "params": 3
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "check_env",
+  "line": 17,
+  "cc": 3,
+  "nloc": 13,
+  "params": 0
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "has_playwright",
+  "line": 35,
+  "cc": 2,
+  "nloc": 3,
+  "params": 0
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "install_playwright",
+  "line": 40,
+  "cc": 9,
+  "nloc": 30,
+  "params": 1
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "__init__",
+  "line": 85,
+  "cc": 2,
+  "nloc": 7,
+  "params": 4
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "scrape",
+  "line": 98,
+  "cc": 7,
+  "nloc": 14,
+  "params": 2
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "looks_like_html",
+  "line": 124,
+  "cc": 3,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "scrape_with_playwright",
+  "line": 143,
+  "cc": 8,
+  "nloc": 43,
+  "params": 2
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "scrape_with_httpx",
+  "line": 194,
+  "cc": 3,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "try_pandoc",
+  "line": 211,
+  "cc": 4,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "html_to_markdown",
+  "line": 230,
+  "cc": 3,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "slimdown_html",
+  "line": 253,
+  "cc": 10,
+  "nloc": 14,
+  "params": 1
+ },
+ {
+  "module": "aider.scrape",
+  "component": "aider (root modules)",
+  "file": "aider/scrape.py",
+  "function": "main",
+  "line": 274,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.sendchat",
+  "component": "aider (root modules)",
+  "file": "aider/sendchat.py",
+  "function": "sanity_check_messages",
+  "line": 5,
+  "cc": 5,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "aider.sendchat",
+  "component": "aider (root modules)",
+  "file": "aider/sendchat.py",
+  "function": "ensure_alternating_roles",
+  "line": 29,
+  "cc": 5,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.special",
+  "component": "aider (root modules)",
+  "file": "aider/special.py",
+  "function": "is_important",
+  "line": 184,
+  "cc": 3,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.special",
+  "component": "aider (root modules)",
+  "file": "aider/special.py",
+  "function": "filter_important_files",
+  "line": 196,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__init__",
+  "line": 17,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__enter__",
+  "line": 23,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__exit__",
+  "line": 26,
+  "cc": 1,
+  "nloc": 2,
+  "params": 4
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "cleanup",
+  "line": 29,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__getattr__",
+  "line": 35,
+  "cc": 1,
+  "nloc": 2,
+  "params": 2
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__init__",
+  "line": 40,
+  "cc": 2,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__enter__",
+  "line": 48,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__exit__",
+  "line": 53,
+  "cc": 3,
+  "nloc": 7,
+  "params": 4
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__enter__",
+  "line": 63,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "__exit__",
+  "line": 68,
+  "cc": 1,
+  "nloc": 3,
+  "params": 4
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "make_repo",
+  "line": 73,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "is_image_file",
+  "line": 85,
+  "cc": 2,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "safe_abs_path",
+  "line": 96,
+  "cc": 2,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "format_content",
+  "line": 105,
+  "cc": 2,
+  "nloc": 5,
+  "params": 2
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "format_messages",
+  "line": 112,
+  "cc": 11,
+  "nloc": 24,
+  "params": 2
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "show_messages",
+  "line": 140,
+  "cc": 2,
+  "nloc": 5,
+  "params": 3
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "split_chat_history_markdown.append_msg",
+  "line": 155,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "split_chat_history_markdown",
+  "line": 148,
+  "cc": 8,
+  "nloc": 35,
+  "params": 2
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "get_pip_install",
+  "line": 199,
+  "cc": 1,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "run_install",
+  "line": 213,
+  "cc": 6,
+  "nloc": 38,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "find_common_root",
+  "line": 263,
+  "cc": 5,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "format_tokens",
+  "line": 279,
+  "cc": 3,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "touch_file",
+  "line": 288,
+  "cc": 2,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "check_pip_install_extra",
+  "line": 298,
+  "cc": 10,
+  "nloc": 31,
+  "params": 5
+ },
+ {
+  "module": "aider.utils",
+  "component": "aider (root modules)",
+  "file": "aider/utils.py",
+  "function": "printable_shell_command",
+  "line": 338,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.versioncheck",
+  "component": "aider (root modules)",
+  "file": "aider/versioncheck.py",
+  "function": "install_from_main_branch",
+  "line": 15,
+  "cc": 1,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "aider.versioncheck",
+  "component": "aider (root modules)",
+  "file": "aider/versioncheck.py",
+  "function": "install_upgrade",
+  "line": 29,
+  "cc": 4,
+  "nloc": 25,
+  "params": 2
+ },
+ {
+  "module": "aider.versioncheck",
+  "component": "aider (root modules)",
+  "file": "aider/versioncheck.py",
+  "function": "check_version",
+  "line": 64,
+  "cc": 14,
+  "nloc": 38,
+  "params": 3
+ },
+ {
+  "module": "aider.voice",
+  "component": "aider (root modules)",
+  "file": "aider/voice.py",
+  "function": "__init__",
+  "line": 40,
+  "cc": 10,
+  "nloc": 29,
+  "params": 3
+ },
+ {
+  "module": "aider.voice",
+  "component": "aider (root modules)",
+  "file": "aider/voice.py",
+  "function": "callback",
+  "line": 77,
+  "cc": 2,
+  "nloc": 11,
+  "params": 5
+ },
+ {
+  "module": "aider.voice",
+  "component": "aider (root modules)",
+  "file": "aider/voice.py",
+  "function": "get_prompt",
+  "line": 93,
+  "cc": 3,
+  "nloc": 10,
+  "params": 1
+ },
+ {
+  "module": "aider.voice",
+  "component": "aider (root modules)",
+  "file": "aider/voice.py",
+  "function": "record_and_transcribe",
+  "line": 106,
+  "cc": 3,
+  "nloc": 9,
+  "params": 3
+ },
+ {
+  "module": "aider.voice",
+  "component": "aider (root modules)",
+  "file": "aider/voice.py",
+  "function": "raw_record_and_transcribe",
+  "line": 116,
+  "cc": 13,
+  "nloc": 53,
+  "params": 3
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "__init__",
+  "line": 33,
+  "cc": 3,
+  "nloc": 41,
+  "params": 3
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "_supports_unicode",
+  "line": 83,
+  "cc": 4,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "_next_frame",
+  "line": 99,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "step",
+  "line": 105,
+  "cc": 10,
+  "nloc": 31,
+  "params": 2
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "end",
+  "line": 162,
+  "cc": 3,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "__init__",
+  "line": 174,
+  "cc": 1,
+  "nloc": 5,
+  "params": 3
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "_spin",
+  "line": 180,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "start",
+  "line": 186,
+  "cc": 2,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "stop",
+  "line": 191,
+  "cc": 2,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "__enter__",
+  "line": 199,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "__exit__",
+  "line": 203,
+  "cc": 1,
+  "nloc": 2,
+  "params": 4
+ },
+ {
+  "module": "aider.waiting",
+  "component": "aider (root modules)",
+  "file": "aider/waiting.py",
+  "function": "main",
+  "line": 207,
+  "cc": 4,
+  "nloc": 11,
+  "params": 0
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "load_gitignores",
+  "line": 15,
+  "cc": 5,
+  "nloc": 41,
+  "params": 1
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "__init__",
+  "line": 73,
+  "cc": 4,
+  "nloc": 14,
+  "params": 6
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "filter_func",
+  "line": 90,
+  "cc": 10,
+  "nloc": 21,
+  "params": 3
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "get_roots_to_watch",
+  "line": 121,
+  "cc": 6,
+  "nloc": 11,
+  "params": 1
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "handle_changes",
+  "line": 135,
+  "cc": 3,
+  "nloc": 7,
+  "params": 2
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "watch_files",
+  "line": 145,
+  "cc": 5,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "start",
+  "line": 164,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "stop",
+  "line": 172,
+  "cc": 3,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "process_changes",
+  "line": 181,
+  "cc": 18,
+  "nloc": 61,
+  "params": 1
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "get_ai_comments",
+  "line": 257,
+  "cc": 10,
+  "nloc": 23,
+  "params": 2
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "main.ignore_test_files",
+  "line": 301,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "aider.watch",
+  "component": "aider (root modules)",
+  "file": "aider/watch.py",
+  "function": "main",
+  "line": 284,
+  "cc": 5,
+  "nloc": 24,
+  "params": 0
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "find_latest_benchmark_dir",
+  "line": 43,
+  "cc": 13,
+  "nloc": 33,
+  "params": 0
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "show_stats",
+  "line": 91,
+  "cc": 8,
+  "nloc": 28,
+  "params": 3
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "resolve_dirname",
+  "line": 136,
+  "cc": 8,
+  "nloc": 20,
+  "params": 3
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "main.get_exercise_dirs",
+  "line": 258,
+  "cc": 12,
+  "nloc": 16,
+  "params": 2
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "main",
+  "line": 162,
+  "cc": 41,
+  "nloc": 194,
+  "params": 27
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "show_diffs",
+  "line": 410,
+  "cc": 10,
+  "nloc": 27,
+  "params": 1
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "load_results",
+  "line": 447,
+  "cc": 7,
+  "nloc": 17,
+  "params": 2
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "summarize_results.show",
+  "line": 552,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "summarize_results",
+  "line": 468,
+  "cc": 22,
+  "nloc": 121,
+  "params": 2
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "get_versions",
+  "line": 632,
+  "cc": 4,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "get_replayed_content",
+  "line": 649,
+  "cc": 4,
+  "nloc": 12,
+  "params": 2
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "run_test",
+  "line": 666,
+  "cc": 2,
+  "nloc": 10,
+  "params": 4
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "run_test_real",
+  "line": 679,
+  "cc": 46,
+  "nloc": 230,
+  "params": 17
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "run_unit_tests",
+  "line": 981,
+  "cc": 11,
+  "nloc": 52,
+  "params": 4
+ },
+ {
+  "module": "benchmark.benchmark",
+  "component": "benchmark",
+  "file": "benchmark/benchmark.py",
+  "function": "cleanup_test_output",
+  "line": 1051,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "color",
+  "line": 18,
+  "cc": 11,
+  "nloc": 21,
+  "params": 1
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "legend_label",
+  "line": 41,
+  "cc": 13,
+  "nloc": 23,
+  "params": 1
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "__init__",
+  "line": 69,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "setup_plot_style",
+  "line": 72,
+  "cc": 1,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "load_data",
+  "line": 78,
+  "cc": 4,
+  "nloc": 13,
+  "params": 2
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "create_figure",
+  "line": 93,
+  "cc": 2,
+  "nloc": 7,
+  "params": 1
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "plot_model_series",
+  "line": 101,
+  "cc": 6,
+  "nloc": 22,
+  "params": 3
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "set_labels_and_style",
+  "line": 133,
+  "cc": 1,
+  "nloc": 9,
+  "params": 2
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "save_and_display",
+  "line": 143,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "plot",
+  "line": 148,
+  "cc": 1,
+  "nloc": 6,
+  "params": 2
+ },
+ {
+  "module": "benchmark.over_time",
+  "component": "benchmark",
+  "file": "benchmark/over_time.py",
+  "function": "main",
+  "line": 156,
+  "cc": 2,
+  "nloc": 6,
+  "params": 0
+ },
+ {
+  "module": "benchmark.plots",
+  "component": "benchmark",
+  "file": "benchmark/plots.py",
+  "function": "plot_timing",
+  "line": 8,
+  "cc": 6,
+  "nloc": 41,
+  "params": 1
+ },
+ {
+  "module": "benchmark.plots",
+  "component": "benchmark",
+  "file": "benchmark/plots.py",
+  "function": "plot_outcomes",
+  "line": 62,
+  "cc": 13,
+  "nloc": 87,
+  "params": 5
+ },
+ {
+  "module": "benchmark.plots",
+  "component": "benchmark",
+  "file": "benchmark/plots.py",
+  "function": "plot_outcomes_claude",
+  "line": 170,
+  "cc": 8,
+  "nloc": 103,
+  "params": 1
+ },
+ {
+  "module": "benchmark.plots",
+  "component": "benchmark",
+  "file": "benchmark/plots.py",
+  "function": "plot_refactoring",
+  "line": 301,
+  "cc": 13,
+  "nloc": 87,
+  "params": 1
+ },
+ {
+  "module": "benchmark.problem_stats",
+  "component": "benchmark",
+  "file": "benchmark/problem_stats.py",
+  "function": "get_dirs_from_leaderboard",
+  "line": 16,
+  "cc": 2,
+  "nloc": 4,
+  "params": 0
+ },
+ {
+  "module": "benchmark.problem_stats",
+  "component": "benchmark",
+  "file": "benchmark/problem_stats.py",
+  "function": "load_results",
+  "line": 23,
+  "cc": 7,
+  "nloc": 27,
+  "params": 1
+ },
+ {
+  "module": "benchmark.problem_stats",
+  "component": "benchmark",
+  "file": "benchmark/problem_stats.py",
+  "function": "analyze_exercise_solutions",
+  "line": 62,
+  "cc": 70,
+  "nloc": 205,
+  "params": 3
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "generic_visit",
+  "line": 17,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "verify_full_func_at_top_level",
+  "line": 23,
+  "cc": 7,
+  "nloc": 15,
+  "params": 3
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "verify_old_class_children",
+  "line": 43,
+  "cc": 5,
+  "nloc": 15,
+  "params": 3
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "verify_refactor",
+  "line": 62,
+  "cc": 1,
+  "nloc": 7,
+  "params": 5
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "__init__",
+  "line": 77,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "visit_FunctionDef",
+  "line": 82,
+  "cc": 12,
+  "nloc": 22,
+  "params": 2
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "visit_ClassDef",
+  "line": 107,
+  "cc": 2,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "find_python_files",
+  "line": 113,
+  "cc": 7,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "find_non_self_methods",
+  "line": 128,
+  "cc": 4,
+  "nloc": 14,
+  "params": 1
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "process",
+  "line": 145,
+  "cc": 4,
+  "nloc": 44,
+  "params": 1
+ },
+ {
+  "module": "benchmark.refactor_tools",
+  "component": "benchmark",
+  "file": "benchmark/refactor_tools.py",
+  "function": "main",
+  "line": 199,
+  "cc": 3,
+  "nloc": 5,
+  "params": 1
+ },
+ {
+  "module": "benchmark.rungrid",
+  "component": "benchmark",
+  "file": "benchmark/rungrid.py",
+  "function": "main",
+  "line": 9,
+  "cc": 5,
+  "nloc": 15,
+  "params": 0
+ },
+ {
+  "module": "benchmark.rungrid",
+  "component": "benchmark",
+  "file": "benchmark/rungrid.py",
+  "function": "run",
+  "line": 42,
+  "cc": 1,
+  "nloc": 14,
+  "params": 3
+ },
+ {
+  "module": "benchmark.swe_bench",
+  "component": "benchmark",
+  "file": "benchmark/swe_bench.py",
+  "function": "plot_swe_bench",
+  "line": 11,
+  "cc": 21,
+  "nloc": 98,
+  "params": 2
+ },
+ {
+  "module": "scripts.30k-image",
+  "component": "scripts",
+  "file": "scripts/30k-image.py",
+  "function": "embed_font",
+  "line": 26,
+  "cc": 2,
+  "nloc": 10,
+  "params": 0
+ },
+ {
+  "module": "scripts.30k-image",
+  "component": "scripts",
+  "file": "scripts/30k-image.py",
+  "function": "generate_confetti",
+  "line": 46,
+  "cc": 10,
+  "nloc": 62,
+  "params": 3
+ },
+ {
+  "module": "scripts.30k-image",
+  "component": "scripts",
+  "file": "scripts/30k-image.py",
+  "function": "generate_celebration_svg",
+  "line": 133,
+  "cc": 3,
+  "nloc": 62,
+  "params": 3
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "blame",
+  "line": 29,
+  "cc": 26,
+  "nloc": 34,
+  "params": 2
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "get_all_commit_hashes_between_tags",
+  "line": 71,
+  "cc": 3,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "run",
+  "line": 82,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "get_commit_authors",
+  "line": 88,
+  "cc": 4,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "process_all_tags_since",
+  "line": 107,
+  "cc": 3,
+  "nloc": 26,
+  "params": 1
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "get_latest_version_tag",
+  "line": 137,
+  "cc": 4,
+  "nloc": 6,
+  "params": 0
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "main",
+  "line": 145,
+  "cc": 14,
+  "nloc": 61,
+  "params": 0
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "get_counts_for_file",
+  "line": 225,
+  "cc": 7,
+  "nloc": 49,
+  "params": 4
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "get_all_tags_since",
+  "line": 279,
+  "cc": 6,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "scripts.blame",
+  "component": "scripts",
+  "file": "scripts/blame.py",
+  "function": "get_tag_date",
+  "line": 290,
+  "cc": 1,
+  "nloc": 3,
+  "params": 1
+ },
+ {
+  "module": "scripts.clean_metadata",
+  "component": "scripts",
+  "file": "scripts/clean_metadata.py",
+  "function": "find_block_lines",
+  "line": 11,
+  "cc": 24,
+  "nloc": 60,
+  "params": 2
+ },
+ {
+  "module": "scripts.clean_metadata",
+  "component": "scripts",
+  "file": "scripts/clean_metadata.py",
+  "function": "remove_block_surgically",
+  "line": 94,
+  "cc": 5,
+  "nloc": 20,
+  "params": 2
+ },
+ {
+  "module": "scripts.clean_metadata",
+  "component": "scripts",
+  "file": "scripts/clean_metadata.py",
+  "function": "main",
+  "line": 125,
+  "cc": 19,
+  "nloc": 92,
+  "params": 0
+ },
+ {
+  "module": "scripts.dl_icons",
+  "component": "scripts",
+  "file": "scripts/dl_icons.py",
+  "function": "download_icon",
+  "line": 28,
+  "cc": 2,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "scripts.dl_icons",
+  "component": "scripts",
+  "file": "scripts/dl_icons.py",
+  "function": "main",
+  "line": 47,
+  "cc": 3,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "ensure_cache_dir",
+  "line": 30,
+  "cc": 1,
+  "nloc": 2,
+  "params": 0
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "get_cache_path",
+  "line": 35,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "read_from_cache",
+  "line": 40,
+  "cc": 4,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "write_to_cache",
+  "line": 67,
+  "cc": 2,
+  "nloc": 15,
+  "params": 2
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "get_downloads_from_bigquery",
+  "line": 88,
+  "cc": 6,
+  "nloc": 44,
+  "params": 2
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "get_total_downloads",
+  "line": 153,
+  "cc": 4,
+  "nloc": 21,
+  "params": 4
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "get_github_stars",
+  "line": 188,
+  "cc": 2,
+  "nloc": 12,
+  "params": 1
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "get_latest_release_aider_percentage",
+  "line": 208,
+  "cc": 11,
+  "nloc": 34,
+  "params": 0
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "format_number",
+  "line": 258,
+  "cc": 5,
+  "nloc": 11,
+  "params": 1
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "generate_badges_md",
+  "line": 275,
+  "cc": 1,
+  "nloc": 14,
+  "params": 3
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "get_badges_md",
+  "line": 299,
+  "cc": 5,
+  "nloc": 21,
+  "params": 0
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "get_badges_html",
+  "line": 338,
+  "cc": 9,
+  "nloc": 49,
+  "params": 0
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "get_testimonials_js",
+  "line": 409,
+  "cc": 27,
+  "nloc": 77,
+  "params": 0
+ },
+ {
+  "module": "scripts.homepage",
+  "component": "scripts",
+  "file": "scripts/homepage.py",
+  "function": "main",
+  "line": 526,
+  "cc": 12,
+  "nloc": 68,
+  "params": 0
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "has_been_reopened",
+  "line": 14,
+  "cc": 3,
+  "nloc": 6,
+  "params": 1
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "get_issues",
+  "line": 72,
+  "cc": 3,
+  "nloc": 27,
+  "params": 1
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "group_issues_by_subject",
+  "line": 104,
+  "cc": 4,
+  "nloc": 8,
+  "params": 1
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "find_oldest_issue",
+  "line": 114,
+  "cc": 5,
+  "nloc": 10,
+  "params": 2
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "comment_and_close_duplicate",
+  "line": 128,
+  "cc": 3,
+  "nloc": 14,
+  "params": 2
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "find_unlabeled_with_paul_comments",
+  "line": 152,
+  "cc": 7,
+  "nloc": 15,
+  "params": 1
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "handle_unlabeled_issues",
+  "line": 174,
+  "cc": 9,
+  "nloc": 24,
+  "params": 2
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "handle_stale_issues",
+  "line": 204,
+  "cc": 11,
+  "nloc": 31,
+  "params": 2
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "handle_stale_closing",
+  "line": 249,
+  "cc": 18,
+  "nloc": 62,
+  "params": 2
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "handle_fixed_issues",
+  "line": 335,
+  "cc": 17,
+  "nloc": 44,
+  "params": 2
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "handle_duplicate_issues",
+  "line": 397,
+  "cc": 13,
+  "nloc": 31,
+  "params": 2
+ },
+ {
+  "module": "scripts.issues",
+  "component": "scripts",
+  "file": "scripts/issues.py",
+  "function": "main",
+  "line": 437,
+  "cc": 2,
+  "nloc": 15,
+  "params": 0
+ },
+ {
+  "module": "scripts.logo_svg",
+  "component": "scripts",
+  "file": "scripts/logo_svg.py",
+  "function": "subset_font",
+  "line": 16,
+  "cc": 2,
+  "nloc": 17,
+  "params": 2
+ },
+ {
+  "module": "scripts.logo_svg",
+  "component": "scripts",
+  "file": "scripts/logo_svg.py",
+  "function": "generate_svg_with_embedded_font",
+  "line": 57,
+  "cc": 2,
+  "nloc": 40,
+  "params": 4
+ },
+ {
+  "module": "scripts.logo_svg",
+  "component": "scripts",
+  "file": "scripts/logo_svg.py",
+  "function": "main",
+  "line": 122,
+  "cc": 8,
+  "nloc": 39,
+  "params": 0
+ },
+ {
+  "module": "scripts.my_models",
+  "component": "scripts",
+  "file": "scripts/my_models.py",
+  "function": "collect_model_stats",
+  "line": 8,
+  "cc": 6,
+  "nloc": 19,
+  "params": 1
+ },
+ {
+  "module": "scripts.my_models",
+  "component": "scripts",
+  "file": "scripts/my_models.py",
+  "function": "format_text_table",
+  "line": 33,
+  "cc": 3,
+  "nloc": 13,
+  "params": 1
+ },
+ {
+  "module": "scripts.my_models",
+  "component": "scripts",
+  "file": "scripts/my_models.py",
+  "function": "format_html_table",
+  "line": 53,
+  "cc": 5,
+  "nloc": 34,
+  "params": 1
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "extract_recording_id",
+  "line": 28,
+  "cc": 1,
+  "nloc": 2,
+  "params": 1
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "extract_commentary",
+  "line": 33,
+  "cc": 5,
+  "nloc": 19,
+  "params": 1
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "check_ffmpeg",
+  "line": 61,
+  "cc": 2,
+  "nloc": 6,
+  "params": 0
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "compress_audio",
+  "line": 70,
+  "cc": 3,
+  "nloc": 24,
+  "params": 3
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "generate_audio_openai",
+  "line": 98,
+  "cc": 6,
+  "nloc": 37,
+  "params": 4
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "load_metadata",
+  "line": 151,
+  "cc": 3,
+  "nloc": 9,
+  "params": 1
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "save_metadata",
+  "line": 165,
+  "cc": 1,
+  "nloc": 4,
+  "params": 2
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "get_timestamp_key",
+  "line": 173,
+  "cc": 1,
+  "nloc": 4,
+  "params": 1
+ },
+ {
+  "module": "scripts.recording_audio",
+  "component": "scripts",
+  "file": "scripts/recording_audio.py",
+  "function": "main",
+  "line": 180,
+  "cc": 28,
+  "nloc": 114,
+  "params": 0
+ },
+ {
+  "module": "scripts.redact-cast",
+  "component": "scripts",
+  "file": "scripts/redact-cast.py",
+  "function": "main",
+  "line": 11,
+  "cc": 11,
+  "nloc": 32,
+  "params": 0
+ },
+ {
+  "module": "scripts.tsl_pack_langs",
+  "component": "scripts",
+  "file": "scripts/tsl_pack_langs.py",
+  "function": "get_default_branch",
+  "line": 11,
+  "cc": 2,
+  "nloc": 8,
+  "params": 2
+ },
+ {
+  "module": "scripts.tsl_pack_langs",
+  "component": "scripts",
+  "file": "scripts/tsl_pack_langs.py",
+  "function": "try_download_tags",
+  "line": 22,
+  "cc": 3,
+  "nloc": 14,
+  "params": 5
+ },
+ {
+  "module": "scripts.tsl_pack_langs",
+  "component": "scripts",
+  "file": "scripts/tsl_pack_langs.py",
+  "function": "main",
+  "line": 42,
+  "cc": 15,
+  "nloc": 57,
+  "params": 0
+ },
+ {
+  "module": "scripts.update-history",
+  "component": "scripts",
+  "file": "scripts/update-history.py",
+  "function": "get_latest_version_from_history",
+  "line": 12,
+  "cc": 2,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "scripts.update-history",
+  "component": "scripts",
+  "file": "scripts/update-history.py",
+  "function": "run_git_log",
+  "line": 23,
+  "cc": 1,
+  "nloc": 15,
+  "params": 0
+ },
+ {
+  "module": "scripts.update-history",
+  "component": "scripts",
+  "file": "scripts/update-history.py",
+  "function": "run_git_diff",
+  "line": 40,
+  "cc": 1,
+  "nloc": 14,
+  "params": 0
+ },
+ {
+  "module": "scripts.update-history",
+  "component": "scripts",
+  "file": "scripts/update-history.py",
+  "function": "main",
+  "line": 56,
+  "cc": 5,
+  "nloc": 66,
+  "params": 0
+ },
+ {
+  "module": "scripts.versionbump",
+  "component": "scripts",
+  "file": "scripts/versionbump.py",
+  "function": "check_branch",
+  "line": 14,
+  "cc": 2,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "scripts.versionbump",
+  "component": "scripts",
+  "file": "scripts/versionbump.py",
+  "function": "check_working_directory_clean",
+  "line": 24,
+  "cc": 2,
+  "nloc": 5,
+  "params": 0
+ },
+ {
+  "module": "scripts.versionbump",
+  "component": "scripts",
+  "file": "scripts/versionbump.py",
+  "function": "check_main_branch_up_to_date",
+  "line": 32,
+  "cc": 4,
+  "nloc": 32,
+  "params": 0
+ },
+ {
+  "module": "scripts.versionbump",
+  "component": "scripts",
+  "file": "scripts/versionbump.py",
+  "function": "check_ok_to_push",
+  "line": 67,
+  "cc": 2,
+  "nloc": 7,
+  "params": 0
+ },
+ {
+  "module": "scripts.versionbump",
+  "component": "scripts",
+  "file": "scripts/versionbump.py",
+  "function": "main",
+  "line": 78,
+  "cc": 12,
+  "nloc": 77,
+  "params": 0
+ },
+ {
+  "module": "scripts.yank-old-versions",
+  "component": "scripts",
+  "file": "scripts/yank-old-versions.py",
+  "function": "get_versions_supporting_python38_or_lower",
+  "line": 6,
+  "cc": 7,
+  "nloc": 26,
+  "params": 1
+ },
+ {
+  "module": "scripts.yank-old-versions",
+  "component": "scripts",
+  "file": "scripts/yank-old-versions.py",
+  "function": "main",
+  "line": 39,
+  "cc": 2,
+  "nloc": 8,
+  "params": 0
+ }
+]

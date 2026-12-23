@@ -83,7 +83,7 @@ def _split_dominant(mapping: dict[str, str], prod_modules: dict[str, int], is_pk
     for m, c in mapping.items():
         loc_by[c] += prod_modules[m]
     split = []
-    for comp, n in sorted(loc_by.items(), key=lambda kv: -kv[1]):
+    for comp, n in sorted(loc_by.items(), key=lambda kv: (-kv[1], kv[0])):
         if n / total <= share or comp.endswith((ROOT_SUFFIX, OTHER_SUFFIX)) or comp == SCRIPTS:
             continue
         depth = comp.count(".") + 1
@@ -109,16 +109,16 @@ def _split_dominant(mapping: dict[str, str], prod_modules: dict[str, int], is_pk
 
 def component_graph(mapping: dict[str, str], adj: dict[str, set[str]]) -> dict[str, Counter]:
     cg: dict[str, Counter] = defaultdict(Counter)
-    for src, dsts in adj.items():
+    for src, dsts in sorted(adj.items()):    # sorted: set order would leak into the report
         cs = mapping.get(src)
         if cs is None:
             continue
         cg.setdefault(cs, Counter())
-        for d in dsts:
+        for d in sorted(dsts):
             cd = mapping.get(d)
             if cd is not None and cd != cs:
                 cg[cs][cd] += 1
-    for c in set(mapping.values()):
+    for c in sorted(set(mapping.values())):
         cg.setdefault(c, Counter())
     return cg
 

@@ -1,0 +1,4684 @@
+{
+  "schema_version": "0.2.0",
+  "tool": {
+    "name": "repo-forensics",
+    "version": "0.2.0",
+    "tier": 1,
+    "requested_tier": 1,
+    "notes": []
+  },
+  "provenance": {
+    "url": "https://github.com/deepset-ai/haystack",
+    "commit_sha": "239098158f1d427bb817b5cf3aad318733cc54e2",
+    "requested_ref": "239098158f1d427bb817b5cf3aad318733cc54e2",
+    "default_branch": null,
+    "dirty": false,
+    "analyzed_at": "2026-12-23T11:28:37+00:00",
+    "license": "Apache-2.0",
+    "license_file": "LICENSE",
+    "pinned": true,
+    "clone_path": "/tmp/wn/deepset-ai__haystack/repo"
+  },
+  "fingerprint": {
+    "languages": {
+      "Markdown": {
+        "kind": "docs",
+        "files": 3335,
+        "code_lines": 1234511,
+        "comment_lines": 0,
+        "blank_lines": 525080,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "docs": 1234294,
+          "auxiliary": 3,
+          "test": 214
+        }
+      },
+      "Python": {
+        "kind": "programming",
+        "files": 603,
+        "code_lines": 132978,
+        "comment_lines": 7366,
+        "blank_lines": 26284,
+        "source_code_lines": 47517,
+        "source_share": 0.9325,
+        "code_lines_by_class": {
+          "source": 47517,
+          "test": 85461
+        }
+      },
+      "JavaScript": {
+        "kind": "programming",
+        "files": 18,
+        "code_lines": 2674,
+        "comment_lines": 138,
+        "blank_lines": 225,
+        "source_code_lines": 2674,
+        "source_share": 0.0525,
+        "code_lines_by_class": {
+          "source": 2674
+        }
+      },
+      "HTML": {
+        "kind": "markup",
+        "files": 2,
+        "code_lines": 1578,
+        "comment_lines": 0,
+        "blank_lines": 473,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "test": 1578
+        }
+      },
+      "CSS": {
+        "kind": "markup",
+        "files": 6,
+        "code_lines": 1543,
+        "comment_lines": 0,
+        "blank_lines": 295,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "other": 1543
+        }
+      },
+      "TypeScript": {
+        "kind": "programming",
+        "files": 10,
+        "code_lines": 449,
+        "comment_lines": 49,
+        "blank_lines": 70,
+        "source_code_lines": 449,
+        "source_share": 0.0088,
+        "code_lines_by_class": {
+          "source": 449
+        }
+      },
+      "Shell": {
+        "kind": "programming",
+        "files": 6,
+        "code_lines": 310,
+        "comment_lines": 94,
+        "blank_lines": 83,
+        "source_code_lines": 310,
+        "source_share": 0.0061,
+        "code_lines_by_class": {
+          "source": 310
+        }
+      },
+      "Dockerfile": {
+        "kind": "programming",
+        "files": 1,
+        "code_lines": 4,
+        "comment_lines": 7,
+        "blank_lines": 2,
+        "source_code_lines": 4,
+        "source_share": 0.0001,
+        "code_lines_by_class": {
+          "source": 4
+        }
+      },
+      "YAML": {
+        "kind": "data",
+        "files": 1725,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0,
+          "test": 0
+        }
+      },
+      "JSON": {
+        "kind": "data",
+        "files": 57,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0,
+          "test": 0
+        }
+      },
+      "TOML": {
+        "kind": "data",
+        "files": 3,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0,
+        "source_code_lines": 0,
+        "source_share": null,
+        "code_lines_by_class": {
+          "config": 0
+        }
+      }
+    },
+    "analysis_coverage": {
+      "Python": "deep",
+      "JavaScript": "fingerprint-only",
+      "TypeScript": "fingerprint-only",
+      "Shell": "fingerprint-only",
+      "Dockerfile": "fingerprint-only"
+    },
+    "file_classes": {
+      "source": 327,
+      "config": 1775,
+      "other": 8180,
+      "docs": 3837,
+      "test": 362,
+      "auxiliary": 7
+    },
+    "files_total": 14488,
+    "manifests": [
+      {
+        "path": ".clusterfuzzlite/Dockerfile",
+        "ecosystem": "container",
+        "build_system": "docker"
+      },
+      {
+        "path": "docs-website/api/tsconfig.json",
+        "ecosystem": "typescript",
+        "build_system": "tsc"
+      },
+      {
+        "path": "docs-website/package.json",
+        "ecosystem": "javascript",
+        "build_system": "npm"
+      },
+      {
+        "path": "pyproject.toml",
+        "ecosystem": "python",
+        "build_system": "pyproject",
+        "build_backend": "hatchling.build"
+      }
+    ],
+    "build_systems": [
+      "docker",
+      "hatchling",
+      "npm",
+      "pyproject",
+      "tsc"
+    ],
+    "package_roots": [
+      {
+        "dir": ".",
+        "manifests": [
+          "pyproject.toml"
+        ]
+      },
+      {
+        "dir": "docs-website",
+        "manifests": [
+          "package.json"
+        ]
+      }
+    ],
+    "multi_package": true,
+    "ci": [
+      ".github/workflows/auto_approve_api_ref_sync.yml",
+      ".github/workflows/branch_off.yml",
+      ".github/workflows/cflite_pr.yml",
+      ".github/workflows/check_api_ref.yml",
+      ".github/workflows/cla_draft_gate.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/coverage_comment.yml",
+      ".github/workflows/docker_release.yml",
+      ".github/workflows/docs-website-test-docs-snippets.yml",
+      ".github/workflows/docs_search_sync.yml",
+      ".github/workflows/docstring_labeler.yml",
+      ".github/workflows/docstring_labeler_apply.yml",
+      ".github/workflows/docusaurus_sync.yml",
+      ".github/workflows/duplicate_pr_guard.yml",
+      ".github/workflows/e2e.yml",
+      ".github/workflows/first_pr_limit.yml",
+      ".github/workflows/github_release.yml",
+      ".github/workflows/handled_internally_footer.yml",
+      ".github/workflows/handled_internally_pr_guard.yml",
+      ".github/workflows/labeler.yml",
+      ".github/workflows/license_compliance.yml",
+      ".github/workflows/linked_issue_review.yml",
+      ".github/workflows/priority_label_sync.yml",
+      ".github/workflows/project.yml",
+      ".github/workflows/promote_unstable_docs.yml",
+      ".github/workflows/push_release_notes_to_website.yml",
+      ".github/workflows/pypi_release.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/release_notes.yml",
+      ".github/workflows/release_notes_skipper.yml",
+      ".github/workflows/scorecard.yml",
+      ".github/workflows/slow.yml",
+      ".github/workflows/stale.yml",
+      ".github/workflows/tests.yml",
+      ".github/workflows/update-platform-components.yml",
+      ".github/workflows/workflows_linting.yml"
+    ]
+  },
+  "entrypoints": [
+    {
+      "name": null,
+      "type": "script",
+      "module": ".github.utils.check_imports",
+      "spec": null,
+      "path": ".github/utils/check_imports.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0081"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": ".github.utils.create_unstable_docs_docusaurus",
+      "spec": null,
+      "path": ".github/utils/create_unstable_docs_docusaurus.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0082"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": ".github.utils.create_unstable_docs_docusaurus",
+      "spec": null,
+      "path": ".github/utils/create_unstable_docs_docusaurus.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0083"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": ".github.utils.docs_search_sync",
+      "spec": null,
+      "path": ".github/utils/docs_search_sync.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0084"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": ".github.utils.docstrings_checksum",
+      "spec": null,
+      "path": ".github/utils/docstrings_checksum.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0085"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": ".github.utils.docstrings_checksum",
+      "spec": null,
+      "path": ".github/utils/docstrings_checksum.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0086"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": ".github.utils.promote_unstable_docs_docusaurus",
+      "spec": null,
+      "path": ".github/utils/promote_unstable_docs_docusaurus.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0087"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": ".github.utils.promote_unstable_docs_docusaurus",
+      "spec": null,
+      "path": ".github/utils/promote_unstable_docs_docusaurus.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0088"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": ".github.utils.pyproject_to_requirements",
+      "spec": null,
+      "path": ".github/utils/pyproject_to_requirements.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0089"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": ".github.utils.pyproject_to_requirements",
+      "spec": null,
+      "path": ".github/utils/pyproject_to_requirements.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0090"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": "scripts.generate_platform_components_table",
+      "spec": null,
+      "path": "scripts/generate_platform_components_table.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0091"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": "scripts.generate_platform_components_table",
+      "spec": null,
+      "path": "scripts/generate_platform_components_table.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0092"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": "scripts.release_note_backticks",
+      "spec": null,
+      "path": "scripts/release_note_backticks.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0093"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": "scripts.release_note_backticks",
+      "spec": null,
+      "path": "scripts/release_note_backticks.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0094"
+    },
+    {
+      "name": null,
+      "type": "script",
+      "module": "skills.langchain-to-haystack.scripts.check_spec",
+      "spec": null,
+      "path": "skills/langchain-to-haystack/scripts/check_spec.py",
+      "detection": "if __name__ == '__main__' guard",
+      "status": "CONFIRMED",
+      "evidence_id": "EV-0095"
+    },
+    {
+      "name": null,
+      "type": "cli",
+      "module": "skills.langchain-to-haystack.scripts.check_spec",
+      "spec": null,
+      "path": "skills/langchain-to-haystack/scripts/check_spec.py",
+      "detection": "call `argparse.ArgumentParser`",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0096"
+    },
+    {
+      "name": null,
+      "type": "library-api",
+      "module": "haystack",
+      "spec": null,
+      "path": "haystack/__init__.py",
+      "detection": "importable top-level package declared by a package manifest",
+      "status": "SUPPORTED",
+      "evidence_id": "EV-0097"
+    }
+  ],
+  "repo_shape": {
+    "hypothesis": [
+      "CLI application",
+      "library (importable package)"
+    ],
+    "status": "INFERRED",
+    "evidence_id": "EV-0147"
+  },
+  "dependencies": {
+    "declared": [
+      {
+        "name": "tqdm",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "tqdm"
+      },
+      {
+        "name": "tenacity",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "tenacity!=8.4.0"
+      },
+      {
+        "name": "lazy-imports",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "lazy-imports"
+      },
+      {
+        "name": "openai",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "openai>=3.26.0"
+      },
+      {
+        "name": "pydantic",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pydantic>=2.12.0"
+      },
+      {
+        "name": "pydantic",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pydantic>=2.14.0; python_version >= '3.15'"
+      },
+      {
+        "name": "jinja2",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "Jinja2"
+      },
+      {
+        "name": "markupsafe",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "MarkupSafe"
+      },
+      {
+        "name": "pydantic-core",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pydantic-core"
+      },
+      {
+        "name": "posthog",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "posthog!=3.12.0"
+      },
+      {
+        "name": "pyyaml",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "pyyaml"
+      },
+      {
+        "name": "more-itertools",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "more-itertools"
+      },
+      {
+        "name": "networkx",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "networkx"
+      },
+      {
+        "name": "httpx",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "httpx"
+      },
+      {
+        "name": "anyio",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "anyio>=4.14.2"
+      },
+      {
+        "name": "certifi",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "certifi>=2026.10.19"
+      },
+      {
+        "name": "numpy",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "numpy"
+      },
+      {
+        "name": "python-dateutil",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "python-dateutil"
+      },
+      {
+        "name": "jsonschema",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "jsonschema"
+      },
+      {
+        "name": "docstring-parser",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "docstring-parser"
+      },
+      {
+        "name": "filetype",
+        "scope": "runtime",
+        "manifest": "pyproject.toml",
+        "raw": "filetype"
+      },
+      {
+        "name": "hatchling",
+        "scope": "build",
+        "manifest": "pyproject.toml",
+        "raw": "hatchling>=1.8.0"
+      }
+    ],
+    "declared_counts": {
+      "runtime": 20,
+      "build": 1
+    },
+    "third_party_imported": [
+      {
+        "import_name": "IPython",
+        "distribution_guess": "ipython",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "PIL",
+        "distribution_guess": "pillow",
+        "declared_as": [],
+        "modules_importing": 5,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "_pytest",
+        "distribution_guess": "-pytest",
+        "declared_as": [],
+        "modules_importing": 3,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 5
+        }
+      },
+      {
+        "import_name": "a_module",
+        "distribution_guess": "a-module",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 1
+        }
+      },
+      {
+        "import_name": "arrow",
+        "distribution_guess": "arrow",
+        "declared_as": [],
+        "modules_importing": 4,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "azure",
+        "distribution_guess": "azure-identity",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "dateutil",
+        "distribution_guess": "python-dateutil",
+        "declared_as": [
+          "python-dateutil"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "deepset_cloud_sdk",
+        "distribution_guess": "deepset-cloud-sdk",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "docstring_parser",
+        "distribution_guess": "docstring-parser",
+        "declared_as": [
+          "docstring-parser"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "docx",
+        "distribution_guess": "python-docx",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 6,
+          "test": 4
+        }
+      },
+      {
+        "import_name": "filetype",
+        "distribution_guess": "filetype",
+        "declared_as": [
+          "filetype"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "httpx",
+        "distribution_guess": "httpx",
+        "declared_as": [
+          "httpx"
+        ],
+        "modules_importing": 12,
+        "production_modules_importing": 5,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5,
+          "test": 7
+        }
+      },
+      {
+        "import_name": "jinja2",
+        "distribution_guess": "jinja2",
+        "declared_as": [
+          "jinja2"
+        ],
+        "modules_importing": 13,
+        "production_modules_importing": 7,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 14,
+          "test": 6
+        }
+      },
+      {
+        "import_name": "jq",
+        "distribution_guess": "jq",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "jsonschema",
+        "distribution_guess": "jsonschema",
+        "declared_as": [
+          "jsonschema"
+        ],
+        "modules_importing": 4,
+        "production_modules_importing": 4,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 6
+        }
+      },
+      {
+        "import_name": "lazy_imports",
+        "distribution_guess": "lazy-imports",
+        "declared_as": [
+          "lazy-imports"
+        ],
+        "modules_importing": 41,
+        "production_modules_importing": 41,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 41
+        }
+      },
+      {
+        "import_name": "lxml",
+        "distribution_guess": "lxml",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "markdown_it",
+        "distribution_guess": "markdown-it",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "markupsafe",
+        "distribution_guess": "markupsafe",
+        "declared_as": [
+          "markupsafe"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "mdit_plain",
+        "distribution_guess": "mdit-plain",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "more_itertools",
+        "distribution_guess": "more-itertools",
+        "declared_as": [
+          "more-itertools"
+        ],
+        "modules_importing": 2,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "networkx",
+        "distribution_guess": "networkx",
+        "declared_as": [
+          "networkx"
+        ],
+        "modules_importing": 4,
+        "production_modules_importing": 4,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 4
+        }
+      },
+      {
+        "import_name": "nltk",
+        "distribution_guess": "nltk",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "numpy",
+        "distribution_guess": "numpy",
+        "declared_as": [
+          "numpy"
+        ],
+        "modules_importing": 12,
+        "production_modules_importing": 8,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 9,
+          "test": 4
+        }
+      },
+      {
+        "import_name": "openai",
+        "distribution_guess": "openai",
+        "declared_as": [
+          "openai"
+        ],
+        "modules_importing": 29,
+        "production_modules_importing": 14,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 32,
+          "test": 37
+        }
+      },
+      {
+        "import_name": "openpyxl",
+        "distribution_guess": "openpyxl",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "oxmsg",
+        "distribution_guess": "oxmsg",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "pandas",
+        "distribution_guess": "pandas",
+        "declared_as": [],
+        "modules_importing": 7,
+        "production_modules_importing": 4,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 4,
+          "test": 3
+        }
+      },
+      {
+        "import_name": "pdfminer",
+        "distribution_guess": "pdfminer",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "posthog",
+        "distribution_guess": "posthog",
+        "declared_as": [
+          "posthog"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "pptx",
+        "distribution_guess": "python-pptx",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 9,
+          "test": 3
+        }
+      },
+      {
+        "import_name": "pydantic",
+        "distribution_guess": "pydantic",
+        "declared_as": [
+          "pydantic"
+        ],
+        "modules_importing": 16,
+        "production_modules_importing": 9,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 9,
+          "test": 7
+        }
+      },
+      {
+        "import_name": "pydantic_core",
+        "distribution_guess": "pydantic-core",
+        "declared_as": [
+          "pydantic-core"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "pypdf",
+        "distribution_guess": "pypdf",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "pypdfium2",
+        "distribution_guess": "pypdfium2",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "pytest",
+        "distribution_guess": "pytest",
+        "declared_as": [],
+        "modules_importing": 160,
+        "production_modules_importing": 0,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "test": 164
+        }
+      },
+      {
+        "import_name": "requests",
+        "distribution_guess": "requests",
+        "declared_as": [
+          "httpx"
+        ],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "rich",
+        "distribution_guess": "rich",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 4,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "sentence_transformers",
+        "distribution_guess": "sentence-transformers",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "structlog",
+        "distribution_guess": "structlog",
+        "declared_as": [],
+        "modules_importing": 2,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 6,
+          "test": 4
+        }
+      },
+      {
+        "import_name": "tabulate",
+        "distribution_guess": "tabulate",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "tenacity",
+        "distribution_guess": "tenacity",
+        "declared_as": [
+          "tenacity"
+        ],
+        "modules_importing": 3,
+        "production_modules_importing": 2,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "tiktoken",
+        "distribution_guess": "tiktoken",
+        "declared_as": [],
+        "modules_importing": 4,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 3,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "toml",
+        "distribution_guess": "toml",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "torch",
+        "distribution_guess": "torch",
+        "declared_as": [],
+        "modules_importing": 6,
+        "production_modules_importing": 4,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 4,
+          "test": 2
+        }
+      },
+      {
+        "import_name": "tqdm",
+        "distribution_guess": "tqdm",
+        "declared_as": [
+          "tqdm"
+        ],
+        "modules_importing": 4,
+        "production_modules_importing": 3,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 4,
+          "test": 1
+        }
+      },
+      {
+        "import_name": "trafilatura",
+        "distribution_guess": "trafilatura",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 2
+        }
+      },
+      {
+        "import_name": "transformers",
+        "distribution_guess": "transformers",
+        "declared_as": [],
+        "modules_importing": 1,
+        "production_modules_importing": 1,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 1
+        }
+      },
+      {
+        "import_name": "yaml",
+        "distribution_guess": "pyyaml",
+        "declared_as": [
+          "pyyaml"
+        ],
+        "modules_importing": 5,
+        "production_modules_importing": 5,
+        "type_checking_only": false,
+        "sites_by_class": {
+          "source": 5
+        }
+      }
+    ],
+    "stdlib_imported": {
+      "typing": 315,
+      "collections": 87,
+      "unittest": 83,
+      "pathlib": 72,
+      "os": 67,
+      "dataclasses": 62,
+      "sys": 59,
+      "logging": 53,
+      "json": 49,
+      "re": 41,
+      "asyncio": 35,
+      "copy": 25,
+      "io": 23,
+      "inspect": 21,
+      "math": 19,
+      "datetime": 19,
+      "enum": 18,
+      "base64": 15,
+      "contextlib": 14,
+      "functools": 14,
+      "concurrent": 13,
+      "types": 13,
+      "threading": 13,
+      "__future__": 9,
+      "mimetypes": 9,
+      "itertools": 9,
+      "argparse": 8,
+      "ast": 7,
+      "csv": 7,
+      "random": 7,
+      "time": 6,
+      "uuid": 6,
+      "importlib": 5,
+      "contextvars": 5,
+      "warnings": 5,
+      "builtins": 5,
+      "subprocess": 4,
+      "tempfile": 3,
+      "hashlib": 3,
+      "unicodedata": 3,
+      "shutil": 2,
+      "textwrap": 2,
+      "string": 2,
+      "fnmatch": 2,
+      "bisect": 2,
+      "urllib": 2,
+      "abc": 2,
+      "traceback": 1,
+      "statistics": 1,
+      "colorsys": 1,
+      "html": 1,
+      "zlib": 1,
+      "heapq": 1,
+      "reprlib": 1,
+      "platform": 1,
+      "secrets": 1,
+      "decimal": 1,
+      "glob": 1,
+      "gc": 1,
+      "operator": 1,
+      "errno": 1
+    },
+    "imported_not_declared": [
+      "IPython",
+      "PIL",
+      "arrow",
+      "azure",
+      "deepset_cloud_sdk",
+      "docx",
+      "jq",
+      "lxml",
+      "markdown_it",
+      "mdit_plain",
+      "nltk",
+      "openpyxl",
+      "oxmsg",
+      "pandas",
+      "pdfminer",
+      "pptx",
+      "pypdf",
+      "pypdfium2",
+      "rich",
+      "sentence_transformers",
+      "structlog",
+      "tabulate",
+      "tiktoken",
+      "toml",
+      "torch",
+      "trafilatura",
+      "transformers"
+    ],
+    "declared_not_imported": [
+      "anyio",
+      "certifi"
+    ]
+  },
+  "module_graph": {
+    "production_modules": 292,
+    "test_modules": 311,
+    "edges": 858,
+    "fan_in": {
+      "n": 292,
+      "median": 0.0,
+      "p90": 7.0,
+      "p95": 13.9,
+      "max": 101
+    },
+    "fan_out": {
+      "n": 292,
+      "median": 2.0,
+      "p90": 7.0,
+      "p95": 9.45,
+      "max": 17
+    },
+    "module_code_lines": {
+      "n": 292,
+      "median": 115.0,
+      "p90": 363.8,
+      "p95": 448.6,
+      "max": 1637
+    },
+    "cycles": [
+      [
+        "haystack.components.agents.state.state",
+        "haystack.core.pipeline.utils",
+        "haystack.hooks.from_function",
+        "haystack.tools.tool",
+        "haystack.tools.toolset",
+        "haystack.utils.base_serialization",
+        "haystack.utils.callable_serialization"
+      ]
+    ],
+    "import_time_cycles": [],
+    "hubs": [
+      {
+        "module": "haystack.logging",
+        "fan_in": 101
+      },
+      {
+        "module": "haystack.dataclasses",
+        "fan_in": 76
+      },
+      {
+        "module": "haystack.core.serialization",
+        "fan_in": 58
+      },
+      {
+        "module": "haystack.utils",
+        "fan_in": 41
+      },
+      {
+        "module": "haystack",
+        "fan_in": 35
+      },
+      {
+        "module": "haystack.lazy_imports",
+        "fan_in": 28
+      },
+      {
+        "module": "haystack.utils.async_utils",
+        "fan_in": 23
+      },
+      {
+        "module": "haystack.utils.misc",
+        "fan_in": 21
+      },
+      {
+        "module": "haystack.components.agents.state.state",
+        "fan_in": 17
+      },
+      {
+        "module": "haystack.core.errors",
+        "fan_in": 17
+      }
+    ],
+    "top_fan_out": [
+      {
+        "module": "haystack.components.agents.agent",
+        "fan_out": 17
+      },
+      {
+        "module": "haystack.core.pipeline.pipeline",
+        "fan_out": 15
+      },
+      {
+        "module": "haystack.core.pipeline.base",
+        "fan_out": 13
+      },
+      {
+        "module": "haystack.components.agents.tool_calling",
+        "fan_out": 12
+      },
+      {
+        "module": "haystack.components.evaluators.llm_evaluator",
+        "fan_out": 12
+      },
+      {
+        "module": "haystack.hooks.compaction.hooks",
+        "fan_out": 12
+      },
+      {
+        "module": "haystack.hooks.compaction.summarization",
+        "fan_out": 12
+      },
+      {
+        "module": "haystack.components.extractors.image.llm_document_content_extractor",
+        "fan_out": 11
+      },
+      {
+        "module": "haystack.components.extractors.llm_metadata_extractor",
+        "fan_out": 11
+      },
+      {
+        "module": "haystack.components.query.query_expander",
+        "fan_out": 11
+      }
+    ],
+    "orphans": [
+      "haystack.components.builders.answer_builder",
+      "haystack.components.caching.cache_checker",
+      "haystack.components.classifiers.openai_decisions_document_classifier",
+      "haystack.components.converters.csv",
+      "haystack.components.converters.docx",
+      "haystack.components.converters.file_to_file_content",
+      "haystack.components.converters.html",
+      "haystack.components.converters.image.file_to_document",
+      "haystack.components.converters.image.file_to_image",
+      "haystack.components.converters.image.pdf_to_image",
+      "haystack.components.converters.json",
+      "haystack.components.converters.markdown",
+      "haystack.components.converters.msg",
+      "haystack.components.converters.multi_file_converter",
+      "haystack.components.converters.output_adapter",
+      "haystack.components.converters.pdfminer",
+      "haystack.components.converters.pptx",
+      "haystack.components.converters.pypdf",
+      "haystack.components.converters.txt",
+      "haystack.components.converters.xlsx",
+      "haystack.components.embedders.azure_document_embedder",
+      "haystack.components.embedders.azure_text_embedder",
+      "haystack.components.embedders.mock_document_embedder",
+      "haystack.components.embedders.mock_text_embedder",
+      "haystack.components.embedders.openai_document_embedder",
+      "haystack.components.embedders.openai_text_embedder",
+      "haystack.components.evaluators.answer_exact_match",
+      "haystack.components.evaluators.answer_f1",
+      "haystack.components.evaluators.context_relevance",
+      "haystack.components.evaluators.document_map",
+      "haystack.components.evaluators.document_mrr",
+      "haystack.components.evaluators.document_ndcg",
+      "haystack.components.evaluators.document_recall",
+      "haystack.components.evaluators.faithfulness",
+      "haystack.components.evaluators.sas_evaluator",
+      "haystack.components.extractors.image.llm_document_content_extractor",
+      "haystack.components.extractors.llm_metadata_extractor",
+      "haystack.components.extractors.regex_text_extractor",
+      "haystack.components.generators.chat.azure",
+      "haystack.components.generators.chat.azure_responses",
+      "haystack.components.generators.chat.fallback",
+      "haystack.components.generators.chat.llm",
+      "haystack.components.generators.chat.mock",
+      "haystack.components.generators.openai_image_generator",
+      "haystack.components.joiners.answer_joiner",
+      "haystack.components.joiners.branch",
+      "haystack.components.joiners.document_joiner",
+      "haystack.components.joiners.list_joiner",
+      "haystack.components.joiners.string_joiner",
+      "haystack.components.preprocessors.csv_document_cleaner",
+      "haystack.components.preprocessors.csv_document_splitter",
+      "haystack.components.preprocessors.document_preprocessor",
+      "haystack.components.preprocessors.embedding_based_document_splitter",
+      "haystack.components.preprocessors.hierarchical_document_splitter",
+      "haystack.components.preprocessors.markdown_header_splitter",
+      "haystack.components.preprocessors.python_code_splitter",
+      "haystack.components.preprocessors.recursive_splitter",
+      "haystack.components.preprocessors.text_cleaner",
+      "haystack.components.query.query_expander",
+      "haystack.components.rankers.llm_ranker",
+      "haystack.components.rankers.lost_in_the_middle",
+      "haystack.components.rankers.max_sim",
+      "haystack.components.rankers.meta_field",
+      "haystack.components.rankers.meta_field_grouping_ranker",
+      "haystack.components.retrievers.auto_merging_retriever",
+      "haystack.components.retrievers.filter_retriever",
+      "haystack.components.retrievers.in_memory.bm25_retriever",
+      "haystack.components.retrievers.in_memory.embedding_retriever",
+      "haystack.components.retrievers.multi_query_embedding_retriever",
+      "haystack.components.retrievers.multi_query_text_retriever",
+      "haystack.components.retrievers.multi_retriever",
+      "haystack.components.retrievers.sentence_window_retriever",
+      "haystack.components.retrievers.text_embedding_retriever",
+      "haystack.components.routers.conditional_router",
+      "haystack.components.routers.document_length_router",
+      "haystack.components.routers.document_type_router",
+      "haystack.components.routers.file_type_router",
+      "haystack.components.routers.llm_messages_router",
+      "haystack.components.routers.metadata_router",
+      "haystack.components.routers.openai_decisions_image_router",
+      "haystack.components.routers.openai_decisions_text_router",
+      "haystack.components.samplers.top_p",
+      "haystack.components.validators.json_schema",
+      "haystack.components.writers.document_writer",
+      "haystack.dataclasses.document",
+      "haystack.document_stores.in_memory.document_store",
+      "haystack.evaluation.eval_run_result",
+      "haystack.hooks.backup_answer.hooks",
+      "haystack.hooks.budget.hooks",
+      "haystack.hooks.compaction.hooks",
+      "haystack.hooks.compaction.sliding_window",
+      "haystack.hooks.compaction.summarization",
+      "haystack.hooks.compaction.tool_result_offloading",
+      "haystack.hooks.compaction.tool_result_pruning",
+      "haystack.hooks.human_in_the_loop.hooks",
+      "haystack.hooks.human_in_the_loop.policies",
+      "haystack.hooks.human_in_the_loop.user_interfaces",
+      "haystack.hooks.prompt_injection.hooks",
+      "haystack.hooks.structured_output.hooks",
+      "haystack.hooks.tool_result_offloading.hooks",
+      "haystack.hooks.tool_result_offloading.policies",
+      "haystack.hooks.tool_result_offloading.stores",
+      "haystack.marshal.protocol",
+      "haystack.marshal.yaml",
+      "haystack.skill_stores.file_system.skill_store",
+      "haystack.token_counters.approximate_counter",
+      "haystack.token_counters.openai_counter",
+      "haystack.token_counters.tiktoken_counter",
+      "haystack.tools.agent_tool",
+      "haystack.tools.pipeline_tool",
+      "haystack.tools.searchable_toolset",
+      "haystack.tools.tool_types",
+      "haystack.tracing.logging_tracer",
+      "haystack.utils.azure",
+      "haystack.utils.hf",
+      "haystack.utils.requests_utils",
+      "haystack.utils.url_validation"
+    ],
+    "reachable_from_entrypoints": 61
+  },
+  "components": {
+    "method": {
+      "rule": "directory",
+      "depth": 2,
+      "main_package": "haystack",
+      "main_package_share": 0.9701,
+      "min_file_share_for_own_component": 0.05,
+      "split_dominant": [
+        "haystack.components"
+      ],
+      "synthetic_buckets": [
+        "haystack (root modules)",
+        "haystack.components (other)"
+      ]
+    },
+    "items": [
+      {
+        "name": "haystack.components (other)",
+        "synthetic": true,
+        "paths": [
+          "haystack/components",
+          "haystack/components/builders",
+          "haystack/components/caching",
+          "haystack/components/classifiers",
+          "haystack/components/embedders",
+          "haystack/components/embedders/types",
+          "haystack/components/extractors",
+          "haystack/components/extractors/image",
+          "haystack/components/fetchers",
+          "haystack/components/joiners"
+        ],
+        "modules": 46,
+        "code_lines": 6511,
+        "depends_on": {
+          "haystack.utils": 40,
+          "haystack (root modules)": 34,
+          "haystack.dataclasses": 11,
+          "haystack.core": 11,
+          "haystack.components.generators": 10,
+          "haystack.document_stores": 2,
+          "haystack.tracing": 2,
+          "haystack.components.converters": 1,
+          "haystack.components.preprocessors": 1
+        },
+        "depended_on_by": {
+          "haystack.components.agents": 2,
+          "haystack.components.converters": 1,
+          "haystack.components.evaluators": 1,
+          "haystack.components.preprocessors": 1,
+          "haystack.components.retrievers": 2,
+          "haystack.dataclasses": 2,
+          "haystack.hooks": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "lazy_imports": 13,
+          "openai": 8,
+          "jinja2": 4,
+          "tqdm": 2,
+          "numpy": 2,
+          "arrow": 1,
+          "more_itertools": 1,
+          "torch": 1
+        },
+        "signals": [
+          "http-client",
+          "openai",
+          "torch"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 62,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0122"
+      },
+      {
+        "name": "haystack.core",
+        "synthetic": false,
+        "paths": [
+          "haystack/core",
+          "haystack/core/component",
+          "haystack/core/pipeline",
+          "haystack/core/super_component"
+        ],
+        "modules": 20,
+        "code_lines": 5979,
+        "depends_on": {
+          "haystack.utils": 9,
+          "haystack (root modules)": 8,
+          "haystack.dataclasses": 6,
+          "haystack.tracing": 2,
+          "haystack.tools": 2,
+          "haystack.marshal": 1,
+          "haystack.telemetry": 1
+        },
+        "depended_on_by": {
+          "haystack (root modules)": 5,
+          "haystack.components (other)": 11,
+          "haystack.components.agents": 3,
+          "haystack.components.converters": 2,
+          "haystack.components.evaluators": 4,
+          "haystack.components.generators": 2,
+          "haystack.components.preprocessors": 2,
+          "haystack.components.retrievers": 4,
+          "haystack.components.routers": 3,
+          "haystack.dataclasses": 1,
+          "haystack.hooks": 24,
+          "haystack.skill_stores": 1,
+          "haystack.telemetry": 1,
+          "haystack.token_counters": 4,
+          "haystack.tools": 11,
+          "haystack.utils": 9
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "networkx": 4,
+          "httpx": 1,
+          "IPython": 1
+        },
+        "signals": [
+          "filesystem",
+          "heapq",
+          "http-client",
+          "networkx"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 91,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0123"
+      },
+      {
+        "name": "haystack.hooks",
+        "synthetic": false,
+        "paths": [
+          "haystack/hooks",
+          "haystack/hooks/backup_answer",
+          "haystack/hooks/budget",
+          "haystack/hooks/compaction",
+          "haystack/hooks/compaction/types",
+          "haystack/hooks/human_in_the_loop",
+          "haystack/hooks/human_in_the_loop/types",
+          "haystack/hooks/prompt_injection",
+          "haystack/hooks/prompt_injection/types",
+          "haystack/hooks/structured_output"
+        ],
+        "modules": 40,
+        "code_lines": 4727,
+        "depends_on": {
+          "haystack.core": 24,
+          "haystack.utils": 22,
+          "haystack.components.agents": 20,
+          "haystack.dataclasses": 18,
+          "haystack (root modules)": 9,
+          "haystack.token_counters": 8,
+          "haystack.tracing": 5,
+          "haystack.components.generators": 3,
+          "haystack.tools": 2,
+          "haystack.components (other)": 1
+        },
+        "depended_on_by": {
+          "haystack.components.agents": 3,
+          "haystack.utils": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "lazy_imports": 8,
+          "rich": 4,
+          "jsonschema": 2,
+          "pydantic": 1
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 27,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0124"
+      },
+      {
+        "name": "haystack.components.preprocessors",
+        "synthetic": false,
+        "paths": [
+          "haystack/components/preprocessors"
+        ],
+        "modules": 14,
+        "code_lines": 3680,
+        "depends_on": {
+          "haystack (root modules)": 17,
+          "haystack.utils": 4,
+          "haystack.core": 2,
+          "haystack.components (other)": 1
+        },
+        "depended_on_by": {
+          "haystack.components (other)": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "pandas": 2,
+          "tiktoken": 2,
+          "lazy_imports": 1,
+          "more_itertools": 1,
+          "numpy": 1,
+          "nltk": 1
+        },
+        "signals": [
+          "bisect",
+          "numpy-linalg",
+          "pandas-io",
+          "spacy",
+          "tiktoken"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 21,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0125"
+      },
+      {
+        "name": "haystack.components.generators",
+        "synthetic": false,
+        "paths": [
+          "haystack/components/generators",
+          "haystack/components/generators/chat",
+          "haystack/components/generators/chat/types"
+        ],
+        "modules": 14,
+        "code_lines": 3611,
+        "depends_on": {
+          "haystack.dataclasses": 14,
+          "haystack.utils": 12,
+          "haystack (root modules)": 9,
+          "haystack.tools": 6,
+          "haystack.core": 2,
+          "haystack.components.agents": 1,
+          "haystack.tracing": 1
+        },
+        "depended_on_by": {
+          "haystack.components (other)": 10,
+          "haystack.components.agents": 1,
+          "haystack.components.evaluators": 5,
+          "haystack.components.routers": 2,
+          "haystack.hooks": 3,
+          "haystack.token_counters": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "openai": 14,
+          "pydantic": 4,
+          "lazy_imports": 2,
+          "httpx": 1
+        },
+        "signals": [
+          "http-client",
+          "openai"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 50,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0126"
+      },
+      {
+        "name": "haystack.components.converters",
+        "synthetic": false,
+        "paths": [
+          "haystack/components/converters",
+          "haystack/components/converters/image"
+        ],
+        "modules": 22,
+        "code_lines": 3545,
+        "depends_on": {
+          "haystack (root modules)": 30,
+          "haystack.dataclasses": 23,
+          "haystack.utils": 5,
+          "haystack.core": 2,
+          "haystack.components (other)": 1,
+          "haystack.components.routers": 1
+        },
+        "depended_on_by": {
+          "haystack.components (other)": 1,
+          "haystack.components.routers": 1,
+          "haystack.dataclasses": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "pptx": 9,
+          "docx": 6,
+          "pdfminer": 5,
+          "PIL": 4,
+          "jinja2": 3,
+          "lazy_imports": 2,
+          "trafilatura": 2,
+          "oxmsg": 2
+        },
+        "signals": [
+          "pandas-io"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 28,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0127"
+      },
+      {
+        "name": "haystack.utils",
+        "synthetic": false,
+        "paths": [
+          "haystack/utils"
+        ],
+        "modules": 22,
+        "code_lines": 2672,
+        "depends_on": {
+          "haystack (root modules)": 12,
+          "haystack.core": 9,
+          "haystack.dataclasses": 3,
+          "haystack.hooks": 1,
+          "haystack.tools": 1
+        },
+        "depended_on_by": {
+          "haystack (root modules)": 1,
+          "haystack.components (other)": 40,
+          "haystack.components.agents": 8,
+          "haystack.components.converters": 5,
+          "haystack.components.evaluators": 10,
+          "haystack.components.generators": 12,
+          "haystack.components.preprocessors": 4,
+          "haystack.components.retrievers": 12,
+          "haystack.components.routers": 12,
+          "haystack.core": 9,
+          "haystack.dataclasses": 11,
+          "haystack.document_stores": 3,
+          "haystack.hooks": 22,
+          "haystack.skill_stores": 1,
+          "haystack.token_counters": 2,
+          "haystack.tools": 6
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "jinja2": 5,
+          "numpy": 2,
+          "torch": 2,
+          "httpx": 2,
+          "lazy_imports": 1,
+          "arrow": 1,
+          "tenacity": 1,
+          "pydantic": 1
+        },
+        "signals": [
+          "dynamic-import",
+          "filesystem",
+          "http-client",
+          "torch"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 51,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0128"
+      },
+      {
+        "name": "haystack.tools",
+        "synthetic": false,
+        "paths": [
+          "haystack/tools",
+          "haystack/tools/skills"
+        ],
+        "modules": 15,
+        "code_lines": 2511,
+        "depends_on": {
+          "haystack.core": 11,
+          "haystack.utils": 6,
+          "haystack.dataclasses": 5,
+          "haystack.components.agents": 3,
+          "haystack (root modules)": 3,
+          "haystack.document_stores": 2,
+          "haystack.skill_stores": 1
+        },
+        "depended_on_by": {
+          "haystack.components.agents": 6,
+          "haystack.components.generators": 6,
+          "haystack.core": 2,
+          "haystack.hooks": 2,
+          "haystack.token_counters": 5,
+          "haystack.utils": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "pydantic": 3,
+          "jsonschema": 2,
+          "lazy_imports": 1,
+          "docstring_parser": 1
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 42,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0129"
+      },
+      {
+        "name": "haystack.components.agents",
+        "synthetic": false,
+        "paths": [
+          "haystack/components/agents",
+          "haystack/components/agents/state"
+        ],
+        "modules": 7,
+        "code_lines": 2087,
+        "depends_on": {
+          "haystack.utils": 8,
+          "haystack.tools": 6,
+          "haystack.dataclasses": 5,
+          "haystack.core": 3,
+          "haystack.hooks": 3,
+          "haystack.tracing": 3,
+          "haystack.components (other)": 2,
+          "haystack (root modules)": 2,
+          "haystack.components.generators": 1
+        },
+        "depended_on_by": {
+          "haystack.components.generators": 1,
+          "haystack.hooks": 20,
+          "haystack.tools": 3
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "lazy_imports": 2,
+          "pydantic_core": 1
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 32,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0130"
+      },
+      {
+        "name": "haystack.dataclasses",
+        "synthetic": false,
+        "paths": [
+          "haystack/dataclasses"
+        ],
+        "modules": 11,
+        "code_lines": 2040,
+        "depends_on": {
+          "haystack.utils": 11,
+          "haystack (root modules)": 5,
+          "haystack.components (other)": 2,
+          "haystack.components.converters": 1,
+          "haystack.core": 1
+        },
+        "depended_on_by": {
+          "haystack (root modules)": 1,
+          "haystack.components (other)": 11,
+          "haystack.components.agents": 5,
+          "haystack.components.converters": 23,
+          "haystack.components.evaluators": 2,
+          "haystack.components.generators": 14,
+          "haystack.components.retrievers": 1,
+          "haystack.components.routers": 6,
+          "haystack.core": 6,
+          "haystack.document_stores": 2,
+          "haystack.hooks": 18,
+          "haystack.skill_stores": 6,
+          "haystack.token_counters": 6,
+          "haystack.tools": 5,
+          "haystack.utils": 3
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "filetype": 2,
+          "lazy_imports": 1,
+          "PIL": 1,
+          "numpy": 1,
+          "IPython": 1
+        },
+        "signals": [
+          "filesystem"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 139,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0131"
+      },
+      {
+        "name": "haystack.components.evaluators",
+        "synthetic": false,
+        "paths": [
+          "haystack/components/evaluators"
+        ],
+        "modules": 11,
+        "code_lines": 1909,
+        "depends_on": {
+          "haystack (root modules)": 10,
+          "haystack.utils": 10,
+          "haystack.components.generators": 5,
+          "haystack.core": 4,
+          "haystack.dataclasses": 2,
+          "haystack.components (other)": 1,
+          "haystack.tracing": 1
+        },
+        "depended_on_by": {},
+        "dependency_depth": 2,
+        "third_party": {
+          "numpy": 2,
+          "lazy_imports": 1,
+          "tqdm": 1,
+          "sentence_transformers": 1,
+          "torch": 1,
+          "transformers": 1
+        },
+        "signals": [
+          "sentence-transformers",
+          "torch",
+          "transformers"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 11,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0132"
+      },
+      {
+        "name": "haystack.components.retrievers",
+        "synthetic": false,
+        "paths": [
+          "haystack/components/retrievers",
+          "haystack/components/retrievers/in_memory",
+          "haystack/components/retrievers/types"
+        ],
+        "modules": 13,
+        "code_lines": 1866,
+        "depends_on": {
+          "haystack.utils": 12,
+          "haystack (root modules)": 9,
+          "haystack.document_stores": 7,
+          "haystack.core": 4,
+          "haystack.components (other)": 2,
+          "haystack.dataclasses": 1
+        },
+        "depended_on_by": {},
+        "dependency_depth": 2,
+        "third_party": {
+          "lazy_imports": 2
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 27,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0133"
+      },
+      {
+        "name": "haystack.components.routers",
+        "synthetic": false,
+        "paths": [
+          "haystack/components/routers"
+        ],
+        "modules": 9,
+        "code_lines": 1549,
+        "depends_on": {
+          "haystack.utils": 12,
+          "haystack (root modules)": 8,
+          "haystack.dataclasses": 6,
+          "haystack.core": 3,
+          "haystack.components.generators": 2,
+          "haystack.components.converters": 1
+        },
+        "depended_on_by": {
+          "haystack.components.converters": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "openai": 9,
+          "jinja2": 2,
+          "lazy_imports": 1
+        },
+        "signals": [
+          "openai"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 14,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0134"
+      },
+      {
+        "name": "haystack.document_stores",
+        "synthetic": false,
+        "paths": [
+          "haystack/document_stores",
+          "haystack/document_stores/errors",
+          "haystack/document_stores/in_memory",
+          "haystack/document_stores/types"
+        ],
+        "modules": 9,
+        "code_lines": 1444,
+        "depends_on": {
+          "haystack.utils": 3,
+          "haystack.dataclasses": 2,
+          "haystack (root modules)": 2
+        },
+        "depended_on_by": {
+          "haystack.components (other)": 2,
+          "haystack.components.retrievers": 7,
+          "haystack.tools": 2
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "lazy_imports": 1,
+          "numpy": 1
+        },
+        "signals": [
+          "filesystem",
+          "numpy-linalg"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 34,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0135"
+      },
+      {
+        "name": "skills",
+        "synthetic": false,
+        "paths": [
+          "skills/langchain-to-haystack/scripts/check_spec.py"
+        ],
+        "modules": 1,
+        "code_lines": 589,
+        "depends_on": {},
+        "depended_on_by": {},
+        "dependency_depth": 0,
+        "third_party": {
+          "yaml": 1,
+          "jsonschema": 1
+        },
+        "signals": [],
+        "entrypoints": [
+          "cli",
+          "script"
+        ],
+        "imported_by_tests": 0,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0136"
+      },
+      {
+        "name": "haystack (root modules)",
+        "synthetic": true,
+        "paths": [
+          "haystack"
+        ],
+        "modules": 5,
+        "code_lines": 496,
+        "depends_on": {
+          "haystack.core": 5,
+          "haystack.tracing": 2,
+          "haystack.dataclasses": 1,
+          "haystack.utils": 1
+        },
+        "depended_on_by": {
+          "": 1,
+          "haystack.components (other)": 34,
+          "haystack.components.agents": 2,
+          "haystack.components.converters": 30,
+          "haystack.components.evaluators": 10,
+          "haystack.components.generators": 9,
+          "haystack.components.preprocessors": 17,
+          "haystack.components.retrievers": 9,
+          "haystack.components.routers": 8,
+          "haystack.core": 8,
+          "haystack.dataclasses": 5,
+          "haystack.document_stores": 2,
+          "haystack.evaluation": 2,
+          "haystack.hooks": 9,
+          "haystack.telemetry": 2,
+          "haystack.token_counters": 1,
+          "haystack.tools": 3,
+          "haystack.tracing": 2,
+          "haystack.utils": 12
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "structlog": 6,
+          "lazy_imports": 1
+        },
+        "signals": [],
+        "entrypoints": [
+          "library-api"
+        ],
+        "imported_by_tests": 117,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0137"
+      },
+      {
+        "name": "scripts",
+        "synthetic": false,
+        "paths": [
+          "scripts"
+        ],
+        "modules": 2,
+        "code_lines": 443,
+        "depends_on": {},
+        "depended_on_by": {},
+        "dependency_depth": 0,
+        "third_party": {},
+        "signals": [
+          "filesystem"
+        ],
+        "entrypoints": [
+          "cli",
+          "script"
+        ],
+        "imported_by_tests": 0,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0138"
+      },
+      {
+        "name": "",
+        "synthetic": false,
+        "paths": [
+          ".github/utils"
+        ],
+        "modules": 6,
+        "code_lines": 390,
+        "depends_on": {
+          "haystack (root modules)": 1
+        },
+        "depended_on_by": {},
+        "dependency_depth": 2,
+        "third_party": {
+          "requests": 1,
+          "deepset_cloud_sdk": 1,
+          "toml": 1
+        },
+        "signals": [
+          "dynamic-import",
+          "filesystem",
+          "http-client",
+          "subprocess"
+        ],
+        "entrypoints": [
+          "cli",
+          "script"
+        ],
+        "imported_by_tests": 0,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0139"
+      },
+      {
+        "name": "haystack.token_counters",
+        "synthetic": false,
+        "paths": [
+          "haystack/token_counters",
+          "haystack/token_counters/types"
+        ],
+        "modules": 7,
+        "code_lines": 390,
+        "depends_on": {
+          "haystack.dataclasses": 6,
+          "haystack.tools": 5,
+          "haystack.core": 4,
+          "haystack.utils": 2,
+          "haystack.components.generators": 1,
+          "haystack (root modules)": 1
+        },
+        "depended_on_by": {
+          "haystack.hooks": 8
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "lazy_imports": 1,
+          "openai": 1,
+          "tiktoken": 1
+        },
+        "signals": [
+          "openai",
+          "tiktoken"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 8,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0140"
+      },
+      {
+        "name": "haystack.skill_stores",
+        "synthetic": false,
+        "paths": [
+          "haystack/skill_stores",
+          "haystack/skill_stores/file_system",
+          "haystack/skill_stores/types"
+        ],
+        "modules": 5,
+        "code_lines": 282,
+        "depends_on": {
+          "haystack.dataclasses": 6,
+          "haystack.core": 1,
+          "haystack.utils": 1
+        },
+        "depended_on_by": {
+          "haystack.tools": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "lazy_imports": 1,
+          "yaml": 1
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0141"
+      },
+      {
+        "name": "haystack.evaluation",
+        "synthetic": false,
+        "paths": [
+          "haystack/evaluation"
+        ],
+        "modules": 2,
+        "code_lines": 272,
+        "depends_on": {
+          "haystack (root modules)": 2
+        },
+        "depended_on_by": {},
+        "dependency_depth": 2,
+        "third_party": {
+          "lazy_imports": 1,
+          "pandas": 1
+        },
+        "signals": [
+          "filesystem",
+          "pandas-io"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0142"
+      },
+      {
+        "name": "haystack.tracing",
+        "synthetic": false,
+        "paths": [
+          "haystack/tracing"
+        ],
+        "modules": 4,
+        "code_lines": 251,
+        "depends_on": {
+          "haystack (root modules)": 2
+        },
+        "depended_on_by": {
+          "haystack (root modules)": 2,
+          "haystack.components (other)": 2,
+          "haystack.components.agents": 3,
+          "haystack.components.evaluators": 1,
+          "haystack.components.generators": 1,
+          "haystack.core": 2,
+          "haystack.hooks": 5
+        },
+        "dependency_depth": 1,
+        "third_party": {},
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 7,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0143"
+      },
+      {
+        "name": "haystack.telemetry",
+        "synthetic": false,
+        "paths": [
+          "haystack/telemetry"
+        ],
+        "modules": 3,
+        "code_lines": 226,
+        "depends_on": {
+          "haystack (root modules)": 2,
+          "haystack.core": 1
+        },
+        "depended_on_by": {
+          "haystack.core": 1
+        },
+        "dependency_depth": 1,
+        "third_party": {
+          "yaml": 1,
+          "posthog": 1
+        },
+        "signals": [
+          "filesystem"
+        ],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": true,
+        "responsibility": null,
+        "evidence_id": "EV-0144"
+      },
+      {
+        "name": "haystack.marshal",
+        "synthetic": false,
+        "paths": [
+          "haystack/marshal"
+        ],
+        "modules": 3,
+        "code_lines": 47,
+        "depends_on": {},
+        "depended_on_by": {
+          "haystack.core": 1
+        },
+        "dependency_depth": 0,
+        "third_party": {
+          "lazy_imports": 1,
+          "yaml": 1
+        },
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0145"
+      },
+      {
+        "name": "e2e",
+        "synthetic": false,
+        "paths": [
+          "e2e/__init__.py"
+        ],
+        "modules": 1,
+        "code_lines": 0,
+        "depends_on": {},
+        "depended_on_by": {},
+        "dependency_depth": 0,
+        "third_party": {},
+        "signals": [],
+        "entrypoints": [],
+        "imported_by_tests": 2,
+        "in_component_cycle": false,
+        "responsibility": null,
+        "evidence_id": "EV-0146"
+      }
+    ],
+    "cycles": [
+      [
+        "haystack (root modules)",
+        "haystack.components (other)",
+        "haystack.components.agents",
+        "haystack.components.converters",
+        "haystack.components.generators",
+        "haystack.components.preprocessors",
+        "haystack.components.routers",
+        "haystack.core",
+        "haystack.dataclasses",
+        "haystack.document_stores",
+        "haystack.hooks",
+        "haystack.skill_stores",
+        "haystack.telemetry",
+        "haystack.token_counters",
+        "haystack.tools",
+        "haystack.tracing",
+        "haystack.utils"
+      ]
+    ],
+    "import_time_cycles": [
+      [
+        "haystack.components (other)",
+        "haystack.components.agents",
+        "haystack.components.converters",
+        "haystack.components.generators",
+        "haystack.components.preprocessors",
+        "haystack.components.routers",
+        "haystack.hooks",
+        "haystack.token_counters",
+        "haystack.tools"
+      ],
+      [
+        "haystack (root modules)",
+        "haystack.core",
+        "haystack.dataclasses",
+        "haystack.telemetry",
+        "haystack.tracing",
+        "haystack.utils"
+      ]
+    ]
+  },
+  "signals": [
+    {
+      "signature": "openai",
+      "library": "openai",
+      "category": "ai",
+      "subcategory": "llm-provider-api",
+      "primitive": "hosted-llm-inference",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 32,
+      "production_call_sites": 29,
+      "test_sites": 425,
+      "production_modules": [
+        "haystack.components.classifiers.openai_decisions_document_classifier",
+        "haystack.components.embedders.azure_document_embedder",
+        "haystack.components.embedders.azure_text_embedder",
+        "haystack.components.embedders.openai_document_embedder",
+        "haystack.components.embedders.openai_text_embedder",
+        "haystack.components.generators.chat._rate_limit_headers",
+        "haystack.components.generators.chat.azure",
+        "haystack.components.generators.chat.azure_responses",
+        "haystack.components.generators.chat.openai",
+        "haystack.components.generators.chat.openai_responses",
+        "haystack.components.generators.openai_image_generator",
+        "haystack.components.routers.openai_decisions_image_router",
+        "haystack.components.routers.openai_decisions_text_router",
+        "haystack.token_counters.openai_counter"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0099"
+    },
+    {
+      "signature": "sentence-transformers",
+      "library": "sentence-transformers",
+      "category": "ai",
+      "subcategory": "embeddings",
+      "primitive": "text-embedding",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 3,
+      "test_sites": 1,
+      "production_modules": [
+        "haystack.components.evaluators.sas_evaluator"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {
+        "cross-encoder-reranking": 1
+      },
+      "evidence_id": "EV-0101"
+    },
+    {
+      "signature": "tiktoken",
+      "library": "tiktoken",
+      "category": "ai",
+      "subcategory": "tokenization",
+      "primitive": "bpe-tokenization",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 3,
+      "production_call_sites": 3,
+      "test_sites": 2,
+      "production_modules": [
+        "haystack.components.preprocessors.document_splitter",
+        "haystack.components.preprocessors.recursive_splitter",
+        "haystack.token_counters.tiktoken_counter"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0104"
+    },
+    {
+      "signature": "torch",
+      "library": "pytorch",
+      "category": "ai",
+      "subcategory": "tensor-framework",
+      "primitive": "tensor-computation-autodiff",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 4,
+      "production_call_sites": 9,
+      "test_sites": 6,
+      "production_modules": [
+        "haystack.components.evaluators.sas_evaluator",
+        "haystack.components.samplers.top_p",
+        "haystack.utils.device",
+        "haystack.utils.hf"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0103"
+    },
+    {
+      "signature": "transformers",
+      "library": "transformers",
+      "category": "ai",
+      "subcategory": "model-library",
+      "primitive": "neural-network-inference",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 1,
+      "test_sites": 0,
+      "production_modules": [
+        "haystack.components.evaluators.sas_evaluator"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0100"
+    },
+    {
+      "signature": "bisect",
+      "library": "bisect (stdlib)",
+      "category": "algorithm",
+      "subcategory": "data-structure",
+      "primitive": "binary-search",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 2,
+      "production_call_sites": 2,
+      "test_sites": 0,
+      "production_modules": [
+        "haystack.components.preprocessors.markdown_header_splitter",
+        "haystack.components.preprocessors.recursive_splitter"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0109"
+    },
+    {
+      "signature": "heapq",
+      "library": "heapq (stdlib)",
+      "category": "algorithm",
+      "subcategory": "data-structure",
+      "primitive": "priority-queue",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 3,
+      "test_sites": 0,
+      "production_modules": [
+        "haystack.core.pipeline.utils"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0108"
+    },
+    {
+      "signature": "networkx",
+      "library": "networkx",
+      "category": "algorithm",
+      "subcategory": "graph",
+      "primitive": "graph-processing",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 4,
+      "production_call_sites": 6,
+      "test_sites": 0,
+      "production_modules": [
+        "haystack.core.pipeline.base",
+        "haystack.core.pipeline.breakpoint",
+        "haystack.core.pipeline.descriptions",
+        "haystack.core.pipeline.draw"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {
+        "topological-sort": 1
+      },
+      "evidence_id": "EV-0105"
+    },
+    {
+      "signature": "numpy-linalg",
+      "library": "numpy",
+      "category": "algorithm",
+      "subcategory": "linear-algebra",
+      "primitive": "dense-linear-algebra",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 4,
+      "test_sites": 0,
+      "production_modules": [
+        "haystack.components.preprocessors.embedding_based_document_splitter",
+        "haystack.document_stores.in_memory.document_store"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0107"
+    },
+    {
+      "signature": "spacy",
+      "library": "spacy",
+      "category": "algorithm",
+      "subcategory": "nlp",
+      "primitive": "linguistic-parsing",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 3,
+      "test_sites": 0,
+      "production_modules": [
+        "haystack.components.preprocessors.sentence_tokenizer"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0110"
+    },
+    {
+      "signature": "dynamic-import",
+      "library": "importlib",
+      "category": "boundary",
+      "subcategory": "dynamic-import",
+      "primitive": "dynamic-import",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 2,
+      "test_sites": 2,
+      "production_modules": [
+        ".github.utils.check_imports",
+        "haystack.utils.type_serialization"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0115"
+    },
+    {
+      "signature": "filesystem",
+      "library": "builtins / shutil",
+      "category": "boundary",
+      "subcategory": "filesystem",
+      "primitive": "filesystem-io",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 4,
+      "production_call_sites": 39,
+      "test_sites": 38,
+      "production_modules": [
+        ".github.utils.create_unstable_docs_docusaurus",
+        ".github.utils.promote_unstable_docs_docusaurus",
+        "haystack.core.pipeline.breakpoint",
+        "haystack.dataclasses.byte_stream",
+        "haystack.dataclasses.file_content",
+        "haystack.document_stores.in_memory.document_store",
+        "haystack.evaluation.eval_run_result",
+        "haystack.telemetry._environment",
+        "haystack.telemetry._telemetry",
+        "haystack.utils.misc",
+        "scripts.release_note_backticks"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0116"
+    },
+    {
+      "signature": "http-client",
+      "library": "requests / httpx / aiohttp / urllib",
+      "category": "boundary",
+      "subcategory": "http-client",
+      "primitive": "outbound-http",
+      "usage_level": "CALLED",
+      "declared": true,
+      "production_import_sites": 6,
+      "production_call_sites": 10,
+      "test_sites": 77,
+      "production_modules": [
+        ".github.utils.docs_search_sync",
+        "haystack.components.fetchers.link_content",
+        "haystack.components.generators.chat._rate_limit_headers",
+        "haystack.core.pipeline.draw",
+        "haystack.utils.http_client",
+        "haystack.utils.requests_utils"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0112"
+    },
+    {
+      "signature": "subprocess",
+      "library": "subprocess / os",
+      "category": "boundary",
+      "subcategory": "shell",
+      "primitive": "subprocess-execution",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 1,
+      "production_call_sites": 2,
+      "test_sites": 11,
+      "production_modules": [
+        ".github.utils.create_unstable_docs_docusaurus"
+      ],
+      "reachable_from_entrypoint": true,
+      "refined_primitives": {},
+      "evidence_id": "EV-0113"
+    },
+    {
+      "signature": "dynamic-code",
+      "library": "builtins",
+      "category": "boundary",
+      "subcategory": "dynamic-code",
+      "primitive": "dynamic-code-execution",
+      "usage_level": "NON_PRODUCTION_ONLY",
+      "declared": false,
+      "production_import_sites": 0,
+      "production_call_sites": 0,
+      "test_sites": 1,
+      "production_modules": [],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0114"
+    },
+    {
+      "signature": "pandas-io",
+      "library": "pandas",
+      "category": "storage",
+      "subcategory": "tabular-data",
+      "primitive": "dataframe",
+      "usage_level": "CALLED",
+      "declared": false,
+      "production_import_sites": 4,
+      "production_call_sites": 9,
+      "test_sites": 18,
+      "production_modules": [
+        "haystack.components.converters.xlsx",
+        "haystack.components.preprocessors.csv_document_cleaner",
+        "haystack.components.preprocessors.csv_document_splitter",
+        "haystack.evaluation.eval_run_result"
+      ],
+      "reachable_from_entrypoint": false,
+      "refined_primitives": {},
+      "evidence_id": "EV-0111"
+    }
+  ],
+  "ai": {
+    "status": "AI_PRESENT",
+    "classification": "DEFERRED_TO_INFERENCE",
+    "classification_options": [
+      "AI_CORE",
+      "AI_SUPPORTING",
+      "NO_AI_FOUND",
+      "UNKNOWN"
+    ],
+    "components": [
+      {
+        "signature": "openai",
+        "library": "openai",
+        "subcategory": "llm-provider-api",
+        "primitive": "hosted-llm-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0099"
+      },
+      {
+        "signature": "transformers",
+        "library": "transformers",
+        "subcategory": "model-library",
+        "primitive": "neural-network-inference",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0100"
+      },
+      {
+        "signature": "sentence-transformers",
+        "library": "sentence-transformers",
+        "subcategory": "embeddings",
+        "primitive": "text-embedding",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0101"
+      },
+      {
+        "signature": "torch",
+        "library": "pytorch",
+        "subcategory": "tensor-framework",
+        "primitive": "tensor-computation-autodiff",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0103"
+      },
+      {
+        "signature": "tiktoken",
+        "library": "tiktoken",
+        "subcategory": "tokenization",
+        "primitive": "bpe-tokenization",
+        "usage_level": "CALLED",
+        "evidence_id": "EV-0104"
+      }
+    ],
+    "note": "Signature database is finite: NO_AI_SIGNATURE_FOUND is not proof of absence."
+  },
+  "config": {
+    "env_vars": [
+      "AZURE_OPENAI_ENDPOINT",
+      "DEEPSET_API_KEY_DOCS_SEARCH",
+      "DEEPSET_WORKSPACE_DOCS_SEARCH",
+      "HAYSTACK_MPS_ENABLED",
+      "HAYSTACK_PROGRESS_BARS",
+      "HAYSTACK_TELEMETRY_ENABLED",
+      "HAYSTACK_XPU_ENABLED"
+    ]
+  },
+  "complexity": {
+    "status": "measured",
+    "tool": "lizard 1.26.2",
+    "scope": "production Python modules",
+    "functions": 1962,
+    "cyclomatic": {
+      "n": 1962,
+      "median": 3.0,
+      "p90": 9.0,
+      "p95": 13.0,
+      "max": 43
+    },
+    "nloc": {
+      "n": 1962,
+      "median": 8.0,
+      "p90": 29.0,
+      "p95": 41.0,
+      "max": 154
+    },
+    "functions_cc_gt_10": 164,
+    "functions_cc_gt_20": 29,
+    "hotspots": [
+      {
+        "module": "haystack.components.generators.chat.openai_responses",
+        "component": "haystack.components.generators",
+        "file": "haystack/components/generators/chat/openai_responses.py",
+        "function": "_convert_streaming_chunks_to_chat_message",
+        "line": 962,
+        "cc": 43,
+        "nloc": 86,
+        "params": 1
+      },
+      {
+        "module": "haystack.tools.tool",
+        "component": "haystack.tools",
+        "file": "haystack/tools/tool.py",
+        "function": "__post_init__",
+        "line": 112,
+        "cc": 42,
+        "nloc": 83,
+        "params": 1
+      },
+      {
+        "module": "haystack.core.type_utils",
+        "component": "haystack.core",
+        "file": "haystack/core/type_utils.py",
+        "function": "_strict_types_are_compatible",
+        "line": 150,
+        "cc": 39,
+        "nloc": 46,
+        "params": 2
+      },
+      {
+        "module": "haystack.core.pipeline.base",
+        "component": "haystack.core",
+        "file": "haystack/core/pipeline/base.py",
+        "function": "connect",
+        "line": 609,
+        "cc": 37,
+        "nloc": 140,
+        "params": 3
+      },
+      {
+        "module": "haystack.components.generators.utils",
+        "component": "haystack.components.generators",
+        "file": "haystack/components/generators/utils.py",
+        "function": "_convert_streaming_chunks_to_chat_message",
+        "line": 117,
+        "cc": 28,
+        "nloc": 59,
+        "params": 1
+      },
+      {
+        "module": "haystack.core.pipeline.pipeline",
+        "component": "haystack.core",
+        "file": "haystack/core/pipeline/pipeline.py",
+        "function": "run_async_generator",
+        "line": 826,
+        "cc": 28,
+        "nloc": 134,
+        "params": 4
+      },
+      {
+        "module": "haystack.dataclasses.chat_message",
+        "component": "haystack.dataclasses",
+        "file": "haystack/dataclasses/chat_message.py",
+        "function": "from_openai_dict_format",
+        "line": 756,
+        "cc": 28,
+        "nloc": 60,
+        "params": 2
+      },
+      {
+        "module": "haystack.utils.jinja2_chat_extension",
+        "component": "haystack.utils",
+        "file": "haystack/utils/jinja2_chat_extension.py",
+        "function": "_validate_build_chat_message",
+        "line": 344,
+        "cc": 28,
+        "nloc": 43,
+        "params": 4
+      },
+      {
+        "module": "haystack.components.rankers.meta_field",
+        "component": "haystack.components (other)",
+        "file": "haystack/components/rankers/meta_field.py",
+        "function": "run",
+        "line": 163,
+        "cc": 27,
+        "nloc": 96,
+        "params": 8
+      },
+      {
+        "module": "haystack.components.preprocessors.markdown_header_splitter",
+        "component": "haystack.components.preprocessors",
+        "file": "haystack/components/preprocessors/markdown_header_splitter.py",
+        "function": "_split_text_by_markdown_headers",
+        "line": 143,
+        "cc": 26,
+        "nloc": 96,
+        "params": 3
+      }
+    ]
+  },
+  "duplication": {
+    "status": "not_implemented"
+  },
+  "toolchain": [
+    {
+      "tool": "ruff",
+      "version": "ruff 0.17.8",
+      "tier": 1,
+      "question": "correctness",
+      "command": [
+        "ruff",
+        "check",
+        "--isolated",
+        "--select",
+        "F,E9,B,PLE",
+        "--output-format",
+        "sarif",
+        "--exit-zero",
+        "--no-cache",
+        ".github/utils/check_imports.py",
+        ".github/utils/create_unstable_docs_docusaurus.py",
+        ".github/utils/docs_search_sync.py",
+        ".github/utils/docstrings_checksum.py",
+        ".github/utils/promote_unstable_docs_docusaurus.py",
+        ".github/utils/pyproject_to_requirements.py",
+        "e2e/__init__.py",
+        "haystack/__init__.py",
+        "haystack/components/__init__.py",
+        "haystack/components/agents/__init__.py",
+        "haystack/components/agents/agent.py",
+        "haystack/components/agents/state/__init__.py",
+        "haystack/components/agents/state/state.py",
+        "haystack/components/agents/state/state_utils.py",
+        "haystack/components/agents/tool_calling.py",
+        "haystack/components/agents/utils.py",
+        "haystack/components/builders/__init__.py",
+        "haystack/components/builders/answer_builder.py",
+        "haystack/components/builders/chat_prompt_builder.py",
+        "haystack/components/builders/prompt_builder.py",
+        "haystack/components/caching/__init__.py",
+        "haystack/components/caching/cache_checker.py",
+        "haystack/components/classifiers/__init__.py",
+        "haystack/components/classifiers/openai_decisions_document_classifier.py",
+        "haystack/components/converters/__init__.py",
+        "haystack/components/converters/csv.py",
+        "haystack/components/converters/docx.py",
+        "haystack/components/converters/file_to_file_content.py",
+        "haystack/components/converters/html.py",
+        "haystack/components/converters/image/__init__.py",
+        "haystack/components/converters/image/document_to_image.py",
+        "haystack/components/converters/image/file_to_document.py",
+        "haystack/components/converters/image/file_to_image.py",
+        "haystack/components/converters/image/image_utils.py",
+        "haystack/components/converters/image/pdf_to_image.py",
+        "haystack/components/converters/json.py",
+        "haystack/components/converters/markdown.py",
+        "haystack/components/converters/msg.py",
+        "haystack/components/converters/multi_file_converter.py",
+        "haystack/components/converters/output_adapter.py",
+        "haystack/components/converters/pdfminer.py",
+        "haystack/components/converters/pptx.py",
+        "haystack/components/converters/pypdf.py",
+        "haystack/components/converters/txt.py",
+        "haystack/components/converters/utils.py",
+        "haystack/components/converters/xlsx.py",
+        "haystack/components/embedders/__init__.py",
+        "haystack/components/embedders/azure_document_embedder.py",
+        "haystack/components/embedders/azure_text_embedder.py",
+        "haystack/components/embedders/mock_document_embedder.py",
+        "haystack/components/embedders/mock_text_embedder.py",
+        "haystack/components/embedders/mock_utils.py",
+        "haystack/components/embedders/openai_document_embedder.py",
+        "haystack/components/embedders/openai_text_embedder.py",
+        "haystack/components/embedders/types/__init__.py",
+        "haystack/components/embedders/types/protocol.py",
+        "haystack/components/evaluators/__init__.py",
+        "haystack/components/evaluators/answer_exact_match.py",
+        "haystack/components/evaluators/answer_f1.py",
+        "haystack/components/evaluators/context_relevance.py",
+        "haystack/components/evaluators/document_map.py",
+        "haystack/components/evaluators/document_mrr.py",
+        "haystack/components/evaluators/document_ndcg.py",
+        "haystack/components/evaluators/document_recall.py",
+        "haystack/components/evaluators/faithfulness.py",
+        "haystack/components/evaluators/llm_evaluator.py",
+        "haystack/components/evaluators/sas_evaluator.py",
+        "haystack/components/extractors/__init__.py",
+        "haystack/components/extractors/image/__init__.py",
+        "haystack/components/extractors/image/llm_document_content_extractor.py",
+        "haystack/components/extractors/llm_metadata_extractor.py",
+        "haystack/components/extractors/regex_text_extractor.py",
+        "haystack/components/fetchers/__init__.py",
+        "haystack/components/fetchers/link_content.py",
+        "haystack/components/generators/__init__.py",
+        "haystack/components/generators/chat/__init__.py",
+        "haystack/components/generators/chat/_rate_limit_headers.py",
+        "haystack/components/generators/chat/azure.py",
+        "haystack/components/generators/chat/azure_responses.py",
+        "haystack/components/generators/chat/fallback.py",
+        "haystack/components/generators/chat/llm.py",
+        "haystack/components/generators/chat/mock.py",
+        "haystack/components/generators/chat/openai.py",
+        "haystack/components/generators/chat/openai_responses.py",
+        "haystack/components/generators/chat/types/__init__.py",
+        "haystack/components/generators/chat/types/protocol.py",
+        "haystack/components/generators/openai_image_generator.py",
+        "haystack/components/generators/utils.py",
+        "haystack/components/joiners/__init__.py",
+        "haystack/components/joiners/answer_joiner.py",
+        "haystack/components/joiners/branch.py",
+        "haystack/components/joiners/document_joiner.py",
+        "haystack/components/joiners/list_joiner.py",
+        "haystack/components/joiners/string_joiner.py",
+        "haystack/components/preprocessors/__init__.py",
+        "haystack/components/preprocessors/_page_numbers.py",
+        "haystack/components/preprocessors/csv_document_cleaner.py",
+        "haystack/components/preprocessors/csv_document_splitter.py",
+        "haystack/components/preprocessors/document_cleaner.py",
+        "haystack/components/preprocessors/document_preprocessor.py",
+        "haystack/components/preprocessors/document_splitter.py",
+        "haystack/components/preprocessors/embedding_based_document_splitter.py",
+        "haystack/components/preprocessors/hierarchical_document_splitter.py",
+        "haystack/components/preprocessors/markdown_header_splitter.py",
+        "haystack/components/preprocessors/python_code_splitter.py",
+        "haystack/components/preprocessors/recursive_splitter.py",
+        "haystack/components/preprocessors/sentence_tokenizer.py",
+        "haystack/components/preprocessors/text_cleaner.py",
+        "haystack/components/query/__init__.py",
+        "haystack/components/query/query_expander.py",
+        "haystack/components/rankers/__init__.py",
+        "haystack/components/rankers/llm_ranker.py",
+        "haystack/components/rankers/lost_in_the_middle.py",
+        "haystack/components/rankers/max_sim.py",
+        "haystack/components/rankers/meta_field.py",
+        "haystack/components/rankers/meta_field_grouping_ranker.py",
+        "haystack/components/retrievers/__init__.py",
+        "haystack/components/retrievers/auto_merging_retriever.py",
+        "haystack/components/retrievers/filter_retriever.py",
+        "haystack/components/retrievers/in_memory/__init__.py",
+        "haystack/components/retrievers/in_memory/bm25_retriever.py",
+        "haystack/components/retrievers/in_memory/embedding_retriever.py",
+        "haystack/components/retrievers/multi_query_embedding_retriever.py",
+        "haystack/components/retrievers/multi_query_text_retriever.py",
+        "haystack/components/retrievers/multi_retriever.py",
+        "haystack/components/retrievers/sentence_window_retriever.py",
+        "haystack/components/retrievers/text_embedding_retriever.py",
+        "haystack/components/retrievers/types/__init__.py",
+        "haystack/components/retrievers/types/protocol.py",
+        "haystack/components/routers/__init__.py",
+        "haystack/components/routers/conditional_router.py",
+        "haystack/components/routers/document_length_router.py",
+        "haystack/components/routers/document_type_router.py",
+        "haystack/components/routers/file_type_router.py",
+        "haystack/components/routers/llm_messages_router.py",
+        "haystack/components/routers/metadata_router.py",
+        "haystack/components/routers/openai_decisions_image_router.py",
+        "haystack/components/routers/openai_decisions_text_router.py",
+        "haystack/components/samplers/__init__.py",
+        "haystack/components/samplers/top_p.py",
+        "haystack/components/validators/__init__.py",
+        "haystack/components/validators/json_schema.py",
+        "haystack/components/writers/__init__.py",
+        "haystack/components/writers/document_writer.py",
+        "haystack/core/__init__.py",
+        "haystack/core/component/__init__.py",
+        "haystack/core/component/component.py",
+        "haystack/core/component/sockets.py",
+        "haystack/core/component/types.py",
+        "haystack/core/errors.py",
+        "haystack/core/pipeline/__init__.py",
+        "haystack/core/pipeline/base.py",
+        "haystack/core/pipeline/breakpoint.py",
+        "haystack/core/pipeline/component_checks.py",
+        "haystack/core/pipeline/descriptions.py",
+        "haystack/core/pipeline/draw.py",
+        "haystack/core/pipeline/pipeline.py",
+        "haystack/core/pipeline/utils.py",
+        "haystack/core/serialization.py",
+        "haystack/core/serialization_security.py",
+        "haystack/core/super_component/__init__.py",
+        "haystack/core/super_component/super_component.py",
+        "haystack/core/super_component/utils.py",
+        "haystack/core/type_utils.py",
+        "haystack/dataclasses/__init__.py",
+        "haystack/dataclasses/answer.py",
+        "haystack/dataclasses/breakpoints.py",
+        "haystack/dataclasses/byte_stream.py",
+        "haystack/dataclasses/chat_message.py",
+        "haystack/dataclasses/document.py",
+        "haystack/dataclasses/file_content.py",
+        "haystack/dataclasses/image_content.py",
+        "haystack/dataclasses/skill_info.py",
+        "haystack/dataclasses/sparse_embedding.py",
+        "haystack/dataclasses/streaming_chunk.py",
+        "haystack/document_stores/__init__.py",
+        "haystack/document_stores/errors/__init__.py",
+        "haystack/document_stores/errors/errors.py",
+        "haystack/document_stores/in_memory/__init__.py",
+        "haystack/document_stores/in_memory/document_store.py",
+        "haystack/document_stores/types/__init__.py",
+        "haystack/document_stores/types/filter_policy.py",
+        "haystack/document_stores/types/policy.py",
+        "haystack/document_stores/types/protocol.py",
+        "haystack/errors.py",
+        "haystack/evaluation/__init__.py",
+        "haystack/evaluation/eval_run_result.py",
+        "haystack/hooks/__init__.py",
+        "haystack/hooks/backup_answer/__init__.py",
+        "haystack/hooks/backup_answer/hooks.py",
+        "haystack/hooks/budget/__init__.py",
+        "haystack/hooks/budget/hooks.py",
+        "haystack/hooks/compaction/__init__.py",
+        "haystack/hooks/compaction/hooks.py",
+        "haystack/hooks/compaction/sliding_window.py",
+        "haystack/hooks/compaction/summarization.py",
+        "haystack/hooks/compaction/tool_result_offloading.py",
+        "haystack/hooks/compaction/tool_result_pruning.py",
+        "haystack/hooks/compaction/types/__init__.py",
+        "haystack/hooks/compaction/types/protocol.py",
+        "haystack/hooks/compaction/utils.py",
+        "haystack/hooks/from_function.py",
+        "haystack/hooks/human_in_the_loop/__init__.py",
+        "haystack/hooks/human_in_the_loop/dataclasses.py",
+        "haystack/hooks/human_in_the_loop/hooks.py",
+        "haystack/hooks/human_in_the_loop/policies.py",
+        "haystack/hooks/human_in_the_loop/strategies.py",
+        "haystack/hooks/human_in_the_loop/types/__init__.py",
+        "haystack/hooks/human_in_the_loop/types/protocol.py",
+        "haystack/hooks/human_in_the_loop/user_interfaces.py",
+        "haystack/hooks/invocation.py",
+        "haystack/hooks/prompt_injection/__init__.py",
+        "haystack/hooks/prompt_injection/hooks.py",
+        "haystack/hooks/prompt_injection/types/__init__.py",
+        "haystack/hooks/prompt_injection/types/protocol.py",
+        "haystack/hooks/prompt_injection/utils.py",
+        "haystack/hooks/protocol.py",
+        "haystack/hooks/structured_output/__init__.py",
+        "haystack/hooks/structured_output/hooks.py",
+        "haystack/hooks/tool_result_offloading/__init__.py",
+        "haystack/hooks/tool_result_offloading/hooks.py",
+        "haystack/hooks/tool_result_offloading/policies.py",
+        "haystack/hooks/tool_result_offloading/stores.py",
+        "haystack/hooks/tool_result_offloading/types/__init__.py",
+        "haystack/hooks/tool_result_offloading/types/protocol.py",
+        "haystack/hooks/tool_result_offloading/utils.py",
+        "haystack/hooks/utils.py",
+        "haystack/lazy_imports.py",
+        "haystack/logging.py",
+        "haystack/marshal/__init__.py",
+        "haystack/marshal/protocol.py",
+        "haystack/marshal/yaml.py",
+        "haystack/skill_stores/__init__.py",
+        "haystack/skill_stores/file_system/__init__.py",
+        "haystack/skill_stores/file_system/skill_store.py",
+        "haystack/skill_stores/types/__init__.py",
+        "haystack/skill_stores/types/protocol.py",
+        "haystack/telemetry/__init__.py",
+        "haystack/telemetry/_environment.py",
+        "haystack/telemetry/_telemetry.py",
+        "haystack/token_counters/__init__.py",
+        "haystack/token_counters/approximate_counter.py",
+        "haystack/token_counters/openai_counter.py",
+        "haystack/token_counters/tiktoken_counter.py",
+        "haystack/token_counters/types/__init__.py",
+        "haystack/token_counters/types/protocol.py",
+        "haystack/token_counters/utils.py",
+        "haystack/tools/__init__.py",
+        "haystack/tools/agent_tool.py",
+        "haystack/tools/component_tool.py",
+        "haystack/tools/errors.py",
+        "haystack/tools/from_function.py",
+        "haystack/tools/parameters_schema_utils.py",
+        "haystack/tools/pipeline_tool.py",
+        "haystack/tools/searchable_toolset.py",
+        "haystack/tools/serde_utils.py",
+        "haystack/tools/skills/__init__.py",
+        "haystack/tools/skills/skill_toolset.py",
+        "haystack/tools/tool.py",
+        "haystack/tools/tool_types.py",
+        "haystack/tools/toolset.py",
+        "haystack/tools/utils.py",
+        "haystack/tracing/__init__.py",
+        "haystack/tracing/logging_tracer.py",
+        "haystack/tracing/tracer.py",
+        "haystack/tracing/utils.py",
+        "haystack/utils/__init__.py",
+        "haystack/utils/async_utils.py",
+        "haystack/utils/auth.py",
+        "haystack/utils/azure.py",
+        "haystack/utils/base_serialization.py",
+        "haystack/utils/callable_serialization.py",
+        "haystack/utils/dataclasses.py",
+        "haystack/utils/deserialization.py",
+        "haystack/utils/device.py",
+        "haystack/utils/experimental.py",
+        "haystack/utils/filters.py",
+        "haystack/utils/hf.py",
+        "haystack/utils/http_client.py",
+        "haystack/utils/jinja2_chat_extension.py",
+        "haystack/utils/jinja2_extensions.py",
+        "haystack/utils/jinja2_sandbox.py",
+        "haystack/utils/jupyter.py",
+        "haystack/utils/misc.py",
+        "haystack/utils/progress.py",
+        "haystack/utils/requests_utils.py",
+        "haystack/utils/type_serialization.py",
+        "haystack/utils/url_validation.py",
+        "haystack/version.py",
+        "scripts/generate_platform_components_table.py",
+        "scripts/release_note_backticks.py",
+        "skills/langchain-to-haystack/scripts/check_spec.py"
+      ],
+      "status": "ok",
+      "exit_code": 0,
+      "duration_s": 0.05,
+      "note": null,
+      "findings": 17
+    },
+    {
+      "tool": "vulture",
+      "version": "vulture 2.16",
+      "tier": 1,
+      "question": "dead-code",
+      "command": [
+        "vulture",
+        "--min-confidence",
+        "60",
+        ".github/utils/check_imports.py",
+        ".github/utils/create_unstable_docs_docusaurus.py",
+        ".github/utils/docs_search_sync.py",
+        ".github/utils/docstrings_checksum.py",
+        ".github/utils/promote_unstable_docs_docusaurus.py",
+        ".github/utils/pyproject_to_requirements.py",
+        "e2e/__init__.py",
+        "haystack/__init__.py",
+        "haystack/components/__init__.py",
+        "haystack/components/agents/__init__.py",
+        "haystack/components/agents/agent.py",
+        "haystack/components/agents/state/__init__.py",
+        "haystack/components/agents/state/state.py",
+        "haystack/components/agents/state/state_utils.py",
+        "haystack/components/agents/tool_calling.py",
+        "haystack/components/agents/utils.py",
+        "haystack/components/builders/__init__.py",
+        "haystack/components/builders/answer_builder.py",
+        "haystack/components/builders/chat_prompt_builder.py",
+        "haystack/components/builders/prompt_builder.py",
+        "haystack/components/caching/__init__.py",
+        "haystack/components/caching/cache_checker.py",
+        "haystack/components/classifiers/__init__.py",
+        "haystack/components/classifiers/openai_decisions_document_classifier.py",
+        "haystack/components/converters/__init__.py",
+        "haystack/components/converters/csv.py",
+        "haystack/components/converters/docx.py",
+        "haystack/components/converters/file_to_file_content.py",
+        "haystack/components/converters/html.py",
+        "haystack/components/converters/image/__init__.py",
+        "haystack/components/converters/image/document_to_image.py",
+        "haystack/components/converters/image/file_to_document.py",
+        "haystack/components/converters/image/file_to_image.py",
+        "haystack/components/converters/image/image_utils.py",
+        "haystack/components/converters/image/pdf_to_image.py",
+        "haystack/components/converters/json.py",
+        "haystack/components/converters/markdown.py",
+        "haystack/components/converters/msg.py",
+        "haystack/components/converters/multi_file_converter.py",
+        "haystack/components/converters/output_adapter.py",
+        "haystack/components/converters/pdfminer.py",
+        "haystack/components/converters/pptx.py",
+        "haystack/components/converters/pypdf.py",
+        "haystack/components/converters/txt.py",
+        "haystack/components/converters/utils.py",
+        "haystack/components/converters/xlsx.py",
+        "haystack/components/embedders/__init__.py",
+        "haystack/components/embedders/azure_document_embedder.py",
+        "haystack/components/embedders/azure_text_embedder.py",
+        "haystack/components/embedders/mock_document_embedder.py",
+        "haystack/components/embedders/mock_text_embedder.py",
+        "haystack/components/embedders/mock_utils.py",
+        "haystack/components/embedders/openai_document_embedder.py",
+        "haystack/components/embedders/openai_text_embedder.py",
+        "haystack/components/embedders/types/__init__.py",
+        "haystack/components/embedders/types/protocol.py",
+        "haystack/components/evaluators/__init__.py",
+        "haystack/components/evaluators/answer_exact_match.py",
+        "haystack/components/evaluators/answer_f1.py",
+        "haystack/components/evaluators/context_relevance.py",
+        "haystack/components/evaluators/document_map.py",
+        "haystack/components/evaluators/document_mrr.py",
+        "haystack/components/evaluators/document_ndcg.py",
+        "haystack/components/evaluators/document_recall.py",
+        "haystack/components/evaluators/faithfulness.py",
+        "haystack/components/evaluators/llm_evaluator.py",
+        "haystack/components/evaluators/sas_evaluator.py",
+        "haystack/components/extractors/__init__.py",
+        "haystack/components/extractors/image/__init__.py",
+        "haystack/components/extractors/image/llm_document_content_extractor.py",
+        "haystack/components/extractors/llm_metadata_extractor.py",
+        "haystack/components/extractors/regex_text_extractor.py",
+        "haystack/components/fetchers/__init__.py",
+        "haystack/components/fetchers/link_content.py",
+        "haystack/components/generators/__init__.py",
+        "haystack/components/generators/chat/__init__.py",
+        "haystack/components/generators/chat/_rate_limit_headers.py",
+        "haystack/components/generators/chat/azure.py",
+        "haystack/components/generators/chat/azure_responses.py",
+        "haystack/components/generators/chat/fallback.py",
+        "haystack/components/generators/chat/llm.py",
+        "haystack/components/generators/chat/mock.py",
+        "haystack/components/generators/chat/openai.py",
+        "haystack/components/generators/chat/openai_responses.py",
+        "haystack/components/generators/chat/types/__init__.py",
+        "haystack/components/generators/chat/types/protocol.py",
+        "haystack/components/generators/openai_image_generator.py",
+        "haystack/components/generators/utils.py",
+        "haystack/components/joiners/__init__.py",
+        "haystack/components/joiners/answer_joiner.py",
+        "haystack/components/joiners/branch.py",
+        "haystack/components/joiners/document_joiner.py",
+        "haystack/components/joiners/list_joiner.py",
+        "haystack/components/joiners/string_joiner.py",
+        "haystack/components/preprocessors/__init__.py",
+        "haystack/components/preprocessors/_page_numbers.py",
+        "haystack/components/preprocessors/csv_document_cleaner.py",
+        "haystack/components/preprocessors/csv_document_splitter.py",
+        "haystack/components/preprocessors/document_cleaner.py",
+        "haystack/components/preprocessors/document_preprocessor.py",
+        "haystack/components/preprocessors/document_splitter.py",
+        "haystack/components/preprocessors/embedding_based_document_splitter.py",
+        "haystack/components/preprocessors/hierarchical_document_splitter.py",
+        "haystack/components/preprocessors/markdown_header_splitter.py",
+        "haystack/components/preprocessors/python_code_splitter.py",
+        "haystack/components/preprocessors/recursive_splitter.py",
+        "haystack/components/preprocessors/sentence_tokenizer.py",
+        "haystack/components/preprocessors/text_cleaner.py",
+        "haystack/components/query/__init__.py",
+        "haystack/components/query/query_expander.py",
+        "haystack/components/rankers/__init__.py",
+        "haystack/components/rankers/llm_ranker.py",
+        "haystack/components/rankers/lost_in_the_middle.py",
+        "haystack/components/rankers/max_sim.py",
+        "haystack/components/rankers/meta_field.py",
+        "haystack/components/rankers/meta_field_grouping_ranker.py",
+        "haystack/components/retrievers/__init__.py",
+        "haystack/components/retrievers/auto_merging_retriever.py",
+        "haystack/components/retrievers/filter_retriever.py",
+        "haystack/components/retrievers/in_memory/__init__.py",
+        "haystack/components/retrievers/in_memory/bm25_retriever.py",
+        "haystack/components/retrievers/in_memory/embedding_retriever.py",
+        "haystack/components/retrievers/multi_query_embedding_retriever.py",
+        "haystack/components/retrievers/multi_query_text_retriever.py",
+        "haystack/components/retrievers/multi_retriever.py",
+        "haystack/components/retrievers/sentence_window_retriever.py",
+        "haystack/components/retrievers/text_embedding_retriever.py",
+        "haystack/components/retrievers/types/__init__.py",
+        "haystack/components/retrievers/types/protocol.py",
+        "haystack/components/routers/__init__.py",
+        "haystack/components/routers/conditional_router.py",
+        "haystack/components/routers/document_length_router.py",
+        "haystack/components/routers/document_type_router.py",
+        "haystack/components/routers/file_type_router.py",
+        "haystack/components/routers/llm_messages_router.py",
+        "haystack/components/routers/metadata_router.py",
+        "haystack/components/routers/openai_decisions_image_router.py",
+        "haystack/components/routers/openai_decisions_text_router.py",
+        "haystack/components/samplers/__init__.py",
+        "haystack/components/samplers/top_p.py",
+        "haystack/components/validators/__init__.py",
+        "haystack/components/validators/json_schema.py",
+        "haystack/components/writers/__init__.py",
+        "haystack/components/writers/document_writer.py",
+        "haystack/core/__init__.py",
+        "haystack/core/component/__init__.py",
+        "haystack/core/component/component.py",
+        "haystack/core/component/sockets.py",
+        "haystack/core/component/types.py",
+        "haystack/core/errors.py",
+        "haystack/core/pipeline/__init__.py",
+        "haystack/core/pipeline/base.py",
+        "haystack/core/pipeline/breakpoint.py",
+        "haystack/core/pipeline/component_checks.py",
+        "haystack/core/pipeline/descriptions.py",
+        "haystack/core/pipeline/draw.py",
+        "haystack/core/pipeline/pipeline.py",
+        "haystack/core/pipeline/utils.py",
+        "haystack/core/serialization.py",
+        "haystack/core/serialization_security.py",
+        "haystack/core/super_component/__init__.py",
+        "haystack/core/super_component/super_component.py",
+        "haystack/core/super_component/utils.py",
+        "haystack/core/type_utils.py",
+        "haystack/dataclasses/__init__.py",
+        "haystack/dataclasses/answer.py",
+        "haystack/dataclasses/breakpoints.py",
+        "haystack/dataclasses/byte_stream.py",
+        "haystack/dataclasses/chat_message.py",
+        "haystack/dataclasses/document.py",
+        "haystack/dataclasses/file_content.py",
+        "haystack/dataclasses/image_content.py",
+        "haystack/dataclasses/skill_info.py",
+        "haystack/dataclasses/sparse_embedding.py",
+        "haystack/dataclasses/streaming_chunk.py",
+        "haystack/document_stores/__init__.py",
+        "haystack/document_stores/errors/__init__.py",
+        "haystack/document_stores/errors/errors.py",
+        "haystack/document_stores/in_memory/__init__.py",
+        "haystack/document_stores/in_memory/document_store.py",
+        "haystack/document_stores/types/__init__.py",
+        "haystack/document_stores/types/filter_policy.py",
+        "haystack/document_stores/types/policy.py",
+        "haystack/document_stores/types/protocol.py",
+        "haystack/errors.py",
+        "haystack/evaluation/__init__.py",
+        "haystack/evaluation/eval_run_result.py",
+        "haystack/hooks/__init__.py",
+        "haystack/hooks/backup_answer/__init__.py",
+        "haystack/hooks/backup_answer/hooks.py",
+        "haystack/hooks/budget/__init__.py",
+        "haystack/hooks/budget/hooks.py",
+        "haystack/hooks/compaction/__init__.py",
+        "haystack/hooks/compaction/hooks.py",
+        "haystack/hooks/compaction/sliding_window.py",
+        "haystack/hooks/compaction/summarization.py",
+        "haystack/hooks/compaction/tool_result_offloading.py",
+        "haystack/hooks/compaction/tool_result_pruning.py",
+        "haystack/hooks/compaction/types/__init__.py",
+        "haystack/hooks/compaction/types/protocol.py",
+        "haystack/hooks/compaction/utils.py",
+        "haystack/hooks/from_function.py",
+        "haystack/hooks/human_in_the_loop/__init__.py",
+        "haystack/hooks/human_in_the_loop/dataclasses.py",
+        "haystack/hooks/human_in_the_loop/hooks.py",
+        "haystack/hooks/human_in_the_loop/policies.py",
+        "haystack/hooks/human_in_the_loop/strategies.py",
+        "haystack/hooks/human_in_the_loop/types/__init__.py",
+        "haystack/hooks/human_in_the_loop/types/protocol.py",
+        "haystack/hooks/human_in_the_loop/user_interfaces.py",
+        "haystack/hooks/invocation.py",
+        "haystack/hooks/prompt_injection/__init__.py",
+        "haystack/hooks/prompt_injection/hooks.py",
+        "haystack/hooks/prompt_injection/types/__init__.py",
+        "haystack/hooks/prompt_injection/types/protocol.py",
+        "haystack/hooks/prompt_injection/utils.py",
+        "haystack/hooks/protocol.py",
+        "haystack/hooks/structured_output/__init__.py",
+        "haystack/hooks/structured_output/hooks.py",
+        "haystack/hooks/tool_result_offloading/__init__.py",
+        "haystack/hooks/tool_result_offloading/hooks.py",
+        "haystack/hooks/tool_result_offloading/policies.py",
+        "haystack/hooks/tool_result_offloading/stores.py",
+        "haystack/hooks/tool_result_offloading/types/__init__.py",
+        "haystack/hooks/tool_result_offloading/types/protocol.py",
+        "haystack/hooks/tool_result_offloading/utils.py",
+        "haystack/hooks/utils.py",
+        "haystack/lazy_imports.py",
+        "haystack/logging.py",
+        "haystack/marshal/__init__.py",
+        "haystack/marshal/protocol.py",
+        "haystack/marshal/yaml.py",
+        "haystack/skill_stores/__init__.py",
+        "haystack/skill_stores/file_system/__init__.py",
+        "haystack/skill_stores/file_system/skill_store.py",
+        "haystack/skill_stores/types/__init__.py",
+        "haystack/skill_stores/types/protocol.py",
+        "haystack/telemetry/__init__.py",
+        "haystack/telemetry/_environment.py",
+        "haystack/telemetry/_telemetry.py",
+        "haystack/token_counters/__init__.py",
+        "haystack/token_counters/approximate_counter.py",
+        "haystack/token_counters/openai_counter.py",
+        "haystack/token_counters/tiktoken_counter.py",
+        "haystack/token_counters/types/__init__.py",
+        "haystack/token_counters/types/protocol.py",
+        "haystack/token_counters/utils.py",
+        "haystack/tools/__init__.py",
+        "haystack/tools/agent_tool.py",
+        "haystack/tools/component_tool.py",
+        "haystack/tools/errors.py",
+        "haystack/tools/from_function.py",
+        "haystack/tools/parameters_schema_utils.py",
+        "haystack/tools/pipeline_tool.py",
+        "haystack/tools/searchable_toolset.py",
+        "haystack/tools/serde_utils.py",
+        "haystack/tools/skills/__init__.py",
+        "haystack/tools/skills/skill_toolset.py",
+        "haystack/tools/tool.py",
+        "haystack/tools/tool_types.py",
+        "haystack/tools/toolset.py",
+        "haystack/tools/utils.py",
+        "haystack/tracing/__init__.py",
+        "haystack/tracing/logging_tracer.py",
+        "haystack/tracing/tracer.py",
+        "haystack/tracing/utils.py",
+        "haystack/utils/__init__.py",
+        "haystack/utils/async_utils.py",
+        "haystack/utils/auth.py",
+        "haystack/utils/azure.py",
+        "haystack/utils/base_serialization.py",
+        "haystack/utils/callable_serialization.py",
+        "haystack/utils/dataclasses.py",
+        "haystack/utils/deserialization.py",
+        "haystack/utils/device.py",
+        "haystack/utils/experimental.py",
+        "haystack/utils/filters.py",
+        "haystack/utils/hf.py",
+        "haystack/utils/http_client.py",
+        "haystack/utils/jinja2_chat_extension.py",
+        "haystack/utils/jinja2_extensions.py",
+        "haystack/utils/jinja2_sandbox.py",
+        "haystack/utils/jupyter.py",
+        "haystack/utils/misc.py",
+        "haystack/utils/progress.py",
+        "haystack/utils/requests_utils.py",
+        "haystack/utils/type_serialization.py",
+        "haystack/utils/url_validation.py",
+        "haystack/version.py",
+        "scripts/generate_platform_components_table.py",
+        "scripts/release_note_backticks.py",
+        "skills/langchain-to-haystack/scripts/check_spec.py"
+      ],
+      "status": "ok",
+      "exit_code": 3,
+      "duration_s": 0.68,
+      "note": null,
+      "findings": 85
+    },
+    {
+      "tool": "bandit",
+      "version": "bandit 1.9.4",
+      "tier": 1,
+      "question": "security",
+      "command": [
+        "bandit",
+        "-r",
+        ".github/utils/check_imports.py",
+        ".github/utils/create_unstable_docs_docusaurus.py",
+        ".github/utils/docs_search_sync.py",
+        ".github/utils/docstrings_checksum.py",
+        ".github/utils/promote_unstable_docs_docusaurus.py",
+        ".github/utils/pyproject_to_requirements.py",
+        "e2e/__init__.py",
+        "haystack/__init__.py",
+        "haystack/components/__init__.py",
+        "haystack/components/agents/__init__.py",
+        "haystack/components/agents/agent.py",
+        "haystack/components/agents/state/__init__.py",
+        "haystack/components/agents/state/state.py",
+        "haystack/components/agents/state/state_utils.py",
+        "haystack/components/agents/tool_calling.py",
+        "haystack/components/agents/utils.py",
+        "haystack/components/builders/__init__.py",
+        "haystack/components/builders/answer_builder.py",
+        "haystack/components/builders/chat_prompt_builder.py",
+        "haystack/components/builders/prompt_builder.py",
+        "haystack/components/caching/__init__.py",
+        "haystack/components/caching/cache_checker.py",
+        "haystack/components/classifiers/__init__.py",
+        "haystack/components/classifiers/openai_decisions_document_classifier.py",
+        "haystack/components/converters/__init__.py",
+        "haystack/components/converters/csv.py",
+        "haystack/components/converters/docx.py",
+        "haystack/components/converters/file_to_file_content.py",
+        "haystack/components/converters/html.py",
+        "haystack/components/converters/image/__init__.py",
+        "haystack/components/converters/image/document_to_image.py",
+        "haystack/components/converters/image/file_to_document.py",
+        "haystack/components/converters/image/file_to_image.py",
+        "haystack/components/converters/image/image_utils.py",
+        "haystack/components/converters/image/pdf_to_image.py",
+        "haystack/components/converters/json.py",
+        "haystack/components/converters/markdown.py",
+        "haystack/components/converters/msg.py",
+        "haystack/components/converters/multi_file_converter.py",
+        "haystack/components/converters/output_adapter.py",
+        "haystack/components/converters/pdfminer.py",
+        "haystack/components/converters/pptx.py",
+        "haystack/components/converters/pypdf.py",
+        "haystack/components/converters/txt.py",
+        "haystack/components/converters/utils.py",
+        "haystack/components/converters/xlsx.py",
+        "haystack/components/embedders/__init__.py",
+        "haystack/components/embedders/azure_document_embedder.py",
+        "haystack/components/embedders/azure_text_embedder.py",
+        "haystack/components/embedders/mock_document_embedder.py",
+        "haystack/components/embedders/mock_text_embedder.py",
+        "haystack/components/embedders/mock_utils.py",
+        "haystack/components/embedders/openai_document_embedder.py",
+        "haystack/components/embedders/openai_text_embedder.py",
+        "haystack/components/embedders/types/__init__.py",
+        "haystack/components/embedders/types/protocol.py",
+        "haystack/components/evaluators/__init__.py",
+        "haystack/components/evaluators/answer_exact_match.py",
+        "haystack/components/evaluators/answer_f1.py",
+        "haystack/components/evaluators/context_relevance.py",
+        "haystack/components/evaluators/document_map.py",
+        "haystack/components/evaluators/document_mrr.py",
+        "haystack/components/evaluators/document_ndcg.py",
+        "haystack/components/evaluators/document_recall.py",
+        "haystack/components/evaluators/faithfulness.py",
+        "haystack/components/evaluators/llm_evaluator.py",
+        "haystack/components/evaluators/sas_evaluator.py",
+        "haystack/components/extractors/__init__.py",
+        "haystack/components/extractors/image/__init__.py",
+        "haystack/components/extractors/image/llm_document_content_extractor.py",
+        "haystack/components/extractors/llm_metadata_extractor.py",
+        "haystack/components/extractors/regex_text_extractor.py",
+        "haystack/components/fetchers/__init__.py",
+        "haystack/components/fetchers/link_content.py",
+        "haystack/components/generators/__init__.py",
+        "haystack/components/generators/chat/__init__.py",
+        "haystack/components/generators/chat/_rate_limit_headers.py",
+        "haystack/components/generators/chat/azure.py",
+        "haystack/components/generators/chat/azure_responses.py",
+        "haystack/components/generators/chat/fallback.py",
+        "haystack/components/generators/chat/llm.py",
+        "haystack/components/generators/chat/mock.py",
+        "haystack/components/generators/chat/openai.py",
+        "haystack/components/generators/chat/openai_responses.py",
+        "haystack/components/generators/chat/types/__init__.py",
+        "haystack/components/generators/chat/types/protocol.py",
+        "haystack/components/generators/openai_image_generator.py",
+        "haystack/components/generators/utils.py",
+        "haystack/components/joiners/__init__.py",
+        "haystack/components/joiners/answer_joiner.py",
+        "haystack/components/joiners/branch.py",
+        "haystack/components/joiners/document_joiner.py",
+        "haystack/components/joiners/list_joiner.py",
+        "haystack/components/joiners/string_joiner.py",
+        "haystack/components/preprocessors/__init__.py",
+        "haystack/components/preprocessors/_page_numbers.py",
+        "haystack/components/preprocessors/csv_document_cleaner.py",
+        "haystack/components/preprocessors/csv_document_splitter.py",
+        "haystack/components/preprocessors/document_cleaner.py",
+        "haystack/components/preprocessors/document_preprocessor.py",
+        "haystack/components/preprocessors/document_splitter.py",
+        "haystack/components/preprocessors/embedding_based_document_splitter.py",
+        "haystack/components/preprocessors/hierarchical_document_splitter.py",
+        "haystack/components/preprocessors/markdown_header_splitter.py",
+        "haystack/components/preprocessors/python_code_splitter.py",
+        "haystack/components/preprocessors/recursive_splitter.py",
+        "haystack/components/preprocessors/sentence_tokenizer.py",
+        "haystack/components/preprocessors/text_cleaner.py",
+        "haystack/components/query/__init__.py",
+        "haystack/components/query/query_expander.py",
+        "haystack/components/rankers/__init__.py",
+        "haystack/components/rankers/llm_ranker.py",
+        "haystack/components/rankers/lost_in_the_middle.py",
+        "haystack/components/rankers/max_sim.py",
+        "haystack/components/rankers/meta_field.py",
+        "haystack/components/rankers/meta_field_grouping_ranker.py",
+        "haystack/components/retrievers/__init__.py",
+        "haystack/components/retrievers/auto_merging_retriever.py",
+        "haystack/components/retrievers/filter_retriever.py",
+        "haystack/components/retrievers/in_memory/__init__.py",
+        "haystack/components/retrievers/in_memory/bm25_retriever.py",
+        "haystack/components/retrievers/in_memory/embedding_retriever.py",
+        "haystack/components/retrievers/multi_query_embedding_retriever.py",
+        "haystack/components/retrievers/multi_query_text_retriever.py",
+        "haystack/components/retrievers/multi_retriever.py",
+        "haystack/components/retrievers/sentence_window_retriever.py",
+        "haystack/components/retrievers/text_embedding_retriever.py",
+        "haystack/components/retrievers/types/__init__.py",
+        "haystack/components/retrievers/types/protocol.py",
+        "haystack/components/routers/__init__.py",
+        "haystack/components/routers/conditional_router.py",
+        "haystack/components/routers/document_length_router.py",
+        "haystack/components/routers/document_type_router.py",
+        "haystack/components/routers/file_type_router.py",
+        "haystack/components/routers/llm_messages_router.py",
+        "haystack/components/routers/metadata_router.py",
+        "haystack/components/routers/openai_decisions_image_router.py",
+        "haystack/components/routers/openai_decisions_text_router.py",
+        "haystack/components/samplers/__init__.py",
+        "haystack/components/samplers/top_p.py",
+        "haystack/components/validators/__init__.py",
+        "haystack/components/validators/json_schema.py",
+        "haystack/components/writers/__init__.py",
+        "haystack/components/writers/document_writer.py",
+        "haystack/core/__init__.py",
+        "haystack/core/component/__init__.py",
+        "haystack/core/component/component.py",
+        "haystack/core/component/sockets.py",
+        "haystack/core/component/types.py",
+        "haystack/core/errors.py",
+        "haystack/core/pipeline/__init__.py",
+        "haystack/core/pipeline/base.py",
+        "haystack/core/pipeline/breakpoint.py",
+        "haystack/core/pipeline/component_checks.py",
+        "haystack/core/pipeline/descriptions.py",
+        "haystack/core/pipeline/draw.py",
+        "haystack/core/pipeline/pipeline.py",
+        "haystack/core/pipeline/utils.py",
+        "haystack/core/serialization.py",
+        "haystack/core/serialization_security.py",
+        "haystack/core/super_component/__init__.py",
+        "haystack/core/super_component/super_component.py",
+        "haystack/core/super_component/utils.py",
+        "haystack/core/type_utils.py",
+        "haystack/dataclasses/__init__.py",
+        "haystack/dataclasses/answer.py",
+        "haystack/dataclasses/breakpoints.py",
+        "haystack/dataclasses/byte_stream.py",
+        "haystack/dataclasses/chat_message.py",
+        "haystack/dataclasses/document.py",
+        "haystack/dataclasses/file_content.py",
+        "haystack/dataclasses/image_content.py",
+        "haystack/dataclasses/skill_info.py",
+        "haystack/dataclasses/sparse_embedding.py",
+        "haystack/dataclasses/streaming_chunk.py",
+        "haystack/document_stores/__init__.py",
+        "haystack/document_stores/errors/__init__.py",
+        "haystack/document_stores/errors/errors.py",
+        "haystack/document_stores/in_memory/__init__.py",
+        "haystack/document_stores/in_memory/document_store.py",
+        "haystack/document_stores/types/__init__.py",
+        "haystack/document_stores/types/filter_policy.py",
+        "haystack/document_stores/types/policy.py",
+        "haystack/document_stores/types/protocol.py",
+        "haystack/errors.py",
+        "haystack/evaluation/__init__.py",
+        "haystack/evaluation/eval_run_result.py",
+        "haystack/hooks/__init__.py",
+        "haystack/hooks/backup_answer/__init__.py",
+        "haystack/hooks/backup_answer/hooks.py",
+        "haystack/hooks/budget/__init__.py",
+        "haystack/hooks/budget/hooks.py",
+        "haystack/hooks/compaction/__init__.py",
+        "haystack/hooks/compaction/hooks.py",
+        "haystack/hooks/compaction/sliding_window.py",
+        "haystack/hooks/compaction/summarization.py",
+        "haystack/hooks/compaction/tool_result_offloading.py",
+        "haystack/hooks/compaction/tool_result_pruning.py",
+        "haystack/hooks/compaction/types/__init__.py",
+        "haystack/hooks/compaction/types/protocol.py",
+        "haystack/hooks/compaction/utils.py",
+        "haystack/hooks/from_function.py",
+        "haystack/hooks/human_in_the_loop/__init__.py",
+        "haystack/hooks/human_in_the_loop/dataclasses.py",
+        "haystack/hooks/human_in_the_loop/hooks.py",
+        "haystack/hooks/human_in_the_loop/policies.py",
+        "haystack/hooks/human_in_the_loop/strategies.py",
+        "haystack/hooks/human_in_the_loop/types/__init__.py",
+        "haystack/hooks/human_in_the_loop/types/protocol.py",
+        "haystack/hooks/human_in_the_loop/user_interfaces.py",
+        "haystack/hooks/invocation.py",
+        "haystack/hooks/prompt_injection/__init__.py",
+        "haystack/hooks/prompt_injection/hooks.py",
+        "haystack/hooks/prompt_injection/types/__init__.py",
+        "haystack/hooks/prompt_injection/types/protocol.py",
+        "haystack/hooks/prompt_injection/utils.py",
+        "haystack/hooks/protocol.py",
+        "haystack/hooks/structured_output/__init__.py",
+        "haystack/hooks/structured_output/hooks.py",
+        "haystack/hooks/tool_result_offloading/__init__.py",
+        "haystack/hooks/tool_result_offloading/hooks.py",
+        "haystack/hooks/tool_result_offloading/policies.py",
+        "haystack/hooks/tool_result_offloading/stores.py",
+        "haystack/hooks/tool_result_offloading/types/__init__.py",
+        "haystack/hooks/tool_result_offloading/types/protocol.py",
+        "haystack/hooks/tool_result_offloading/utils.py",
+        "haystack/hooks/utils.py",
+        "haystack/lazy_imports.py",
+        "haystack/logging.py",
+        "haystack/marshal/__init__.py",
+        "haystack/marshal/protocol.py",
+        "haystack/marshal/yaml.py",
+        "haystack/skill_stores/__init__.py",
+        "haystack/skill_stores/file_system/__init__.py",
+        "haystack/skill_stores/file_system/skill_store.py",
+        "haystack/skill_stores/types/__init__.py",
+        "haystack/skill_stores/types/protocol.py",
+        "haystack/telemetry/__init__.py",
+        "haystack/telemetry/_environment.py",
+        "haystack/telemetry/_telemetry.py",
+        "haystack/token_counters/__init__.py",
+        "haystack/token_counters/approximate_counter.py",
+        "haystack/token_counters/openai_counter.py",
+        "haystack/token_counters/tiktoken_counter.py",
+        "haystack/token_counters/types/__init__.py",
+        "haystack/token_counters/types/protocol.py",
+        "haystack/token_counters/utils.py",
+        "haystack/tools/__init__.py",
+        "haystack/tools/agent_tool.py",
+        "haystack/tools/component_tool.py",
+        "haystack/tools/errors.py",
+        "haystack/tools/from_function.py",
+        "haystack/tools/parameters_schema_utils.py",
+        "haystack/tools/pipeline_tool.py",
+        "haystack/tools/searchable_toolset.py",
+        "haystack/tools/serde_utils.py",
+        "haystack/tools/skills/__init__.py",
+        "haystack/tools/skills/skill_toolset.py",
+        "haystack/tools/tool.py",
+        "haystack/tools/tool_types.py",
+        "haystack/tools/toolset.py",
+        "haystack/tools/utils.py",
+        "haystack/tracing/__init__.py",
+        "haystack/tracing/logging_tracer.py",
+        "haystack/tracing/tracer.py",
+        "haystack/tracing/utils.py",
+        "haystack/utils/__init__.py",
+        "haystack/utils/async_utils.py",
+        "haystack/utils/auth.py",
+        "haystack/utils/azure.py",
+        "haystack/utils/base_serialization.py",
+        "haystack/utils/callable_serialization.py",
+        "haystack/utils/dataclasses.py",
+        "haystack/utils/deserialization.py",
+        "haystack/utils/device.py",
+        "haystack/utils/experimental.py",
+        "haystack/utils/filters.py",
+        "haystack/utils/hf.py",
+        "haystack/utils/http_client.py",
+        "haystack/utils/jinja2_chat_extension.py",
+        "haystack/utils/jinja2_extensions.py",
+        "haystack/utils/jinja2_sandbox.py",
+        "haystack/utils/jupyter.py",
+        "haystack/utils/misc.py",
+        "haystack/utils/progress.py",
+        "haystack/utils/requests_utils.py",
+        "haystack/utils/type_serialization.py",
+        "haystack/utils/url_validation.py",
+        "haystack/version.py",
+        "scripts/generate_platform_components_table.py",
+        "scripts/release_note_backticks.py",
+        "skills/langchain-to-haystack/scripts/check_spec.py",
+        "-f",
+        "json",
+        "-q"
+      ],
+      "status": "ok",
+      "exit_code": 1,
+      "duration_s": 3.18,
+      "note": null,
+      "findings": 61
+    }
+  ],
+  "dynamic": {
+    "status": "not_run",
+    "reason": "tier < 2"
+  },
+  "fusion": {
+    "rules": {
+      "dead_code": {
+        "status": "ok",
+        "verdicts": {
+          "unverified": 50,
+          "not-a-callable (imports/variables: name-binding only)": 35
+        },
+        "run_data": false
+      },
+      "reachability": {
+        "status": "not_run"
+      },
+      "coupling": {
+        "status": "not_run"
+      },
+      "dependencies": {
+        "status": "not_run"
+      },
+      "security": {
+        "status": "ok",
+        "rules": [
+          {
+            "rule": "B324",
+            "name": "hashlib",
+            "severity": "high",
+            "count": 1,
+            "status": "SUPPORTED",
+            "evidence_id": "EV-0195"
+          },
+          {
+            "rule": "B615",
+            "name": "huggingface_unsafe_download",
+            "severity": "medium",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0196"
+          },
+          {
+            "rule": "B506",
+            "name": "yaml_load",
+            "severity": "medium",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0197"
+          },
+          {
+            "rule": "B101",
+            "name": "assert_used",
+            "severity": "low",
+            "count": 45,
+            "status": "INFERRED",
+            "evidence_id": "EV-0198"
+          },
+          {
+            "rule": "B311",
+            "name": "blacklist",
+            "severity": "low",
+            "count": 3,
+            "status": "INFERRED",
+            "evidence_id": "EV-0199"
+          },
+          {
+            "rule": "B607",
+            "name": "start_process_with_partial_path",
+            "severity": "low",
+            "count": 2,
+            "status": "INFERRED",
+            "evidence_id": "EV-0200"
+          },
+          {
+            "rule": "B603",
+            "name": "subprocess_without_shell_equals_true",
+            "severity": "low",
+            "count": 2,
+            "status": "INFERRED",
+            "evidence_id": "EV-0201"
+          },
+          {
+            "rule": "B110",
+            "name": "try_except_pass",
+            "severity": "low",
+            "count": 2,
+            "status": "INFERRED",
+            "evidence_id": "EV-0202"
+          },
+          {
+            "rule": "B112",
+            "name": "try_except_continue",
+            "severity": "low",
+            "count": 2,
+            "status": "INFERRED",
+            "evidence_id": "EV-0203"
+          },
+          {
+            "rule": "B404",
+            "name": "blacklist",
+            "severity": "low",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0204"
+          },
+          {
+            "rule": "B105",
+            "name": "hardcoded_password_string",
+            "severity": "low",
+            "count": 1,
+            "status": "INFERRED",
+            "evidence_id": "EV-0205"
+          }
+        ]
+      },
+      "tests_types": {
+        "status": "not_run"
+      }
+    },
+    "claims": [
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "clone: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0170"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "print_streaming_chunk: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0171"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "period_context_re: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0172"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "_component_name: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0173"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "add_components: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0174"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "remove_component: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0175"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "connect_many: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0176"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "load_pipeline_snapshot: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0177"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "args_deprecated: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0178"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "to_file: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0179"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "to_string: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0180"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "from_openai_dict_format: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0181"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "from_url: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0182"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "from_url: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0183"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "save_to_disk: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0184"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "load_from_disk: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0185"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "count_documents: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0186"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "count_documents_async: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0187"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "filter_documents_async: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0188"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "write_documents_async: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0189"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "delete_documents_async: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0190"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "delete_by_filter_async: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0191"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "update_by_filter_async: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0192"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "count_documents_by_filter_async: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0193"
+      },
+      {
+        "rule": "dead_code",
+        "verdict": "unverified",
+        "claim": "count_unique_metadata_by_filter_async: unused by name (vulture only; no run data)",
+        "status": "INFERRED",
+        "evidence_id": "EV-0194"
+      }
+    ],
+    "principles": "1. A tool finding is a fact about the tool's output, not about the code.\n2. Agreement only counts when methods are independent. ruff F401 and vulture's unused-import\n   check are both name-binding analyses: their agreement is one method, not two.\n3. Static analysis says what MAY happen; a run says what DID happen. One observed execution\n   refutes \"never used\"; absence of execution in one run is only weak support for it.\n4. Every dynamic claim names its run; a failed or partial run is never read as \"nothing ran\"."
+  },
+  "tests": {
+    "test_modules": 311,
+    "test_functions": 5307,
+    "test_code_lines": 85461,
+    "production_code_lines": 47517,
+    "test_to_production_ratio": 1.799,
+    "frameworks": [
+      "pytest",
+      "unittest"
+    ],
+    "components_imported_by_tests": [
+      "e2e",
+      "haystack (root modules)",
+      "haystack.components (other)",
+      "haystack.components.agents",
+      "haystack.components.converters",
+      "haystack.components.evaluators",
+      "haystack.components.generators",
+      "haystack.components.preprocessors",
+      "haystack.components.retrievers",
+      "haystack.components.routers",
+      "haystack.core",
+      "haystack.dataclasses",
+      "haystack.document_stores",
+      "haystack.evaluation",
+      "haystack.hooks",
+      "haystack.marshal",
+      "haystack.skill_stores",
+      "haystack.telemetry",
+      "haystack.token_counters",
+      "haystack.tools",
+      "haystack.tracing",
+      "haystack.utils"
+    ],
+    "components_not_imported_by_tests": [
+      "",
+      "scripts",
+      "skills"
+    ],
+    "note": "Static inventory only: 'imported by tests' is not coverage."
+  },
+  "smells": [
+    {
+      "rule": "cyclic_dependency",
+      "target": "haystack.components.agents.state.state, haystack.core.pipeline.utils, haystack.hooks.from_function, haystack.tools.tool…",
+      "detail": "7-module cycle (only via function-level imports)",
+      "severity": "info",
+      "evidence_id": "EV-0015"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "haystack.components.agents.agent",
+      "detail": "1060 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0016"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "haystack.components.generators.chat.openai_responses",
+      "detail": "985 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0017"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "haystack.core.pipeline.base",
+      "detail": "1637 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0018"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "haystack.core.pipeline.pipeline",
+      "detail": "1054 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0019"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "haystack.dataclasses.chat_message",
+      "detail": "825 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0020"
+    },
+    {
+      "rule": "oversized_module",
+      "target": "haystack.document_stores.in_memory.document_store",
+      "detail": "1010 code lines",
+      "severity": "info",
+      "evidence_id": "EV-0021"
+    },
+    {
+      "rule": "undeclared_import",
+      "target": "IPython, PIL, arrow, azure, deepset_cloud_sdk, docx…",
+      "detail": "27 packages imported but not declared (relying on transitive deps?)",
+      "severity": "info",
+      "evidence_id": "EV-0078"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "anyio",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0079"
+    },
+    {
+      "rule": "possibly_unused_dependency",
+      "target": "certifi",
+      "detail": "declared in runtime scope, never imported",
+      "severity": "info",
+      "evidence_id": "EV-0080"
+    },
+    {
+      "rule": "component_cycle",
+      "target": "haystack (root modules), haystack.components (other), haystack.components.agents, haystack.components.converters…",
+      "detail": "17-component cycle at import time (involves a merged bucket)",
+      "severity": "info",
+      "evidence_id": "EV-0120"
+    },
+    {
+      "rule": "component_without_direct_tests",
+      "target": "skills",
+      "detail": "no test module imports any of its modules",
+      "severity": "info",
+      "evidence_id": "EV-0136"
+    },
+    {
+      "rule": "component_without_direct_tests",
+      "target": "scripts",
+      "detail": "no test module imports any of its modules",
+      "severity": "info",
+      "evidence_id": "EV-0138"
+    },
+    {
+      "rule": "component_without_direct_tests",
+      "target": "",
+      "detail": "no test module imports any of its modules",
+      "severity": "info",
+      "evidence_id": "EV-0139"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "47 more functions",
+      "detail": "CC 16–24",
+      "severity": "info",
+      "evidence_id": "EV-0149"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.components.generators.chat.openai_responses::_convert_streaming_chunks_to_chat_message",
+      "detail": "CC 43, 86 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0150"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.tools.tool::__post_init__",
+      "detail": "CC 42, 83 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0151"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.core.type_utils::_strict_types_are_compatible",
+      "detail": "CC 39, 46 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0152"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.core.pipeline.base::connect",
+      "detail": "CC 37, 140 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0153"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.components.generators.utils::_convert_streaming_chunks_to_chat_message",
+      "detail": "CC 28, 59 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0154"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.core.pipeline.pipeline::run_async_generator",
+      "detail": "CC 28, 134 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0155"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.dataclasses.chat_message::from_openai_dict_format",
+      "detail": "CC 28, 60 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0156"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.utils.jinja2_chat_extension::_validate_build_chat_message",
+      "detail": "CC 28, 43 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0157"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.components.rankers.meta_field::run",
+      "detail": "CC 27, 96 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0158"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.components.preprocessors.markdown_header_splitter::_split_text_by_markdown_headers",
+      "detail": "CC 26, 96 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0159"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.core.pipeline.draw::_validate_mermaid_params",
+      "detail": "CC 26, 32 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0160"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.core.type_utils::_get_conversion_strategy",
+      "detail": "CC 26, 38 NLOC",
+      "severity": "warn",
+      "evidence_id": "EV-0161"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.components.generators.chat.openai::_convert_chat_completion_chunk_to_streaming_chunk",
+      "detail": "CC 25, 82 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0162"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.evaluation.eval_run_result::comparative_detailed_report",
+      "detail": "CC 25, 51 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0163"
+    },
+    {
+      "rule": "high_complexity",
+      "target": "haystack.components.builders.answer_builder::run",
+      "detail": "CC 24, 69 NLOC",
+      "severity": "info",
+      "evidence_id": "EV-0164"
+    }
+  ],
+  "architecture_hypotheses": [],
+  "unknowns": [
+    {
+      "question": "What is the internal structure of the JavaScript code?",
+      "reason": "JavaScript is 5% of production code; v0.1 analyzes Python only.",
+      "evidence_id": "EV-0005"
+    },
+    {
+      "question": "Which modules are loaded dynamically at runtime?",
+      "reason": "importlib/`__import__` calls exist; the static import graph may be missing edges.",
+      "evidence_id": "EV-0117"
+    },
+    {
+      "question": "Which concrete models/backends/endpoints are used when deployed?",
+      "reason": "Behavior is selected at runtime via environment variables: AZURE_OPENAI_ENDPOINT.",
+      "evidence_id": "EV-0119"
+    },
+    {
+      "question": "Do the tests pass, and what do they cover?",
+      "reason": "Tier 0/1 never executes repository code; coverage requires a sandboxed Tier 2 run.",
+      "evidence_id": "EV-0166"
+    },
+    {
+      "question": "How much code is duplicated?",
+      "reason": "Duplication analysis is not implemented in v0.1.",
+      "evidence_id": "EV-0167"
+    }
+  ],
+  "checklist": [
+    {
+      "gate": "Repository pinned to commit",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Languages identified",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Build systems identified",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Entry points located",
+      "status": "done",
+      "note": "Python only"
+    },
+    {
+      "gate": "Internal modules mapped",
+      "status": "done",
+      "note": "Python only"
+    },
+    {
+      "gate": "Dependency inventory generated",
+      "status": "done",
+      "note": "direct Python deps only; SBOM/transitive in v0.2"
+    },
+    {
+      "gate": "Dependency graph generated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Cycles calculated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Fan-in/fan-out calculated",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Components inferred",
+      "status": "partial",
+      "note": "directory-based; responsibilities deferred to inference step"
+    },
+    {
+      "gate": "External boundaries mapped",
+      "status": "done",
+      "note": "signature-based"
+    },
+    {
+      "gate": "Storage mechanisms mapped",
+      "status": "done",
+      "note": "signature-based"
+    },
+    {
+      "gate": "Computational primitives identified",
+      "status": "done",
+      "note": "signature-based; CENTRAL level deferred to inference"
+    },
+    {
+      "gate": "AI/ML usage identified",
+      "status": "partial",
+      "note": "presence measured; core vs supporting deferred to inference"
+    },
+    {
+      "gate": "Complexity measured",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Duplication measured",
+      "status": "not_done",
+      "note": "planned"
+    },
+    {
+      "gate": "External static analyzers run",
+      "status": "done",
+      "note": "ruff:ok, vulture:ok, bandit:ok"
+    },
+    {
+      "gate": "Dynamic run (tests, entry probes)",
+      "status": "not_done",
+      "note": "tier < 2"
+    },
+    {
+      "gate": "Independent methods fused",
+      "status": "done",
+      "note": "25 fused claims"
+    },
+    {
+      "gate": "Tests inventoried",
+      "status": "done",
+      "note": "static only"
+    },
+    {
+      "gate": "Architecture patterns hypothesized",
+      "status": "deferred_to_inference",
+      "note": ""
+    },
+    {
+      "gate": "Architecture smells identified",
+      "status": "done",
+      "note": "signals, not verdicts"
+    },
+    {
+      "gate": "Evidence confidence attached",
+      "status": "done",
+      "note": ""
+    },
+    {
+      "gate": "Counter-evidence recorded",
+      "status": "partial",
+      "note": "mechanical counter-evidence only; hypotheses must add their own"
+    },
+    {
+      "gate": "Unknowns explicitly listed",
+      "status": "done",
+      "note": ""
+    }
+  ],
+  "evidence_summary": {
+    "CONFIRMED": 153,
+    "SUPPORTED": 10,
+    "INFERRED": 37,
+    "UNKNOWN": 5
+  },
+  "evidence_digest": "sha256:22bd1c1b2673fedefd3d18ada9a34f85"
+}
